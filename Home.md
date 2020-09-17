@@ -12,7 +12,7 @@
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
      * [Понятия качества, объекта и элемента. Основные характеристики качества.](https://github.com/stankin/design-part-1/wiki/exam01-5)
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
-     * [Понятие процесса. Процессы в контексте системы и специальные процессы программных средств в методологии системной и программной инженерии](https://github.com/stankin/design-part-1/wiki/exam01-6) 
+     * [Понятие процесса. Системная и программная инженерия. Процессы в контексте системы и специальные процессы программных средств](https://github.com/stankin/design-part-1/wiki/exam01-6) 
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-6)
      * [Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/exam01-7) 
 [(→)](https://github.com/stankin/design-1/wiki/sem1)
