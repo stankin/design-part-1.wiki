@@ -17,3 +17,4 @@
 [(→)](https://github.com/stankin/design-1/wiki/sem1)
 
 **Дополнительные материалы**
+* [Научная организация труда](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2019-1/%D0%9E%D0%B2%D1%87%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%9D%D0%9E%D0%A2%2020191127.pdf)
