@@ -3,31 +3,31 @@
 * **Лекции 1-2. Общая характеристика процесса проектирования**
    * **[Лекция 1](https://github.com/stankin/design-part-1/wiki/lecture01). Объект и предмет проектирования**
      * [Понятие информационной системы. Типологии информационных систем.](https://github.com/stankin/design-part-1/wiki/exam01-1) 
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-30)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-30)
      * [Понятия информации, данных, информационной технологии. Значение людей в информационных технологиях.](https://github.com/stankin/design-part-1/wiki/exam01-2) 
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
      * [Понятия программы, программных средств, общего, специального, прикладного и системного программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam01-3) 
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-9)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-9)
      * [Стадии создания автоматизированных систем и стадии разработки программ.](https://github.com/stankin/design-part-1/wiki/exam01-4)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
      * [Понятия качества, объекта и элемента. Основные характеристики качества.](https://github.com/stankin/design-part-1/wiki/exam01-5)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
      * [Понятие процесса. Процессы в контексте системы и специальные процессы программных средств в методологии системной и программной инженерии](https://github.com/stankin/design-part-1/wiki/exam01-6) 
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-6)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-6)
      * [Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/exam01-7) 
-[→](https://github.com/stankin/design-1/wiki/sem1)
+[(→)](https://github.com/stankin/design-1/wiki/sem1)
 
    * **[Лекция 2](https://github.com/stankin/design-part-1/wiki/lecture02). Методологии проектирования.** 
      * [Системный подход и системный анализ. Понятия синергии и эмерджентности](https://github.com/stankin/design-part-1/wiki/exam02-1)
      * [Понятия синергии и эмерждентности. Самоорганизация в организационно-технических системах.](https://github.com/stankin/design-part-1/wiki/exam02-2)
      * [Понятие модели. Цели и задачи моделирования.](https://github.com/stankin/design-part-1/wiki/exam02-3)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
      * [Структурно-функциональный и объектно-ориентированный подходы.](https://github.com/stankin/design-part-1/wiki/exam02-4)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
      * [Понятия алгоритма, программы, логического и физического объекта.](https://github.com/stankin/design-part-1/wiki/exam02-5)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
      * [Понятие вычислительной сложности алгоритма. Связанные показатели качества программных средств](https://github.com/stankin/design-part-1/wiki/exam02-6)
-[→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-19)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-19)
 
 * **[Лекция 3-4.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) Проектная документация на ИС**
 
