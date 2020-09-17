@@ -20,7 +20,7 @@
    * **[Лекция 2](https://github.com/stankin/design-part-1/wiki/lecture02). Методологии проектирования.** 
      * [Системный подход и системный анализ. Понятия субъекта и объекта.](https://github.com/stankin/design-part-1/wiki/exam02-1)
      * [Понятия синергии и эмерждентности. Самоорганизация в организационно-технических системах.](https://github.com/stankin/design-part-1/wiki/exam02-2)
-[(->)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-20)
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-20)
      * [Понятие модели. Цели и задачи моделирования.](https://github.com/stankin/design-part-1/wiki/exam02-3)
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
      * [Структурно-функциональный и объектно-ориентированный подходы.](https://github.com/stankin/design-part-1/wiki/exam02-4)
@@ -33,61 +33,61 @@
 * **[Лекция 3-4.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) Проектная документация на ИС**
 
     * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения.** 
-      * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [→](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
-      * [Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
-      * [Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.](https://github.com/stankin/design-part-1/wiki/exam03-3) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-26)
-      * [Понятие аутентификации и авторизации. Современные способы и алгоритмы реализации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-28)
-      * [Понятие угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
+      * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
+      * [Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
+      * [Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.](https://github.com/stankin/design-part-1/wiki/exam03-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-26)
+      * [Понятие аутентификации и авторизации. Современные способы и алгоритмы реализации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-28)
+      * [Понятие угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
 
     * **[Лекция 4](https://github.com/stankin/design-part-1/wiki/lecture04). Основные стандарты в области разработки моделей и  алгоритмов информационных процессов автоматизированных систем.**
-      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
-      * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
+      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
+      * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 
 * **[Лекция 5-6.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf) Методологии проектирования ИС**
 
   * **[Лекция 5.](https://github.com/stankin/design-part-1/wiki/lecture05) Методологии разработки ПО.**
-      * [Понятие метода и методологии. Основное назначение современных методологий проектирования.](https://github.com/stankin/design-part-1/wiki/exam05-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
-      * [Концепция зрелости процессов в методологиии CMMI. Основные элементы цикла Деминга (PDCA)](https://github.com/stankin/design-part-1/wiki/exam05-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
-      * [Назначение и способы применения методологий RUP, Agile, XP, Scrum в разработке программных средств](https://github.com/stankin/design-part-1/wiki/exam05-3) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-8)
+      * [Понятие метода и методологии. Основное назначение современных методологий проектирования.](https://github.com/stankin/design-part-1/wiki/exam05-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
+      * [Концепция зрелости процессов в методологиии CMMI. Основные элементы цикла Деминга (PDCA)](https://github.com/stankin/design-part-1/wiki/exam05-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
+      * [Назначение и способы применения методологий RUP, Agile, XP, Scrum в разработке программных средств](https://github.com/stankin/design-part-1/wiki/exam05-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-8)
       
   * **[Лекция 6.](https://github.com/stankin/design-part-1/wiki/lecture06) Проектирование данных и взаимодействия.** 
-      * [Объектные, реляционные и объектно-реляционные СУБД. Преобразование моделей и особенности проектирования смешанных информационных систем](https://github.com/stankin/design-part-1/wiki/exam06-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
-      * [Фактографические информационные системы. Назначение и основные методы построения (OLTP)](https://github.com/stankin/design-part-1/wiki/exam06-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
-      * [Аналитические информационные системы. Назначение и основные методы построения (OLAP)](https://github.com/stankin/design-part-1/wiki/exam06-3) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-5)
-      * [Понятие онтологии и семантической сети. Применение онтологий в проектировании информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-4) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12)
+      * [Объектные, реляционные и объектно-реляционные СУБД. Преобразование моделей и особенности проектирования смешанных информационных систем](https://github.com/stankin/design-part-1/wiki/exam06-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
+      * [Фактографические информационные системы. Назначение и основные методы построения (OLTP)](https://github.com/stankin/design-part-1/wiki/exam06-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
+      * [Аналитические информационные системы. Назначение и основные методы построения (OLAP)](https://github.com/stankin/design-part-1/wiki/exam06-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-5)
+      * [Понятие онтологии и семантической сети. Применение онтологий в проектировании информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12)
 
 * **[Лекция 7-8.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf) CASE-средства проектирования ИС**
 
   * **[Лекция 7.](https://github.com/stankin/design-part-1/wiki/lecture07) Понятие инженерии, CASE, проектирования.**
-      * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
-      * [Структурный и объектно-ориентированный подходы к проектированию в CASE-технологиях.](https://github.com/stankin/design-part-1/wiki/exam07-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
-      * [Классификация CASE-средств по функциональной поддержке процессов жизненного цикла.](https://github.com/stankin/design-part-1/wiki/exam07-3) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
-      * [Классификация CASE-средств по категориям инструментов.](https://github.com/stankin/design-part-1/wiki/exam07-4) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-17)
-      * [CASE-средства поддержки процесса сопровождения программных средств.](https://github.com/stankin/design-part-1/wiki/exam07-5) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
-      * [Понятие системы и системной инженерии. Процессы жизненного цикла систем.](https://github.com/stankin/design-part-1/wiki/exam07-6) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-11)
-      * [Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
+      * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
+      * [Структурный и объектно-ориентированный подходы к проектированию в CASE-технологиях.](https://github.com/stankin/design-part-1/wiki/exam07-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
+      * [Классификация CASE-средств по функциональной поддержке процессов жизненного цикла.](https://github.com/stankin/design-part-1/wiki/exam07-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
+      * [Классификация CASE-средств по категориям инструментов.](https://github.com/stankin/design-part-1/wiki/exam07-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-17)
+      * [CASE-средства поддержки процесса сопровождения программных средств.](https://github.com/stankin/design-part-1/wiki/exam07-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
+      * [Понятие системы и системной инженерии. Процессы жизненного цикла систем.](https://github.com/stankin/design-part-1/wiki/exam07-6) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-11)
+      * [Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
 
   * **[Лекция 8.](https://github.com/stankin/design-part-1/wiki/lecture08) Проектирование программного продукта.**
-      * [Понятие интерфейса. Человеко-машинный интерфейс.](https://github.com/stankin/design-part-1/wiki/exam08-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-24)
-      * [Понятие фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-2) [→](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
+      * [Понятие интерфейса. Человеко-машинный интерфейс.](https://github.com/stankin/design-part-1/wiki/exam08-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-24)
+      * [Понятие фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-2) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
 
 * **Лекция 9-10. Основные задачи и методы проектирования программных средств.**
 
     * **[Лекция 9.](https://github.com/stankin/design-part-1/wiki/lecture09) Роль и обязанности архитектора программных средств.**
-      * [Понятие модели системы. Элементы системы и точки зрения.](https://github.com/stankin/design-part-1/wiki/exam09-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-17)
-      * [Модели функциональных точек программного продукта.](https://github.com/stankin/design-part-1/wiki/exam09-2) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-23)
+      * [Понятие модели системы. Элементы системы и точки зрения.](https://github.com/stankin/design-part-1/wiki/exam09-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-17)
+      * [Модели функциональных точек программного продукта.](https://github.com/stankin/design-part-1/wiki/exam09-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-23)
 
     * **[Лекция 10.](https://github.com/stankin/design-part-1/wiki/lecture10) История развития итеративной разработки программных средств.**
-      * [Модели FDD, TDD, MDD в разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam0-1) [→](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-22)
+      * [Модели FDD, TDD, MDD в разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam0-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-22)
 
 * **Лекция 11-12. Математические методы в объектно-ориентированном проектировании.**
     * **Лекция 11. Информационные системы как системы массового обслуживания.**
-      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [→]()
-      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [→]()
+      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [(→)]()
+      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [(→)]()
 
     * **Лекция 12. Понятия исполнительного устройства и очереди в системе массового обслуживания.**
-      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [→]()
-      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [→]()
+      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [(→)]()
+      * [](https://github.com/stankin/design-part-1/wiki/exam0-1) [(→)]()
 
 * **Лекция 13. Отличия понятий связности в применении к классам и объектам. Понятие слоя в проектировании программного обеспечения. Проектирование физического размещения компонентов информационных систем. Распределенная обработка данных и параллельные алгоритмы.**
 * **Лекция 14. Программирование как научная деятельность. Понятие эксперимента в разработке программных средств. Моделирование, прототипирование и исследовательские испытания.**
