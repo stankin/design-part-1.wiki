@@ -22,7 +22,7 @@
 
 ## ИДБ-17-05
 
-Шерматова Милена
+[Шерматова Милена](https://github.com/MilenaShermatova?tab=repositories)
 
 
 1. Плохая система:
