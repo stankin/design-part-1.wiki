@@ -37,7 +37,7 @@
       * [Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
       * [Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.](https://github.com/stankin/design-part-1/wiki/exam03-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-26)
       * [Понятие аутентификации и авторизации. Современные способы и алгоритмы реализации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-28)
-      * [Понятие угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
+      * [Понятие угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
 
     * **[Лекция 4](https://github.com/stankin/design-part-1/wiki/lecture04). Основные стандарты в области разработки моделей и  алгоритмов информационных процессов автоматизированных систем.**
       * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
