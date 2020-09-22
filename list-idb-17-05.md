@@ -10,7 +10,7 @@
 6. [Дындин Никита](https://github.com/NAME/NAME.github.io)
 7. [Зурабишвили Николай](https://github.com/NAME/NAME.github.io)
 8. [Камышева Марина](https://github.com/NAME/NAME.github.io)
-9. [Коршунов Сергей](https://github.com/NAME/NAME.github.io)
+9. [Коршунов Сергей](https://github.com/korshunoffS/korshunoffS.github.io)
 10. [Лазарева Карина](https://github.com/Karina1996/Karina1996.github.io)
 11. [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
 12. [Меликян Георгий](https://github.com/NAME/NAME.github.io)
