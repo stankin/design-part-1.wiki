@@ -101,6 +101,12 @@
 * **[Семинар 4]() Прототипирование в разработке ПО** [(->)](https://github.com/stankin/design-2019/wiki/sem3)
 ***
 ## **Лабораторные работы**
+
+Списки групп для регистрации отчетов о лабораторных работах: 
+[ИДБ-17-05](https://github.com/stankin/design-part-1/wiki/list-idb-17-05) 
+[ИДБ-17-06](https://github.com/stankin/design-part-1/wiki/list-idb-17-06) 
+[ИДБ-17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07) 
+
 * **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) [(->)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
   * GITHUB - информационная система коллективной разработки программных средств
   * RAMUS - программное средство разработки структурно-функциональных моделей
