@@ -2,7 +2,7 @@
 
 Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
 
-1. [Абакумова Александра](https://github.com/NAME/NAME.github.io)
+1. [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io)
 2. [Айтжанов Алишер](https://github.com/NAME/NAME.github.io)
 3. [Гордиенко Анна](https://github.com/NAME/NAME.github.io)
 4. [Горланова Анна](https://github.com/NAME/NAME.github.io)
