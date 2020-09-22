@@ -1,0 +1,25 @@
+## Список ИДБ-107-05
+
+Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
+
+1. [Абакумова Александра](https://github.com/NAME/NAME.github.io)
+2. [Айтжанов Алишер](https://github.com/NAME/NAME.github.io)
+3. [Гордиенко Анна](https://github.com/NAME/NAME.github.io)
+4. [Горланова Анна](https://github.com/NAME/NAME.github.io)
+5. [Гуров Александр](https://github.com/NAME/NAME.github.io)
+6. [Дындин Никита](https://github.com/NAME/NAME.github.io)
+7. [Зурабишвили Николай](https://github.com/NAME/NAME.github.io)
+8. [Камышева Марина](https://github.com/NAME/NAME.github.io)
+9. [Коршунов Сергей](https://github.com/NAME/NAME.github.io)
+10. [Лазарева Карина](https://github.com/NAME/NAME.github.io)
+11. [Мазитов Айнур](https://github.com/NAME/NAME.github.io)
+12. [Меликян Георгий](https://github.com/NAME/NAME.github.io)
+13. [Микешин Сергей](https://github.com/NAME/NAME.github.io)
+14. [Михеева Юлия](https://github.com/NAME/NAME.github.io)
+15. [Муравкин Михаил](https://github.com/NAME/NAME.github.io)
+16. [Николаев Александр](https://github.com/NAME/NAME.github.io)
+17. [Парамонов Андрей](https://github.com/NAME/NAME.github.io)
+18. [Талько Станислав](https://github.com/NAME/NAME.github.io)
+19. [Торхова Анастасия](https://github.com/NAME/NAME.github.io)
+20. [Шерматова Милена](https://github.com/NAME/NAME.github.io)
+21. [Шляпкина Кристина](https://github.com/NAME/NAME.github.io)
