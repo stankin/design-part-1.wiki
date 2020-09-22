@@ -12,7 +12,7 @@
 8. [Камышева Марина](https://github.com/NAME/NAME.github.io)
 9. [Коршунов Сергей](https://github.com/NAME/NAME.github.io)
 10. [Лазарева Карина](https://github.com/Karina1996/Karina1996.github.io)
-11. [Мазитов Айнур](https://github.com/NAME/NAME.github.io)
+11. [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
 12. [Меликян Георгий](https://github.com/NAME/NAME.github.io)
 13. [Микешин Сергей](https://github.com/NAME/NAME.github.io)
 14. [Михеева Юлия](https://github.com/NAME/NAME.github.io)
