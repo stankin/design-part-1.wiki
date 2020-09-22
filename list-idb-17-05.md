@@ -6,7 +6,7 @@
 2. [Айтжанов Алишер](https://github.com/NAME/NAME.github.io)
 3. [Гордиенко Анна](https://github.com/NAME/NAME.github.io)
 4. [Горланова Анна](https://github.com/NAME/NAME.github.io)
-5. [Гуров Александр](https://github.com/NAME/NAME.github.io)
+5. [Гуров Александр](https://github.com/GurovAA/gurovaa.github.io)
 6. [Дындин Никита](https://github.com/NAME/NAME.github.io)
 7. [Зурабишвили Николай](https://github.com/NAME/NAME.github.io)
 8. [Камышева Марина](https://github.com/NAME/NAME.github.io)
