@@ -1,4 +1,5 @@
 Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
+
 А
 1) [Бороздин Никита](https://github.com/NAME/NAME.github.io)
 2) [Вебер Виктория](https://github.com/NAME/NAME.github.io)
