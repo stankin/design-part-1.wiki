@@ -9,8 +9,8 @@
 7) [Кадосин Антон](https://github.com/NAME/NAME.github.io)
 8) [Кайкова Ирина](https://github.com/NAME/NAME.github.io)
 9) [Поздеев Виктор](https://github.com/NAME/NAME.github.io)
-10)[Руденко Антон](https://github.com/NAME/NAME.github.io)
-11)[Федотов Николай](https://github.com/NAME/NAME.github.io)
+10) [Руденко Антон](https://github.com/NAME/NAME.github.io)
+11) [Федотов Николай](https://github.com/NAME/NAME.github.io)
 12) [Филиппов Юрий](https://github.com/NAME/NAME.github.io)
 
 Б
