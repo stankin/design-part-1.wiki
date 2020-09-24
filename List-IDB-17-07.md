@@ -2,7 +2,7 @@
 Сюда необходимо вписать адреса личных страниц с отчетами о лабораторных.
 
 А
-1) [Бороздин Никита](https://github.com/NAME/NAME.github.io)
+1) [Бороздин Никита](https://github.com/oyway6173/borozdin.github.io)
 2) [Вебер Виктория](https://github.com/NAME/NAME.github.io)
 3) [Гулан Адриан](https://github.com/NAME/NAME.github.io)
 4) [Ефремов Александр](https://github.com/NAME/NAME.github.io)
