@@ -25,3 +25,4 @@
 7) [Шалаев Данил](https://github.com/NAME/NAME.github.io)
 8) [Шаров Михаил](https://github.com/NAME/NAME.github.io)
 9) [Шаховцев Даниил](https://github.com/NAME/NAME.github.io)
+D
