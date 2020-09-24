@@ -10,7 +10,7 @@
 6) [Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io)
 7) [Кадосин Антон](https://github.com/KIllyzard/Kadosin.io)
 8) [Кайкова Ирина](https://github.com/NAME/NAME.github.io)
-9) [Поздеев Виктор](https://github.com/NAME/NAME.github.io)
+9) [Поздеев Виктор](https://github.com/viktorpozdeev/-viktorpozdeev-.github.io)
 10) [Руденко Антон](https://github.com/NAME/NAME.github.io)
 11) [Федотов Николай](https://github.com/FedNickS/fedotov.github.io)
 12) [Филиппов Юрий](https://github.com/monpase007/laba.github.io)
