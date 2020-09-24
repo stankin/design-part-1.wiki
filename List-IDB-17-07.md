@@ -6,7 +6,7 @@
 2) [Вебер Виктория](https://github.com/NAME/NAME.github.io)
 3) [Гулан Адриан](https://github.com/NAME/NAME.github.io)
 4) [Ефремов Александр](https://github.com/NAME/NAME.github.io)
-5) [Жиделев Илья](https://github.com/NAME/NAME.github.io)
+5) [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io)
 6) [Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io)
 7) [Кадосин Антон](https://github.com/KIllyzard/Kadosin.io)
 8) [Кайкова Ирина](https://github.com/NAME/NAME.github.io)
