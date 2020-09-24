@@ -13,7 +13,7 @@
 9) [Поздеев Виктор](https://github.com/NAME/NAME.github.io)
 10) [Руденко Антон](https://github.com/NAME/NAME.github.io)
 11) [Федотов Николай](https://github.com/FedNickS/fedotov.github.io)
-12) [Филиппов Юрий](https://github.com/NAME/NAME.github.io)
+12) [Филиппов Юрий](https://github.com/monpase007/laba.github.io)
 
 Б
 1) [Кривопалова Майя](https://github.com/NAME/NAME.github.io)
