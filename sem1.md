@@ -273,7 +273,7 @@
 * Уместность: через месяц Halloween.
 * Ограниченность по времени: месяц.
 
-7. [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io), [Дындин Никита], [Муравкин Михаил](https://github.com/morningstar0let/MuravkinRep)
+7. [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io), [Дындин Никита](https://github.com/Sw3nk/DyndinNickita.github.io.git), [Муравкин Михаил](https://github.com/morningstar0let/MuravkinRep)
 
 **1. "Плохая" система без цели** — Тетрадь.
 
