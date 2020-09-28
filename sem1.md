@@ -224,8 +224,8 @@
 	* Значимость: выполнение данной цели ускорит обслуживание клиента и упростит работу банка. 
 	* Ограниченность во времени: имеется (до конца текущего квартала).
 
-5. [Горланова Анна](https://github.com/GorlanovaAV/gorlanovaAV.github.io), 
-[Камышева Марина]()
+6. [Горланова Анна](https://github.com/GorlanovaAV/gorlanovaAV.github.io), 
+[Камышева Марина](https://github.com/KamyshevaMarina/marina.github.io)
 
  **1. "Плохая" система без цели** - Дорога. 
 
