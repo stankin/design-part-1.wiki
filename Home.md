@@ -27,15 +27,15 @@
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
      * [Понятия алгоритма, программы, логического и физического объекта.](https://github.com/stankin/design-part-1/wiki/exam02-5)
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
-     * [Понятие вычислительной сложности алгоритма. Связанные показатели качества программных средств](https://github.com/stankin/design-part-1/wiki/exam02-6)
+     * [Понятие вычислительной сложности алгоритма. Связанные показатели качества программных средств.](https://github.com/stankin/design-part-1/wiki/exam02-6)
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-19)
 
-* **[Лекция 3-4.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) Проектная документация на ИС**
+* **[Лекция 3-4.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) Проектная документация на информационные системы**
 
-    * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения.** 
+    * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения автоматизированных систем.** 
       * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
       * [Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
-      * [Понятие комплекса средств автоматизации. Основные виды технического обеспечения.](https://github.com/stankin/design-part-1/wiki/exam03-6) [(→)]https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-10)
+      * [Понятие комплекса средств автоматизации. Основные виды технического обеспечения.](https://github.com/stankin/design-part-1/wiki/exam03-6) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-10)
       * [Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.](https://github.com/stankin/design-part-1/wiki/exam03-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-26)
       * [Понятие аутентификации и авторизации. Современные способы и алгоритмы реализации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-28)
       * [Понятия угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
