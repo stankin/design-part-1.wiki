@@ -437,7 +437,7 @@
   * R – MES оперативное управление производством.
   * T – Не более 6 месяцев.
 
-[Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io)
+[Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io), [Кайкова Ирина](https://github.com/IrinaKaykova/KaikovaIV.github.io)
 
 **1. Плохая система** – стол. Нет цели,
 
