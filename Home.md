@@ -35,12 +35,14 @@
     * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения.** 
       * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
       * [Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
+      * [Понятие комплекса средств автоматизации. Основные виды технического обеспечения.](https://github.com/stankin/design-part-1/wiki/exam03-6) [(→)]https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-10)
       * [Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.](https://github.com/stankin/design-part-1/wiki/exam03-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-26)
       * [Понятие аутентификации и авторизации. Современные способы и алгоритмы реализации.](https://github.com/stankin/design-part-1/wiki/exam03-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-28)
-      * [Понятие угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
+      * [Понятия угрозы, атаки и уязвимости в информационных системах. Модель нарушителя, парирование угроз и защита информации.](https://github.com/stankin/design-part-1/wiki/exam03-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
 
     * **[Лекция 4](https://github.com/stankin/design-part-1/wiki/lecture04). Основные стандарты в области разработки моделей и  алгоритмов информационных процессов автоматизированных систем.**
-      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
+      * [Методы семиотики в проектировании](https://github.com/stankin/design-part-1/wiki/exam04-1)
+      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
       * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 
 * **[Лекция 5-6.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf) Методологии проектирования ИС**
