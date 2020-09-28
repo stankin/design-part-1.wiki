@@ -1,4 +1,4 @@
-**[Лекция 2](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_02_20200924.pdf). Методологии проектирования.** 
+**[📖  Лекция 2. Методологии проектирования.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_02_20200924.pdf)** 
 
 **Содержание**
 * [Системный подход и системный анализ. Понятия субъекта и объекта.](https://github.com/stankin/design-part-1/wiki/exam02-1)
@@ -14,4 +14,4 @@
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-19)
 
 **Дополнительные материалы**
-* [Системный анализ. Лекция З.А.Кучкарова](https://www.youtube.com/watch?v=PC9zGftBH14)
+* [🎦 Системный анализ. Лекция З.А.Кучкарова](https://www.youtube.com/watch?v=PC9zGftBH14)
