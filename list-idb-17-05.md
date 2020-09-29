@@ -22,4 +22,4 @@
 18. [Талько Станислав](https://github.com/StanislavTalko/StanislavTalko.github.io)
 19. [Торхова Анастасия](https://github.com/NAME/NAME.github.io)
 20. [Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io)
-21. [Шляпкина Кристина](https://github.com/NAME/NAME.github.io)
+21. [Шляпкина Кристина](https://github.com/kristyashh/kristyashh.github.io)
