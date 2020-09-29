@@ -15,7 +15,7 @@
 11. [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
 12. [Меликян Георгий](https://github.com/GeorgeMelikyan/design.github.io)
 13. [Микешин Сергей](https://github.com/NAME/NAME.github.io)
-14. [Михеева Юлия](https://github.com/NAME/NAME.github.io)
+14. [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io.)
 15. [Муравкин Михаил](https://github.com/morningstar0let/-morningstar0let.github.io)
 16. [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
 17. [Парамонов Андрей](https://github.com/NAME/NAME.github.io)
