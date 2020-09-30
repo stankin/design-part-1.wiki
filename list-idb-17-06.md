@@ -10,7 +10,7 @@
 6) [Максимова О.В.](https://github.com/NAME/NAME.github.io)
 7) [Мельникова В.В.](https://github.com/NAME/NAME.github.io)
 8) [Мигунов Н.А.](https://github.com/NAME/NAME.github.io)
-9) [Овчинников К.Д.](https://github.com/NAME/NAME.github.io)
+9) [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 10) [Сахабетдинов М.Х.](https://github.com/NAME/NAME.github.io)
 11) [Шульга Н.Ю.](https://github.com/NAME/NAME.github.io)
 
