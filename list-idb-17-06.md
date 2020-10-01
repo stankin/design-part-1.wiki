@@ -5,7 +5,7 @@
 1) [Волков А.С.](https://github.com/alexvolk228/VolkovAlexey.github.io)
 2) [Иванкин Ф.А.](https://github.com/Fedosds/projectivity)
 3) [Клычков И.А.](https://github.com/WonderTruffle/Klychkov.github.io)
-4) [Кузьмина В.А.](https://github.com/NAME/NAME.github.io)
+4) [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io)
 5) [Куличкина Ю.О.](https://github.com/NAME/NAME.github.io)
 6) [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
 7) [Мельникова В.В.](https://github.com/NAME/NAME.github.io)
