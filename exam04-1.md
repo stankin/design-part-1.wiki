@@ -72,7 +72,7 @@
 Так как смысл построения семантического треугольника я уже разобрал выше, рассмотрим какой-либо знак, как класс. Например, предупреждающий знак ПДД - *белый треугольник с красной границей.*
 
 <p align="center">
-  <img src="https://ondoclub.ru/wp-content/uploads/vse-dorozhnye-znaki-dlya-peshehodov_10.jpg">
+  <img src="https://ondoclub.ru/wp-content/uploads/vse-dorozhnye-znaki-dlya-peshehodov_10.jpg" width="200">
 </p>
 
 <img src="https://ondoclub.ru/wp-content/uploads/vse-dorozhnye-znaki-dlya-peshehodov_10.jpg" width="200">
