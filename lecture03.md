@@ -1,4 +1,4 @@
-**[📖 Лекция 3. Стадии, документы, виды обеспечения автоматизированных систем.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_03_20201001.pdf)** [(->)](https://github.com/okoff/okoff.github.io/blob/master/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_03_20201001.pdf)
+**[📖 Лекция 3. Стадии, документы, виды обеспечения автоматизированных систем.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_03_20201001.pdf)**
 
 **Содержание**
 * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
