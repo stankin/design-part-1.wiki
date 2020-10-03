@@ -89,19 +89,41 @@
 
 * **Лекции 13-14. Научные методы в проектировании.**
 
-    * **[Лекция 13.](https://github.com/stankin/design-part-1/wiki/lecture13) Топология информационных систем**
-      * [Математическое и инженерное понятия топологии](https://github.com/stankin/design-part-1/wiki/exam13-1) [(→)]()
-      * [Отличия понятий связности в применении к классам и объектам.](https://github.com/stankin/design-part-1/wiki/exam13-2) [(→)]()
-      * [Понятие слоя в проектировании программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam13-3) [(→)]()
-      * [Проектирование физического размещения компонентов информационных систем.](https://github.com/stankin/design-part-1/wiki/exam13-4) [(→)]()
-      * [Распределенная обработка данных и параллельные алгоритмы.](https://github.com/stankin/design-part-1/wiki/exam13-5) [(→)]()
-      * Понятия сервиса, веб-сервиса, серви-ориентированной и микросервисной архитектуры. Поддерживающие протоколы прикладного уровня. (Лазарева Карина)
+    * **[Лекция 13.](https://github.com/stankin/design-part-1/wiki/lecture13) Топология информационных систем.**
+      * [Математическое и инженерное понятия топологии](https://github.com/stankin/design-part-1/wiki/exam13-1) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_01)
+      * [Отличия понятия связности в применении к классам и объектам.](https://github.com/stankin/design-part-1/wiki/exam13-2) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_06)
+      * [Понятие слоя в проектировании программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam13-3) 
+      * [Проектирование физического размещения компонентов информационных систем.](https://github.com/stankin/design-part-1/wiki/exam13-4) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_22)
+      * [Распределенная обработка данных и параллельные алгоритмы.](https://github.com/stankin/design-part-1/wiki/exam13-5)
+      * Понятия сервиса, веб-сервиса, сервис-ориентированной и микросервисной архитектуры. Поддерживающие протоколы прикладного уровня. (Лазарева Карина)
 
-* **Лекция 14. Программирование как научная деятельность. Понятие эксперимента в разработке программных средств. Моделирование, прототипирование и исследовательские испытания.**
+    * **[Лекция 14.](https://github.com/stankin/design-part-1/wiki/lecture14) Программирование как научная деятельность.** 
+       * [Понятия интеллекта, мышления, знаний](https://github.com/stankin/design-part-1/wiki/exam14-1)
+       * [Понятия научного знания, экспликации и импликации.](https://github.com/stankin/design-part-1/wiki/exam14-2)
+       * [Понятие эксперимента в разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam14-3) 
+       * [Основные категории прототипов.](https://github.com/stankin/design-part-1/wiki/exam14-4)
+       * [Моделирование, прототипирование и исследовательские испытания.](https://github.com/stankin/design-part-1/wiki/exam14-5)
 
-* **Лекция 15. Тестирование программных средств. Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств. Тестовые наборы данных, эмуляторы и симуляторы. Роль пользователя в проведении испытаний**
-* **Лекция 16. Локальные, удаленные и распределенные базы данных. Простые и распределенные транзакции. Распределенные реестры и технологии блокчейн. Понятия блокировки и конфликта транзакций.**
-***
+* **Лекции 15-16. Методы и технологии испытаний информационных систем**
+
+    * **[Лекция 15.](https://github.com/stankin/design-part-1/wiki/lecture15) Тестирование программных средств.** 
+       * [Понятие и виды испытаний автоматизированных систем](github.com/stankin/design-part-1/wiki/exam15-1)
+       * [Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam15-2) 
+       * [Тестовые наборы данных, эмуляторы и симуляторы.](https://github.com/stankin/design-part-1/wiki/exam15-3)) 
+       * [Технологии модульного тестирования (Unit Tests). Возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-4)
+[(->}](https://github.com/stankin/design-2019/wiki/exam_14)
+       * [Технологии интеграционного тестирования. Назначение, возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-5)
+[(->}](https://github.com/stankin/design-2019/wiki/exam_16)
+
+    * **[Лекция 16.](https://github.com/stankin/design-part-1/wiki/lecture16) Архитектурные ограничения на тестирования и испытания.**
+       * [Локальные, удаленные и распределенные базы данных.](https://github.com/stankin/design-part-1/wiki/exam16-1) 
+       * [Простые и распределенные транзакции](https://github.com/stankin/design-part-1/wiki/exam16-2) . 
+       * [Распределенные реестры и технологии блокчейн.](https://github.com/stankin/design-part-1/wiki/exam16-3)  
+       * [Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4) 
+
 ## **Семинары**
 * **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) Целеполагание в анализе, проектировании, проектах** [(->)](https://github.com/stankin/design-1/wiki/sem1)
 * **[Семинар 2](https://github.com/stankin/design-part-1/wiki/sem2) Методы семиотики в проектировании** [(->)](https://github.com/stankin/design-2019/wiki/sem1)
