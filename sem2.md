@@ -16,7 +16,7 @@
 В помощь:
 * [Лекция 2](https://github.com/stankin/design-part-1/wiki/lecture02), [слайд 18](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_02_20200924.pdf#page=18)
 * [Реферат](https://github.com/stankin/design-part-1/wiki/exam04-1)
-* Материалы прошлого [(->)](https://github.com/stankin/design-2/wiki/sem1) и позапрошлого [(->)](https://github.com/stankin/design-2/wiki/sem1-2019) учебных годов
+* Материалы [прошлого](https://github.com/stankin/design-2/wiki/sem1) и [позапрошлого](https://github.com/stankin/design-2/wiki/sem1-2019) учебных годов
 
 # ИДБ-17-05
 
@@ -79,7 +79,7 @@
 
 # ИДБ-17-06
 
-## [Клычков Илья](https://github.com/WonderTruffle/Klychkov.github.io),
+## [Клычков Илья](https://github.com/WonderTruffle/Klychkov.github.io)
 
 * Правильное общее-частное:  Электронная музыка(направление) - Drum&Bass(жанр) - Neurofunk(поджанр).
 * **Не**правильное общее-частное: Рок музыка(направление) - метал(жанр) - громкая музыка(характеристика).
