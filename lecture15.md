@@ -1,0 +1,10 @@
+**[Лекция 15.]() Тестирование программных средств.** 
+
+**Содержание:**
+* [Понятие и виды испытаний автоматизированных систем](github.com/stankin/design-part-1/wiki/exam15-1)
+* [Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam15-2) 
+* [Тестовые наборы данных, эмуляторы и симуляторы.](https://github.com/stankin/design-part-1/wiki/exam15-3) 
+* [Технологии модульного тестирования (Unit Tests). Возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-4)
+[(->)](https://github.com/stankin/design-2019/wiki/exam_14)
+* [Технологии интеграционного тестирования. Назначение, возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-5)
+[(->)](https://github.com/stankin/design-2019/wiki/exam_16)
