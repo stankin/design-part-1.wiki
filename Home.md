@@ -24,8 +24,8 @@
      * Понятия алгоритма, программы, логического и физического объекта. (Николаев Александр)
      * Понятие вычислительной сложности алгоритма. Связанные показатели качества программных средств. (Максимова Ольга)
 
-* **Лекции 3-4.Проектная документация на информационные системы** 
-[(->](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) 
+* **Лекции 3-4. Проектная документация на информационные системы** 
+[(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) 
 
     * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения автоматизированных систем.** 
       * [Виды документов на автоматизированные системы. Требования к содержанию и оформлению.](https://github.com/stankin/design-part-1/wiki/exam03-1) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
@@ -45,10 +45,10 @@
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 
 * **Лекции 5-6. Методологии проектирования программных и информационных средств**
-[(->)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
+[(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
 
   * **[Лекция 5.](https://github.com/stankin/design-part-1/wiki/lecture05) Проектирование и разработка программных средств.**
-      * [Понятие метода и методологии. Основное назначение современных методологий проектирования.](https://github.com/stankin/design-part-1/wiki/exam05-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
+      * Понятие метода и методологии. Основное назначение современных методологий проектирования. (Остапюк Виктор)
       * [Концепция зрелости процессов в методологиии CMMI. Основные элементы цикла Деминга (PDCA)](https://github.com/stankin/design-part-1/wiki/exam05-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
       * [Назначение и способы применения методологий RUP, Agile, XP, Scrum в разработке программных средств](https://github.com/stankin/design-part-1/wiki/exam05-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-8)
       
@@ -58,7 +58,7 @@
       * Аналитические информационные системы. Назначение и основные методы построения (OLAP). (Шерматова Милена)
       * [Понятие онтологии и семантической сети. Применение онтологий в проектировании информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-4) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12)
 
-* **Лекции 7-8. CASE-средства проектирования** [(->)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
+* **Лекции 7-8. CASE-средства проектирования** [(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
 
   * **[Лекция 7.](https://github.com/stankin/design-part-1/wiki/lecture07) Понятие инженерии, CASE, проектирования.**
       * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
@@ -80,16 +80,24 @@
 
     * **[Лекция 10.](https://github.com/stankin/design-part-1/wiki/lecture10) История развития итеративной разработки программных средств.**
       * Модели FDD, TDD, MDD в разработке программных средств. (Мазитов Айнур)
+      * [Способы декомпозиции прецедентов (Use Case) и ее изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-2) [(→)]()
+      * [Основные части описания прецедентов (Use Case) и их изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-3) [(→)]()
+      * [Понятия исключения и расширения, их графическое выражение в диаграммах UML.](https://github.com/stankin/design-part-1/wiki/exam10-4) [(→)]()
 
 * **Лекции 11-12. Математические методы в объектно-ориентированном проектировании.**
     
     * **[Лекция 11.](https://github.com/stankin/design-part-1/wiki/lecture11) Информационные системы как системы массового обслуживания.**
-      * [](https://github.com/stankin/design-part-1/wiki/exam11-1) [(→)]()
-      * [](https://github.com/stankin/design-part-1/wiki/exam11-1) [(→)]()
+      * [Понятие потока информации и его математическая интерпретация. Способы описания информационных потоков в UML.](https://github.com/stankin/design-part-1/wiki/exam11-1) [(→)]()
+      * [Равномерное, нормальное и экспоненциальное распределения, типовые приемы и способы их применения в задачах имитационного моделирования.](https://github.com/stankin/design-part-1/wiki/exam11-2) [(→)]()
+      * [Метод Монте-Карло, способы его применения в имитационном моделировании и реализации с помощью объектно-ориентированного подхода.](https://github.com/stankin/design-part-1/wiki/exam11-3) [(→)]()
+      * [Понятие погрешности при выполнении инженерных расчетов. Погрешности метода, погрешности измерений и погрешности вычислений.](https://github.com/stankin/design-part-1/wiki/exam11-4) [(→)]()
 
     * **[Лекция 12.](https://github.com/stankin/design-part-1/wiki/lecture12) Понятия исполнительного устройства и очереди в системе массового обслуживания.**
-      * [](https://github.com/stankin/design-part-1/wiki/exam12-1) [(→)]()
-      * [](https://github.com/stankin/design-part-1/wiki/exam12-1) [(→)]()
+      * [Понятие очереди в теории массового обслуживания. Виды и способы организации очередей в объектно-ориентированном программировании.](https://github.com/stankin/design-part-1/wiki/exam12-1) [(→)]()
+      * [Понятия очереди, стека и кучи в объектно-ориентированном программировании. Назначение и способы реализации.](https://github.com/stankin/design-part-1/wiki/exam12-2) [(→)]()
+      * [Основные способы реализации алгоритмов имитационного моделирования для очередей.](https://github.com/stankin/design-part-1/wiki/exam12-3) [(→)]()
+      * [Основные практические приемы применения теории массового обслуживания в гибкой разработке программных средств (Scrum).](https://github.com/stankin/design-part-1/wiki/exam12-4) [(→)]()
+      * [Понятие исполнительного устройства в теории массового обслуживания. способы реализации алгоритмов имитационного моделирования для исполнительных устройств.](https://github.com/stankin/design-part-1/wiki/exam12-5) [(→)]()
 
 * **Лекции 13-14. Научные методы в проектировании.**
 
@@ -118,9 +126,9 @@
        * [Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam15-2) 
        * [Тестовые наборы данных, эмуляторы и симуляторы.](https://github.com/stankin/design-part-1/wiki/exam15-3) 
        * [Технологии модульного тестирования (Unit Tests). Возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-4)
-[(->)](https://github.com/stankin/design-2019/wiki/exam_14)
+[(→)](https://github.com/stankin/design-2019/wiki/exam_14)
        * [Технологии интеграционного тестирования. Назначение, возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-5)
-[(->)](https://github.com/stankin/design-2019/wiki/exam_16)
+[(→)](https://github.com/stankin/design-2019/wiki/exam_16)
 
     * **[Лекция 16.](https://github.com/stankin/design-part-1/wiki/lecture16) Архитектурные ограничения на тестирование и испытания.**
        * [Локальные, удаленные и распределенные базы данных.](https://github.com/stankin/design-part-1/wiki/exam16-1) 
@@ -129,10 +137,10 @@
        * [Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4) 
 
 ## **Семинары**
-* **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) Целеполагание в анализе, проектировании, проектах** [(->)](https://github.com/stankin/design-1/wiki/sem1)
-* **[Семинар 2](https://github.com/stankin/design-part-1/wiki/sem2) Методы семиотики в проектировании** [(->)](https://github.com/stankin/design-2019/wiki/sem1)
-* **[Семинар 3](https://github.com/stankin/design-part-1/wiki/sem3) Управление в гибкой разработке ПО, методы Канбан и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)** [(->)](https://github.com/stankin/design-2019/wiki/sem2)
-* **[Семинар 4](https://github.com/stankin/design-part-1/wiki/sem4) Прототипирование в разработке ПО** [(->)](https://github.com/stankin/design-2019/wiki/sem3)
+* **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) Целеполагание в анализе, проектировании, проектах** [(→)](https://github.com/stankin/design-1/wiki/sem1)
+* **[Семинар 2](https://github.com/stankin/design-part-1/wiki/sem2) Методы семиотики в проектировании** [(→)](https://github.com/stankin/design-2019/wiki/sem1)
+* **[Семинар 3](https://github.com/stankin/design-part-1/wiki/sem3) Управление в гибкой разработке ПО, методы Канбан и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)** [(→)](https://github.com/stankin/design-2019/wiki/sem2)
+* **[Семинар 4](https://github.com/stankin/design-part-1/wiki/sem4) Прототипирование в разработке ПО** [(→)](https://github.com/stankin/design-2019/wiki/sem3)
 ***
 
 ## **Лабораторные работы**
@@ -142,7 +150,7 @@
 [ИДБ-17-06](https://github.com/stankin/design-part-1/wiki/list-idb-17-06) 
 [ИДБ-17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07) 
 
-* **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) [(->)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
+* **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) [(→)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
   * GITHUB - информационная система коллективной разработки программных средств
   * RAMUS - программное средство разработки структурно-функциональных моделей
   * PLANTUML - программное средство автоматической генерации UML-диаграмм
