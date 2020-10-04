@@ -37,8 +37,12 @@
 
     * **[Лекция 4](https://github.com/stankin/design-part-1/wiki/lecture04). Стандартизация в области разработки моделей и алгоритмов информационных процессов.**
       * Методы семиотики в проектировании. (Журкин Павел)
-      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
-      * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
+      * [Понятия стандартизации и гармонизации. Виды документов по стандартизации.](https://github.com/stankin/design-part-1/wiki/exam04-2)
+      * [Понятия нотации, диаграммы, легенды. Основные виды нотаций и их описания.](https://github.com/stankin/design-part-1/wiki/exam04-3) 
+      * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-4) 
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
+      * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-5) 
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 
 * **Лекции 5-6. Методологии проектирования программных и информационных средств**
 [(->)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
@@ -110,7 +114,7 @@
 * **Лекции 15-16. Методы и технологии испытаний информационных систем**
 
     * **[Лекция 15.](https://github.com/stankin/design-part-1/wiki/lecture15) Тестирование программных средств.** 
-       * [Понятие и виды испытаний автоматизированных систем](github.com/stankin/design-part-1/wiki/exam15-1)
+       * [Понятие и виды испытаний автоматизированных систем.Программы и методики испытаний.](github.com/stankin/design-part-1/wiki/exam15-1)
        * [Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam15-2) 
        * [Тестовые наборы данных, эмуляторы и симуляторы.](https://github.com/stankin/design-part-1/wiki/exam15-3) 
        * [Технологии модульного тестирования (Unit Tests). Возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-4)
