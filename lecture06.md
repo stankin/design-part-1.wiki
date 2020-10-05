@@ -2,11 +2,16 @@
 
 **Содержание**
 
-* [Объектные, реляционные и объектно-реляционные СУБД. Преобразование моделей и особенности проектирования смешанных информационных систем](https://github.com/stankin/design-part-1/wiki/exam06-1) 
+* [Объектные, реляционные и объектно-реляционные СУБД. Преобразование моделей и особенности проектирования смешанных информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-1) 
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-13)
-* [Фактографические информационные системы. Назначение и основные методы построения (OLTP)](https://github.com/stankin/design-part-1/wiki/exam06-2) 
+* [Фактографические информационные системы. Назначение и основные методы построения (OLTP).](https://github.com/stankin/design-part-1/wiki/exam06-2) 
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
-* [Аналитические информационные системы. Назначение и основные методы построения (OLAP)](https://github.com/stankin/design-part-1/wiki/exam06-3) 
+* [Аналитические информационные системы. Назначение и основные методы построения (OLAP).](https://github.com/stankin/design-part-1/wiki/exam06-3) 
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-5)
-* [Понятие онтологии и семантической сети. Применение онтологий в проектировании информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-4) 
-[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12)
+* [Понятия онтологии и семантической сети. Применение онтологий в проектировании информационных систем.](https://github.com/stankin/design-part-1/wiki/exam06-4) 
+[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_11)
+* [Основные синтаксические конструкции языков XML, XSD, JSON. Назначение и варианты использования.](https://github.com/stankin/design-part-1/wiki/exam06-5)
+[(→)](https://github.com/stankin/design-2019/wiki/exam_09) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_11) 
+[(→)](https://github.com/stankin/design-2019/wiki/exam_10)
