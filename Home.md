@@ -69,7 +69,7 @@
 
 * **Лекции 7-8. CASE-средства проектирования** [(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
 
-  * **[Лекция 7.](https://github.com/stankin/design-part-1/wiki/lecture07) Понятие инженерии, CASE, проектирования.**
+  * **[Лекция 7.](https://github.com/stankin/design-part-1/wiki/lecture07) Понятия инженерии, CASE, проектирования.**
       * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
       * [Структурный и объектно-ориентированный подходы к проектированию в CASE-технологиях.](https://github.com/stankin/design-part-1/wiki/exam07-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
       * [Классификация CASE-средств по функциональной поддержке процессов жизненного цикла.](https://github.com/stankin/design-part-1/wiki/exam07-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
