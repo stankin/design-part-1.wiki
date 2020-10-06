@@ -1,4 +1,5 @@
 ## Лабораторная №2 - [определение подсистемы и надсистемы](https://github.com/stankin/design-1/wiki/sem2)
+## Пояснения по лабораторной № 2 - [https://github.com/stankin/design-part-1/wiki/lab2_task]
 
 ### Определение надсистемы (среды функционирования)
 - Создание новой модели в РАМУС из шаблона ["Plan-Do-Check"](https://github.com/okoff/okoff.github.io/blob/master/oop/lab2/pdc.rsf)
