@@ -1,1 +1,1 @@
-https://github.com/stankin/design-part-1/wiki/lab2
+##
