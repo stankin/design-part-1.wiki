@@ -176,11 +176,14 @@
 [ИДБ-17-06](https://github.com/stankin/design-part-1/wiki/list-idb-17-06) 
 [ИДБ-17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07) 
 
-* **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) [(→)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
+* **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) 
+[(→)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
   * GITHUB - информационная система коллективной разработки программных средств
   * RAMUS - программное средство разработки структурно-функциональных моделей
   * PLANTUML - программное средство автоматической генерации UML-диаграмм
-* **[Лабораторная 2](https://github.com/stankin/design-1/wiki/lab-2) Определение подсистемы и надсистемы**
+
+* **[Лабораторная 2](https://github.com/stankin/design-part-1/wiki/lab2) 
+[(→)](https://github.com/stankin/design-1/wiki/lab-1) Определение подсистемы и надсистемы**
   * Определение надсистемы (среды функционирования)
   * Определение автоматизируемых видов деятельности
   * Описание участников автоматизируемой деятельности
