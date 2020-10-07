@@ -22,7 +22,7 @@
 5) [Молдобаев И.С.](https://github.com/NAME/NAME.github.io)
 6) [Мулляминов Р.З.](https://github.com/NAME/NAME.github.io)
 7) [Никитин Г.А.](https://github.com/NAME/NAME.github.io)
-8) [Остапюк В.А.](https://github.com/NAME/NAME.github.io)
+8) [Остапюк В.А.](https://github.com/PQlavka/victor.github.io)
 9) [Петров Н.О.](https://github.com/NAME/NAME.github.io)
 10) [Силавский Б.В.](https://github.com/NAME/NAME.github.io)
 11) [Сомова Е.В.](https://github.com/NAME/NAME.github.io)
