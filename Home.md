@@ -80,12 +80,21 @@
 
   * **[Лекция 8.](https://github.com/stankin/design-part-1/wiki/lecture08) Проектирование программного продукта.**
       * Понятие интерфейса. Человеко-машинный интерфейс. (Горланова Анна)
-      * [Понятие фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-2) [(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
+      * [Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2)
+      * [Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3)
+      * [Программные интерфейсы приложений (API).](https://github.com/stankin/design-part-1/wiki/exam08-4)
+      * [Технологические интерфейсы оконечного оборудования (DTE).](https://github.com/stankin/design-part-1/wiki/exam08-5)
+      * [Понятия фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-6) 
+[(→)](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
 
 * **Лекции 9-10. Основные задачи и методы проектирования программных средств.**
 
     * **[Лекция 9.](https://github.com/stankin/design-part-1/wiki/lecture09) Роль и обязанности архитектора программных средств.**
-      * [Модели функциональных точек программного продукта.](https://github.com/stankin/design-part-1/wiki/exam09-2) 
+      * [Понятия архитектуры и ее описания.](https://github.com/stankin/design-part-1/wiki/exam09-1) 
+      * [Понятие референтной модели. Основные источники бизнес-идей и методы ТРИЗ.](https://github.com/stankin/design-part-1/wiki/exam09-2) 
+      * [Модели качества программных средств и программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam09-3) 
+      * [Понятия авторского надзора и сопровождения программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam09-4) 
+      * [Модели функциональных точек программного продукта.](https://github.com/stankin/design-part-1/wiki/exam09-5) 
 [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-23)
 
     * **[Лекция 10.](https://github.com/stankin/design-part-1/wiki/lecture10) История развития итеративной разработки программных средств.**
@@ -162,11 +171,12 @@
        * [Распределенные реестры и технологии блокчейн.](https://github.com/stankin/design-part-1/wiki/exam16-3)  
        * [Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4) 
 
+---
 ## **Семинары**
 * **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) Целеполагание в анализе, проектировании, проектах** [(→)](https://github.com/stankin/design-1/wiki/sem1)
 * **[Семинар 2](https://github.com/stankin/design-part-1/wiki/sem2) Методы семиотики в проектировании** [(→)](https://github.com/stankin/design-2019/wiki/sem1)
-* **[Семинар 3](https://github.com/stankin/design-part-1/wiki/sem3) Управление в гибкой разработке ПО, методы Канбан и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)** [(→)](https://github.com/stankin/design-2019/wiki/sem2)
-* **[Семинар 4](https://github.com/stankin/design-part-1/wiki/sem4) Прототипирование в разработке ПО** [(→)](https://github.com/stankin/design-2019/wiki/sem3)
+* **[Семинар 3](https://github.com/stankin/design-part-1/wiki/sem3) Управление в гибкой разработке программного обеспечения, методы Канбан и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)** [(→)](https://github.com/stankin/design-2019/wiki/sem2)
+* **[Семинар 4](https://github.com/stankin/design-part-1/wiki/sem4) Прототипирование в разработке программного обеспечения** [(→)](https://github.com/stankin/design-2019/wiki/sem3)
 ***
 
 ## **Лабораторные работы**
@@ -176,6 +186,7 @@
 [ИДБ-17-06](https://github.com/stankin/design-part-1/wiki/list-idb-17-06) 
 [ИДБ-17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07) 
 
+### Модуль 1
 * **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) 
 [(→)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
   * GITHUB - информационная система коллективной разработки программных средств
@@ -191,8 +202,11 @@
   * Описание хранилищ данных
   * Описание взаимодействия участников автоматизируемой деятельности
   * Завершение идентификации всех потоков
+
+---
+### Модуль 2
 * **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/lab5) Деловая игра - вход в спринт (Разработка алгоритма и описания процедуры в выбранном проекте)**
-  * Регистрация истории как отдельной задачм проекта
+  * Регистрация истории как отдельной задачи проекта
   * Разбитие задачи истории на подзадачи - процедуры
   * Разбитие задачи истории на подзадачи - страницы
   * Разбитие задачи истории на подзадачи - тесты
@@ -219,8 +233,8 @@
   * Регистрация всех выявленных несоответствий требованиям	
   * Принятие решения по всем выявленным несоответствиям требованиям	
   * Проведение демонстрации результатов спринта владельцу продукта и другим заинтересованным лицам
-***
 
+***
 ## **Зачёт**
 Зачёт проводится в очно-заочной форме, а оценка имеет интегрированный характер (в первую очередь учитываются оценки за модули).
 
