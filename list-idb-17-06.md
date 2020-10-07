@@ -18,7 +18,7 @@
 1) [Журавлев Д.А.](https://github.com/NAME/NAME.github.io)
 2) [Иванов А.Э.](https://github.com/NAME/NAME.github.io)
 3) [Карондеев Д.М.](https://github.com/NAME/NAME.github.io)
-4) [Медведев И.Ф.](https://github.com/NAME/NAME.github.io)
+4) [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io)
 5) [Молдобаев И.С.](https://github.com/NAME/NAME.github.io)
 6) [Мулляминов Р.З.](https://github.com/NAME/NAME.github.io)
 7) [Никитин Г.А.](https://github.com/NAME/NAME.github.io)
