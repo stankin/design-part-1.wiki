@@ -149,7 +149,7 @@
 
     * **[Лекция 14.](https://github.com/stankin/design-part-1/wiki/lecture14) Программирование как научная деятельность.** 
        * [Понятия интеллекта, мышления, знаний](https://github.com/stankin/design-part-1/wiki/exam14-1)
-       * [Понятия научного знания, экспликации и импликации.](https://github.com/stankin/design-part-1/wiki/exam14-2)
+       * Понятия научного знания, экспликации и импликации. (Мельникова Влада)
        * [Понятие эксперимента в разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam14-3) 
        * [Основные категории прототипов.](https://github.com/stankin/design-part-1/wiki/exam14-4)
        * [Моделирование, прототипирование и исследовательские испытания.](https://github.com/stankin/design-part-1/wiki/exam14-5)
