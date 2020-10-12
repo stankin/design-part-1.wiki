@@ -493,8 +493,7 @@
 * T – Ограничена во времени в течении 2 дней.
 
 [Сомова Елизавета](https://github.com/liza-somova), 
-[Силавский Борис](https://g
-ithub.com/BorisSilav)
+[Силавский Борис](https://github.com/BorisSilav)
 
 ✅1. Плохая система - свеча
 
