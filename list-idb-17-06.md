@@ -12,7 +12,7 @@
 8) [Мигунов Н.А.](https://github.com/NAME/NAME.github.io)
 9) [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 10) [Сахабетдинов М.Х.](https://github.com/MartyStev/SakhabetdinovMarat.github.io)
-11) [Шульга Н.Ю.](https://github.com/NAME/NAME.github.io)
+11) [Шульга Н.Ю.](https://github.com/NikolaiShu/ShulgaNikolay.github.io)
 
 ### Б
 1) [Журавлев Д.А.](https://github.com/NAME/NAME.github.io)
