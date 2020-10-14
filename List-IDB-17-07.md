@@ -17,7 +17,7 @@
 
 Б
 1) [Кривопалова Майя](https://github.com/NAME/NAME.github.io)
-2) [Логачева Анна](https://github.com/NAME/NAME.github.io)
+2) [Логачева Анна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io)
 3) [Сичинава Марк](https://github.com/igads3d/digizon.github.io)
 4) [Смирнов Глеб](https://github.com/Notespeak/projectmanagement)
 5) [Сурков Кирилл](https://github.com/NAME/NAME.github.io)
