@@ -79,7 +79,7 @@
 
   * **[Лекция 8.](https://github.com/stankin/design-part-1/wiki/lecture08) Проектирование программного продукта.**
       * Понятие интерфейса. Человеко-машинный интерфейс. (Горланова Анна)
-      * [Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2)
+      * [Понятия удобства использования (usability) и эргономичности.](Шляпкина Кристина)
       * [Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3)
       * [Программные интерфейсы приложений (API).](https://github.com/stankin/design-part-1/wiki/exam08-4)
       * [Технологические интерфейсы оконечного оборудования (DTE).](https://github.com/stankin/design-part-1/wiki/exam08-5)
