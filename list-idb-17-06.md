@@ -24,5 +24,5 @@
 7) [Никитин Г.А.](https://github.com/NAME/NAME.github.io)
 8) [Остапюк В.А.](https://github.com/PQlavka/victor.github.io)
 9) [Петров Н.О.](https://github.com/NAME/NAME.github.io)
-10) [Силавский Б.В.](https://github.com/NAME/NAME.github.io)
+10) [Силавский Б.В.](https://github.com/BorisSilav/proektirovanie)
 11) [Сомова Е.В.](https://github.com/liza-somova/project_somova)
