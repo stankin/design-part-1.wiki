@@ -15,7 +15,7 @@
 11) [Шульга Н.Ю.](https://github.com/NikolaiShu/ShulgaNikolay.github.io)
 
 ### Б
-1) [Журавлев Д.А.](https://github.com/NAME/NAME.github.io)
+1) [Журавлев Д.А.](https://github.com/ZhuravlevD/projectIS)
 2) [Иванов А.Э.](https://github.com/Artyom-Ivanov627/Lab1)
 3) [Карондеев Д.М.](https://github.com/NAME/NAME.github.io)
 4) [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io)
