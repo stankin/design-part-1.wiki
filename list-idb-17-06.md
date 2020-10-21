@@ -16,7 +16,7 @@
 
 ### Б
 1) [Журавлев Д.А.](https://github.com/ZhuravlevD/projectIS)
-2) [Иванов А.Э.](https://github.com/Artyom-Ivanov627/Lab1)
+2) [Иванов А.Э.](https://github.com/Artyom-Ivanov627/lab2)
 3) [Карондеев Д.М.](https://github.com/NAME/NAME.github.io)
 4) [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io)
 5) [Молдобаев И.С.](https://github.com/imoldobaew/imoldobaew.github.io)
