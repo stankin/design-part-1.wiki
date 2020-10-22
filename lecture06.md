@@ -16,3 +16,8 @@
 [(→)](https://github.com/stankin/design-2019/wiki/exam_09) 
 [(→)](https://github.com/stankin/design-2019/wiki/exam_11) 
 [(→)](https://github.com/stankin/design-2019/wiki/exam_10)
+
+**Дополнительно**
+* [Паттерны в анализе, проектировании, разработке](https://github.com/stankin/design-1/wiki/sem3)
+* [Антипаттерны: архитектурные, разработки, организационные, среды](https://github.com/stankin/design-1/wiki/sem4)
+* [Сатира: эффективный менеджмент](https://acomics.ru/~sovaeffective/220)
