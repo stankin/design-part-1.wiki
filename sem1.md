@@ -1157,7 +1157,7 @@ S (конкретность): что получается в результат�
 * R – Инструменты.
 * T – Отсутствует.
 
-[Бороздин Никита](https://github.com/oyway6173), [Федотов Николай](https://github.com/FedNickS), [Руденко Антон](https://github.com/Ant0nRudenk0/rudenko.github.io)
+### [Бороздин Никита](https://github.com/oyway6173), [Федотов Николай](https://github.com/FedNickS), [Руденко Антон](https://github.com/Ant0nRudenk0/rudenko.github.io)
 
 ✅**1.	Плохая система – карандаш (не имеет цели).** 
 
