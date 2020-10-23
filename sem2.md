@@ -219,7 +219,7 @@
 7. Исключения: пауки не живут в воде, исключение - водяной паук.✅
 
 # ИДБ-17-07
-## [Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io), [Кадосин Антон](https://github.com/KIllyzard/Kadosin.io)
+## [Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io), [Кадосин Антон](https://github.com/KIllyzard/Kadosin.io), [Кайкова Ирина](https://github.com/IrinaKaykova/KaikovaIV.github.io)
 1. Правильное общее-частное: ВУЗ —> Университет —> Студент. ❌ (студент не является вузом, это целое-часть)
 2. Неправильное общее-частное: ВУЗ —> Ректор —> Студент.✅
 3. Правильное целое-часть: Австралийский козодой —> Крылья —> Перо. ✅
