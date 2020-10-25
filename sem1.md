@@ -1287,7 +1287,7 @@ S (конкретность): что получается в результат�
 *	T – Ограничена во времени до 21.09.2100.
 
 
-[Сичинав Марк](https://github.com/igads3d/digizon.github.io)
+[Сичинава Марк](https://github.com/igads3d/digizon.github.io)
 
 1. Плохая система - полено.
 
