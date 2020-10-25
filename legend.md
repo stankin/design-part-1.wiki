@@ -1,4 +1,4 @@
-**Используемые обозначения**
+**Используемые обозначения и значения [эмодзи](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)**
 
 | Обозначение | Смысл |
 |---|---|
