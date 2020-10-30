@@ -1,6 +1,7 @@
-**[📖 Лекция 8. Проектирование программного продукта.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_08_20201105.pdf)**
+**[📖 Лекция 8. Проектирование программного продукта.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_08_20201105.pdf)** 
 
-**Содержание**
+[◀️](https://github.com/stankin/design-part-1/wiki/lecture07 "Предыдущая лекция (7)") **СОДЕРЖАНИЕ (рефераты)**
+[▶️](https://github.com/stankin/design-part-1/wiki/lecture09 "Следующая лекция (9)") 
 * [x] [📝 Понятие интерфейса. Человеко-машинный интерфейс.](https://github.com/stankin/design-part-1/wiki/exam08-1 "Горланова Анна")
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-24)
 * [x] [📝 Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2 "Шляпкина Кристина")
@@ -10,7 +11,7 @@
 * [ ] [📝 Понятия фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-6) 
 [👣](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
 
-**Дополнительно**
+**ДОПОЛНИТЕЛЬНО**
 * [📑 Виды прототипов](http://www.intuit.ru/studies/courses/2188/174/lecture/4730?page=2 "	
 Академия Microsoft: Анализ требований к автоматизированным информационным системам - лекция на Интуит")
 * [📃 Понятие минимально жизнеспособного продукта (minimum viable product, MVP)](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82 "Статья в Википедии")
