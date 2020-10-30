@@ -1,6 +1,23 @@
-## **Общий план занятий и [💁‍♀️ легенда обозначений](https://github.com/stankin/design-part-1/wiki/legend)**
+### **Общий план занятий и [💁‍♀️ легенда обозначений](https://github.com/stankin/design-part-1/wiki/legend)**
 
-<details><summary><b>Лекции</b></summary>
+<details><summary><b>Лекции</b>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture01">1</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture02">2</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture03">3</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture04">4</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture05">5</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture06">6</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture07">7</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture08">8</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture09">9</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture10">10</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture11">11</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture12">12</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture13">13</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture14">14</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture15">15</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lecture16">16</a>
+</summary>
 
 * **Лекции 1-2. Общая характеристика процесса проектирования.**
    * **[Лекция 1](https://github.com/stankin/design-part-1/wiki/lecture01). Объект и предмет проектирования.**
@@ -173,6 +190,10 @@
 
 <details>
 <summary><b>Семинары</b>
+<a href="https://github.com/stankin/design-part-1/wiki/sem1">1</a>
+<a href="https://github.com/stankin/design-part-1/wiki/sem1">2</a>
+<a href="https://github.com/stankin/design-part-1/wiki/sem1">3</a>
+<a href="https://github.com/stankin/design-part-1/wiki/sem1">4</a>
 </summary>
 
 * **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) Целеполагание в анализе, проектировании, проектах** [(→)](https://github.com/stankin/design-1/wiki/sem1)
@@ -184,6 +205,12 @@
 
 <details>
 <summary><b>Лабораторные работы</b>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-1">1</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-2">2</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-3">3</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-4">4</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-5">5</a>
+<a href="https://github.com/stankin/design-part-1/wiki/lab-6">6</a>
 </summary>
 
 <br>Списки групп для регистрации отчетов о лабораторных работах: 
