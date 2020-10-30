@@ -1,4 +1,4 @@
-**[📖 Лекция 8. Проектирование программного продукта.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_08_20201105.pdf)** 
+**[📖 Лекция 8. Проектирование программного продукта.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_08_20201105.pdf "Презентация к лекции")** 
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture07 "Предыдущая лекция (7)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture09 "Следующая лекция (9)") 
