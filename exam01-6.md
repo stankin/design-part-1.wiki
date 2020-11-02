@@ -126,7 +126,7 @@ _Методы программной инженерии_ - это структу
 
 ### Инструменты (CASE) программной инженерии (Software Engineering Tools):
 
-1. Инструменты работы с требованиями (Software Requirements Tools).
+**1. Инструменты работы с требованиями (Software Requirements Tools).**
 
 2. Инструменты проектирования (Software Design Tools) — инструменты для создания и проверки программного дизайна. (SADT/IDEF, UML, BPMN/BPEL, Microsoft DSL и т.п.)
 
