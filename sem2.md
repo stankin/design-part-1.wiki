@@ -95,9 +95,7 @@
 7. Исключение: любой цветок в вазе завянет, кроме искусственного.✅ 
 
 
-## [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io), [Дындин Никита] 
-(https://github.com/Sw3nk/DyndinNickita.github.io.git),  [Муравкин Михаил] 
-(https://github.com/morningstar0let/-morningstar0let.github.io)
+## [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io), [Дындин Никита](https://github.com/Sw3nk/DyndinNickita.github.io.git),  [Муравкин Михаил](https://github.com/morningstar0let/-morningstar0let.github.io)
 1. Правильное общее-частное: Животные – Млекопитающие – Свинья ✅
 2. Неправильное общее-частное: Животные – Свинья – Млекопитающие.✅
 3. Правильное целое-часть: Свинья – Голова – Пятачок.✅
