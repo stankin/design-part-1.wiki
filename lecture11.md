@@ -13,3 +13,6 @@
 [(→)](https://github.com/stankin/design-2019/wiki/exam_22)
 * [Практические приемы использования коэффициента Стьюдента при решении задач имитационного моделирования.](https://github.com/stankin/design-part-1/wiki/exam11-6)
 [(→)](https://github.com/stankin/design-2019/wiki/exam_23)
+
+**Дополнительно:**
+* [Калькулятор коэффициента Стьюдента онлайн](https://www.kontrolnaya-rabota.ru/s/teoriya-veroyatnosti/tablica-studenta/?n=10&p=0.95)
