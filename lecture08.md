@@ -2,13 +2,19 @@
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture07 "Предыдущая лекция (7)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture09 "Следующая лекция (9)") 
-* [x] [📝 Понятие интерфейса. Человеко-машинный интерфейс.](https://github.com/stankin/design-part-1/wiki/exam08-1 "Горланова Анна")
+* [x] [📝 Понятие интерфейса. Человеко-машинный интерфейс.](https://github.com/stankin/design-part-1/wiki/exam08-1 
+"Горланова Анна")
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-24)
-* [x] [📝 Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2 "Шляпкина Кристина")
-* [x] [📝 Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3 "Журавлев Дмитрий")
-* [ ] [📝 Программные интерфейсы приложений (API).](https://github.com/stankin/design-part-1/wiki/exam08-4)
-* [ ] [📝 Технологические интерфейсы оконечного оборудования (DTE).](https://github.com/stankin/design-part-1/wiki/exam08-5)
-* [ ] [📝 Понятия фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-6) 
+* [x] [📝 Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2 
+"Шляпкина Кристина")
+* [x] [📝 Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3 
+"Журавлев Дмитрий")
+* [x] [📝 Программные интерфейсы приложений (API).](https://github.com/stankin/design-part-1/wiki/exam08-4 
+"Силавский Борис")
+* [x] [📝 Технологические интерфейсы оконечного оборудования (DTE).](https://github.com/stankin/design-part-1/wiki/exam08-5 
+"Зурабишвили Николай")
+* [x] [📝 Понятия фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-6
+"Михеева Юлия") 
 [👣](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
 
 **ДОПОЛНИТЕЛЬНО**
