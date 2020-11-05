@@ -23,7 +23,7 @@
 
 ## ИДБ-17-05
 
-[Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io.git), [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io), [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io) , [Айтжанов Алишер] (https://github.com/AAAlisher/2xApple.github.io)
+[Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io.git), [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io), [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io) , [Айтжанов Алишер](https://github.com/AAAlisher/2xApple.github.io)
 
 ✅ 1. Плохая система: ластик
 
