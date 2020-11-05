@@ -3,7 +3,7 @@
 Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
 
 - [x] [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io)
-- [x] [Айтжанов Алишер](https://github.com/AAAlisher/2xApple)
+- [x] [Айтжанов Алишер](https://github.com/AAAlisher/2xApple.github.io)
 - [x] [Гордиенко Анна](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io)
 - [x] [Горланова Анна](https://github.com/GorlanovaAV/gorlanovaAV.github.io)
 - [x] [Гуров Александр](https://github.com/GurovAA/gurovaa.github.io)
