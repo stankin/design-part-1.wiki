@@ -8,3 +8,8 @@
 [(->)](https://github.com/stankin/design-2019/wiki/exam_14)
 * [Технологии интеграционного тестирования. Назначение, возможности и ограничения на применимость.](https://github.com/stankin/design-part-1/wiki/exam15-5)
 [(->)](https://github.com/stankin/design-2019/wiki/exam_16)
+
+**Дополнительно:**
+* [Модульное (BDD) тестирование JS с помощью Mocha](https://learn.javascript.ru/testing-mocha#behavior-driven-development-bdd)
+* [Модульное (BDD) тестирование JS с помощью QUnit](https://habr.com/ru/post/83170/)
+* [Сценарное тестирование веб-приложений с помощью Selenium](https://www.selenium.dev/)
