@@ -3,7 +3,7 @@
 
 А
 - [x] [Бороздин Никита](https://github.com/oyway6173/borozdin.github.io)
-- [x] [Вебер Виктория](https://github.com/viveber/VeberVA.git)
+- [x] [Вебер Виктория](https://github.com/viveber/VeberVA)
 - [ ] [Гулан Адриан](https://github.com/NAME/NAME.github.io)
 - [x] [Ефремов Александр](https://github.com/SirAlek/EfremovAS.github.io)
 - [x] [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io)
