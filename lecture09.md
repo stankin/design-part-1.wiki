@@ -20,7 +20,7 @@
 АПКИТ - реестр профессиональных стандартов")
 * [📑 Трудовые функции архитектора программных средств](https://github.com/stankin/design-2/wiki/Architect "Выдержки из проф.стандарта")
 * [📃 Процесс расчета функциональных точек](https://www.tutorialspoint.com/estimation_techniques/estimation_techniques_fp_counting_process.htm "Статья (англ.)")
-* [📑 Расчет сложности разработки методом FPA/IFPUG[(http://citforum.ru/SE/project/arkhipenkov_lectures/12.shtml "Лекция на citforum")
+* [📑 Расчет сложности разработки методом FPA/IFPUG](http://citforum.ru/SE/project/arkhipenkov_lectures/12.shtml "Лекция на citforum")
 * [📑 Расчет трудозатрат на разработку "с нуля" методом COCOMO II](http://citforum.ru/SE/project/arkhipenkov_lectures/13.shtml "Лекция на citforum")
-* [💻 Калькулятор затрат на разработку программных средств](https://github.com/stankin/oop-app)
+* [💻 Калькулятор затрат на разработку программных средств](https://github.com/stankin/oop-app) ❓
 * [💻 Расчеты сложности и затрат в табличной форме](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit?usp=sharing "Гугл-таблица")
