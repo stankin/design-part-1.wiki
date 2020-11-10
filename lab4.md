@@ -24,35 +24,52 @@
 
 ### 5. Предусловия (pre-conditions)
 
-* освоены [основные средства веб-программирования (HTML, CSS, JS, AJAX, JQUERY, JSON) и паттерн MVC](https://github.com/stankin/design-2019/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4.-%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-Angular-7,-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-UML-Component)
-
-* сформирована [команда](https://github.com/stankin/design-part-1/wiki/sem3), определены полномочия и обязанности ролей
+* [x] сформирована [команда](https://github.com/stankin/design-part-1/wiki/sem3), определены полномочия и обязанности ролей
 [👣](https://github.com/Kikucha/Kikucha.github.io/wiki/%D0%94%D0%B5%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B3%D1%80%D0%B0#2-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0)
 
-* сформулирован [проект](https://github.com/stankin/design-part-1/wiki/sem4), цели проекта и системы разобраны по SMART
+* [x] сформулирован [проект](https://github.com/stankin/design-part-1/wiki/sem4), цели проекта и системы разобраны по SMART
 [👣](https://github.com/MilenaShermatova/MilenaShermatova.github.io/wiki/%D0%94%D0%B5%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B3%D1%80%D0%B0#12-%D0%9F%D1%80%D0%B5%D0%B4%D0%BB%D0%B0%D0%B3%D0%B0%D0%B5%D0%BC%D1%8B%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 
-* сформулирована [пользовательская история (User Story)](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8) для реализации в ходе деловой игры
+* [x] сформулирована [пользовательская история (User Story)](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B5_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8) для реализации в ходе деловой игры
 [👣](https://github.com/kereunk/KuzminaValeriya.github.io/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-3-%D0%B8-4#143-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0-%D0%BD%D0%B0-issue)
 
-* освоены основные средства веб-программирования (
+* [x] освоены основные методы проведения совещаний в форме [мозгового штурма](https://4brain.ru/blog/%D0%BC%D0%B5%D1%82%D0%BE%D0%B4-%D0%BC%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%B0/)
+
+* [x] освоены основные средства веб-программирования:
+  * [x] <a target=”_blank” href="https://www.w3schools.com/html/html_elements.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/html/tryit.asp?filename=tryhtml_elements">💻</a>
 HTML
-[📑](https://www.w3schools.com/html/html_elements.asp)
-[💻](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_elements),
-[CSS](),
-[JavaScript](),
-[AJAX](),
-[JQUERY](), 
-[JSON]()) 
-* выбрана как минимум одна задача (функция, тест, данные) для реализации в ходе деловой игры
+  * [x] <a target=”_blank” href="https://www.w3schools.com/css/css_boxmodel.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/css/tryit.asp?filename=trycss_boxmodel">💻</a>
+CSS
+  * [x] <a target=”_blank” href="https://www.w3schools.com/js/js_functions.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/js/tryit.asp?filename=tryjs_farenheit_to_celsius">💻</a>
+JavaScript
+  * [ ] <a target=”_blank” href="https://www.w3schools.com/js/js_ajax_applications.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/js/tryit.asp?filename=tryjs_ajax_display_table">💻</a>
+AJAX
+  * [ ] <a target=”_blank” href="https://www.w3schools.com/jquery/jquery_examples.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/jquery/trysel.asp">💻</a>
+JQUERY
+  * [ ] <a target=”_blank” href="https://www.w3schools.com/js/js_json_objects.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/js/tryit.asp?filename=tryjson_object_loop">💻</a>
+JSON
+  * [x] [💬](https://habr.com/ru/post/215605/) паттерны и
+  * [ ] <a target=”_blank” href="https://www.w3schools.com/angular/angular_controllers.asp">📑 </a>
+<a target=”_blank” href="https://www.w3schools.com/angular/tryit.asp?filename=try_ng_controller_names">💻</a>
+фреймворки MVC
+[👣](https://github.com/stankin/design-2019/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4.-%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-Angular-7,-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-UML-Component)
+* [x] определены предпочтения и личные возможности самостоятельного выполнению в ходе деловой игры типовых задач:
+  * [ ] разработка функции
+  * [ ] разработка теста
+  * [ ] разработка схемы и/или подготовка данных
 
 ### 6. Постусловия (post-conditions)
 
-* все задачи (issues) к выбранной пользовательской истории зарегистрированы в соответствующем проекте
-
-* все задачи (issues) включены в спринт и распределены по исполнителям
-
-* в каждой задаче записаны ее зависимости (dependencies) от других задач
+* [x] все задачи (issues) к выбранной пользовательской истории зарегистрированы в соответствующем проекте
+* [x] все задачи (issues) включены в спринт и распределены по исполнителям
+* [x] все исполнители дали оценку по трудозатратам и срокам выполнения назначенных им задач
+* [x] в каждой задаче записаны ее зависимости (dependencies) от других задач
 
 ### 7. Основной поток (main flow)
 
@@ -76,6 +93,7 @@ HTML
 | ??? | ??? | ??? |
 
 ### 9. Альтернативы (alternates)
+
 > Что может повлиять на путь перехода от предусловий к постусловиям?
 
 ### 10. Временные параметры
