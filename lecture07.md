@@ -22,7 +22,7 @@
 * [x] [📝 Понятие системы и системной инженерии. Процессы жизненного цикла систем.](https://github.com/stankin/design-part-1/wiki/exam07-6
 "Мигунов Никита") 
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-11)
-* [x] [📝 Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7
+* [ ] [📝 Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7
 "не занято") 
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
 
