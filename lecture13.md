@@ -1,6 +1,6 @@
 **Лекции 13-14. Научные методы в проектировании.**
 
-**[📖 Лекция 13. Топология информационных систем](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_13_20201210.pdf)**
+**[📖 Лекция 13. Топология информационных систем](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_13_20201209.pdf)**
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture12 "Предыдущая лекция (12)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture14 "Следующая лекция (14)") 
