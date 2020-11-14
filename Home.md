@@ -51,7 +51,7 @@
 **(Максимова Ольга)**
 
 * **Лекции 3-4. Проектная документация на информационные системы.** 
-[(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) 
+[👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203-4%2018.09.2018%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%90%D0%A1.pdf) 
 
     * **[Лекция 3](https://github.com/stankin/design-part-1/wiki/lecture03). Стадии, документы, виды обеспечения автоматизированных систем.** 
       * Виды документов на автоматизированные системы. Требования к содержанию и оформлению.
@@ -72,19 +72,20 @@
 **(Журкин Павел)**
       * Понятия стандартизации и гармонизации. Виды документов по стандартизации. 
 **(Кайкова Ирина)**
-      * Понятия нотации, диаграммы, легенды. Основные виды нотаций и их описания.**(Жиделев Илья)** 
+      * Понятия нотации, диаграммы, легенды. Основные виды нотаций и их описания.
+**(Жиделев Илья)** 
       * [Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-4) 
-[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
+[👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
       * [Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-5) 
-[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
+[👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 
 * **Лекции 5-6. Методологии проектирования программных и информационных средств.**
-[(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
+[👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%205-6%2002.10.2018%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
 
   * **[Лекция 5.](https://github.com/stankin/design-part-1/wiki/lecture05) Проектирование и разработка программных средств.**
       * Понятие метода и методологии. Основное назначение современных методологий проектирования. 
 **(Остапюк Виктор)**
-      * [Концепция зрелости процессов в методологиии CMMI. Основные элементы цикла Деминга (PDCA).](https://github.com/stankin/design-part-1/wiki/exam05-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
+      * [Концепция зрелости процессов в методологиии CMMI. Основные элементы цикла Деминга (PDCA).](https://github.com/stankin/design-part-1/wiki/exam05-2) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
       * Назначение и способы применения методологий RUP, Agile, XP, Scrum в разработке программных средств. 
 **(Микешин Сергей)**
       * Понятия риска и управления рисками. Риски и дисциплины в методологии RUP. 
@@ -103,22 +104,22 @@
       * Понятия интероперабельности, полисемии и контекста. Барьеры интероперабельности в коммуникациях.
 **(Филиппов Юрий)**
       * [Основные синтаксические конструкции языков XML, XSD, JSON. Назначение и варианты использования.](https://github.com/stankin/design-part-1/wiki/exam06-6)
-[(→)](https://github.com/stankin/design-2019/wiki/exam_09) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_11) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_10)
+[👣](https://github.com/stankin/design-2019/wiki/exam_09) 
+[👣](https://github.com/stankin/design-2019/wiki/exam_11) 
+[👣](https://github.com/stankin/design-2019/wiki/exam_10)
 
-* **Лекции 7-8. CASE-средства проектирования.** [(→)](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
+* **Лекции 7-8. CASE-средства проектирования.** [👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%207-8%2016.10.2018%20CASE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%98%D0%A1.pdf)
 
   * **[Лекция 7.](https://github.com/stankin/design-part-1/wiki/lecture07) Понятия инженерии, CASE, проектирования.**
-      * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
-      * [Структурный и объектно-ориентированный подходы к проектированию в CASE-технологиях.](https://github.com/stankin/design-part-1/wiki/exam07-2) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
-      * [Классификация CASE-средств по функциональной поддержке процессов жизненного цикла.](https://github.com/stankin/design-part-1/wiki/exam07-3) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
+      * [Понятие CASE-средств и их применение в системной и программной инженерии.](https://github.com/stankin/design-part-1/wiki/exam07-1) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-14)
+      * [Структурный и объектно-ориентированный подходы к проектированию в CASE-технологиях.](https://github.com/stankin/design-part-1/wiki/exam07-2) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-15)
+      * [Классификация CASE-средств по функциональной поддержке процессов жизненного цикла.](https://github.com/stankin/design-part-1/wiki/exam07-3) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9616)
       * Классификация CASE-средств по категориям инструментов. 
 **(Руденко Антон)**
-      * [CASE-средства поддержки процесса сопровождения программных средств.](https://github.com/stankin/design-part-1/wiki/exam07-5) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
+      * [CASE-средства поддержки процесса сопровождения программных средств.](https://github.com/stankin/design-part-1/wiki/exam07-5) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-18)
       * Понятие системы и системной инженерии. Процессы жизненного цикла систем. 
 **(Мигунов Никита)**
-      * [Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7) [(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
+      * [Понятия моделей «как есть» и «как будет». Взаимосвязь с процессами непрерывного улучшения.](https://github.com/stankin/design-part-1/wiki/exam07-7) [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
 
   * **[Лекция 8.](https://github.com/stankin/design-part-1/wiki/lecture08) Проектирование программного продукта.**
       * Понятие интерфейса. Человеко-машинный интерфейс. 
@@ -143,18 +144,18 @@
       * [Модели качества программных средств и программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam09-3) 
       * [Понятия авторского надзора и сопровождения программного обеспечения.](https://github.com/stankin/design-part-1/wiki/exam09-4) 
       * [Модели функциональных точек программного продукта.](https://github.com/stankin/design-part-1/wiki/exam09-5) 
-[(→)](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-23)
+[👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-23)
 
     * **[Лекция 10.](https://github.com/stankin/design-part-1/wiki/lecture10) История развития итеративной разработки программных средств.**
       * Модели FDD, TDD, MDD в разработке программных средств. 
 **(Мазитов Айнур)**
       * [Модели разработки TDD, BDD и TFD. Отличия и способы применения.](https://github.com/stankin/design-part-1/wiki/exam10-2) 
-[(->)](https://github.com/stankin/design-2019/wiki/exam_20)
+[👣](https://github.com/stankin/design-2019/wiki/exam_20)
       * [Способы декомпозиции прецедентов (Use Case) и ее изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-3) 
-[(->)](https://github.com/stankin/design-2019/wiki/exam_07)
+[👣](https://github.com/stankin/design-2019/wiki/exam_07)
       * [Методология RUP (Rational Unified Process). Основные части описания прецедентов (Use Case) и их изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-4)
-[(->)](https://github.com/stankin/design-2019/wiki/exam_05)
-      * [Методология RUP (Rational Unified Process). Понятия исключения и расширения, их графическое выражение в диаграммах UML.](https://github.com/stankin/design-part-1/wiki/exam10-5) [(→)](https://github.com/stankin/design-2019/wiki/exam_19)
+[👣](https://github.com/stankin/design-2019/wiki/exam_05)
+      * [Методология RUP (Rational Unified Process). Понятия исключения и расширения, их графическое выражение в диаграммах UML.](https://github.com/stankin/design-part-1/wiki/exam10-5) [👣](https://github.com/stankin/design-2019/wiki/exam_19)
 
 * **Лекции 11-12. Математические методы в объектно-ориентированном проектировании.**
     
@@ -164,24 +165,24 @@
       * Понятие действующего лица (actor) в объектно-ориентированном подходе, его семантическое значение и способы изображения на диаграммах UML.
 **(Абакумова Александра)**
       * [Равномерное, нормальное и экспоненциальное распределения, типовые приемы и способы их применения в задачах имитационного моделирования.](https://github.com/stankin/design-part-1/wiki/exam11-3) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_12)
+[👣](https://github.com/stankin/design-2019/wiki/exam_12)
       * [Метод Монте-Карло, способы его применения в имитационном моделировании и реализации с помощью объектно-ориентированного подхода.](https://github.com/stankin/design-part-1/wiki/exam11-4) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_17)
+[👣](https://github.com/stankin/design-2019/wiki/exam_17)
       * [Понятие погрешности при выполнении инженерных расчетов. Погрешности метода, погрешности измерений и погрешности вычислений.](https://github.com/stankin/design-part-1/wiki/exam11-5) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_22)
+[👣](https://github.com/stankin/design-2019/wiki/exam_22)
       * [Практические приемы использования коэффициента Стьюдента при решении задач имитационного моделирования.](https://github.com/stankin/design-part-1/wiki/exam11-6)
-[(→)](https://github.com/stankin/design-2019/wiki/exam_23)
+[👣](https://github.com/stankin/design-2019/wiki/exam_23)
 
     * **[Лекция 12.](https://github.com/stankin/design-part-1/wiki/lecture12) Понятия исполнительного устройства и очереди в системе массового обслуживания.**
       * Понятие очереди в теории массового обслуживания. Виды и способы организации очередей в объектно-ориентированном программировании.
 **(Поздеев Виктор)**
       * Понятия очереди, стека и кучи в объектно-ориентированном программировании. Назначение и способы реализации. 
 **(Ефремов Александр)**
-      * [Основные способы реализации алгоритмов имитационного моделирования для очередей.](https://github.com/stankin/design-part-1/wiki/exam12-3) [(→)](https://github.com/stankin/design-2019/wiki/exam_07)
+      * [Основные способы реализации алгоритмов имитационного моделирования для очередей.](https://github.com/stankin/design-part-1/wiki/exam12-3) [👣](https://github.com/stankin/design-2019/wiki/exam_07)
       * [Основные практические приемы применения теории массового обслуживания в гибкой разработке программных средств (Scrum).](https://github.com/stankin/design-part-1/wiki/exam12-4) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_08)
+[👣](https://github.com/stankin/design-2019/wiki/exam_08)
       * [Понятие исполнительного устройства в теории массового обслуживания. Способы реализации алгоритмов имитационного моделирования для исполнительных устройств.](https://github.com/stankin/design-part-1/wiki/exam12-5) 
-[(→)](https://github.com/stankin/design-2019/wiki/exam_06)
+[👣](https://github.com/stankin/design-2019/wiki/exam_06)
 
 * **Лекции 13-14. Научные методы в проектировании.**
 
@@ -246,7 +247,7 @@
 </summary>
 
 * **[Семинар 1](https://github.com/stankin/design-part-1/wiki/sem1) 
-[(→)](https://github.com/stankin/design-1/wiki/sem1)
+[👣](https://github.com/stankin/design-1/wiki/sem1)
 Целеполагание в анализе, проектировании, проектах** 
   * пример "плохой" системы без цели
   * пример "не очень хорошей" системы с целью (не автоматизируемой), для нее:
@@ -257,14 +258,14 @@
     * пример "плохого" проекта, "плохая" цель которого не удовлетворяет принципам S.M.A.R.T.
     * пример "хорошего" проекта, "хорошая" цель которого удовлетворяет принципам S.M.A.R.T. 
 * **[Семинар 2](https://github.com/stankin/design-part-1/wiki/sem2) 
-[(→)](https://github.com/stankin/design-2019/wiki/sem1)
+[👣](https://github.com/stankin/design-2019/wiki/sem1)
 Методы семиотики в проектировании** 
   * правильный и неправильный примеры отношений общее-частное
   * правильный и неправильный примеры отношений целое-часть
   * правильный и неправильный примеры отношений абстрактное-конкретное
   * пример исключения
 * **[Семинар 3](https://github.com/stankin/design-part-1/wiki/sem3) 
-[(→)](https://github.com/stankin/design-2019/wiki/sem2)
+[👣](https://github.com/stankin/design-2019/wiki/sem2)
 Управление в гибкой разработке программного обеспечения, методы [Канбан](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B1%D0%B0%D0%BD_(%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0)) и [Скрам](https://ru.wikipedia.org/wiki/SCRUM#SCRUM)** 
   * определиться с ролями в коллективной работе (2-3 сильными сторонами)
   * собраться в команды (от 4 до 8 человек)
@@ -282,7 +283,7 @@
      * выбрать одну из типовых стратегией управления рисками
      * описать основное мероприятие управления рисками в выбранной стратегии
 * **[Семинар 4](https://github.com/stankin/design-part-1/wiki/sem4) 
-[(→)](https://github.com/stankin/design-2019/wiki/sem3)
+[👣](https://github.com/stankin/design-2019/wiki/sem3)
 Прототипирование в разработке программного обеспечения** 
   * выбрать улучшаемую систему (процесс) и описать ее цель (назначение) по S.M.A.R.T.
   * описать проект улучшения рассматриваемой системы и описать его цель по S.M.A.R.T.
@@ -315,18 +316,18 @@
 #### Модуль 1
 
 * **[Лабораторная 1](https://github.com/stankin/design-part-1/wiki/lab1) 
-[(→)](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
+[👣](https://github.com/stankin/design-1/wiki/lab-1) Знакомство с основными инструментами и нотациями**
   * GITHUB - информационная система коллективной разработки программных средств
   * RAMUS - программное средство разработки структурно-функциональных моделей
   * PLANTUML - программное средство автоматической генерации UML-диаграмм
 
 * **[Лабораторная 2](https://github.com/stankin/design-part-1/wiki/lab2) 
-[(→)](https://github.com/stankin/design-1/wiki/lab-2) Определение подсистемы и надсистемы**
+[👣](https://github.com/stankin/design-1/wiki/lab-2) Определение подсистемы и надсистемы**
   * Определение надсистемы (среды функционирования)
   * Определение автоматизируемых видов деятельности
   * Описание участников автоматизируемой деятельности
 * **[Лабораторная 3](https://github.com/stankin/design-part-1/wiki/lab3)
-[(→)](https://github.com/stankin/design-1/wiki/lab-3) Определение способов существования информации**
+[👣](https://github.com/stankin/design-1/wiki/lab-3) Определение способов существования информации**
   * Описание хранилищ данных
   * Описание взаимодействия участников автоматизируемой деятельности
   * Завершение идентификации всех потоков
@@ -336,7 +337,7 @@
 #### Модуль 2
 
 * **[Лабораторная 4](https://github.com/stankin/design-part-1/wiki/lab4) 
-[(→)](https://github.com/stankin/design-2019/wiki/lab5)
+[👣](https://github.com/stankin/design-2019/wiki/lab5)
 Деловая игра - вход в спринт (Разработка алгоритма и описания процедуры в выбранном проекте)**
   * Регистрация истории как отдельной задачи проекта
   * Разбитие задачи истории на подзадачи - процедуры
@@ -348,7 +349,7 @@
   * Описание всех подзадач, требующих программной реализации
   * Разработка алгоритмов выполнения всех подзадач, требующих программной реализации
 * **[Лабораторная 5](https://github.com/stankin/design-part-1/wiki/lab5) 
-[(->)](https://github.com/stankin/design-2019/wiki/lab6)
+[👣](https://github.com/stankin/design-2019/wiki/lab6)
 Деловая игра - итерация спринта (Разработка процедуры на JS в выбранном проекте)**
   * Проведение stand-up совещания	
   * Разработка процедуры - страницы, стили и заглушки обработчиков	
@@ -358,7 +359,7 @@
   * Определение дополнительных требований к выполнению задач	
   * Корректировка или создание новых описаний для всех разработанных процедур	
 * **[Лабораторная 6](https://github.com/stankin/design-part-1/wiki/lab6) 
-[(->)](https://github.com/stankin/design-2019/wiki/lab7)
+[👣](https://github.com/stankin/design-2019/wiki/lab7)
 Деловая игра - завершение спринта (Разработка unit-теста процедуры в выбранном проекте)**
   * Проведение stand-up совещания
   * Разработка и отлаживание процедуры - генераторы тестовых наборов данных	  
