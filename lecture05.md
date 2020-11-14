@@ -1,8 +1,8 @@
 **[📖 Лекция 5. Проектирование и разработка программных средств.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_05_20201015.pdf
 "Презентация к лекции")** 
 
-[◀️](https://github.com/stankin/design-part-1/wiki/lecture07 "Предыдущая лекция (7)") **СОДЕРЖАНИЕ (рефераты)**
-[▶️](https://github.com/stankin/design-part-1/wiki/lecture09 "Следующая лекция (9)") 
+[◀️](https://github.com/stankin/design-part-1/wiki/lecture04 "Предыдущая лекция (4)") **СОДЕРЖАНИЕ (рефераты)**
+[▶️](https://github.com/stankin/design-part-1/wiki/lecture06 "Следующая лекция (6)") 
 * [x] [📝 Понятия метода и методологии. Основное назначение современных методологий проектирования.](https://github.com/stankin/design-part-1/wiki/exam05-1
 "Остапюк Виктор") 
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%964)
