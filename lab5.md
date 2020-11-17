@@ -69,8 +69,11 @@
 
 * Номинальная частота повторения прецедента: 1 раз в семестр * число студентов (60)
 
-* Продолжительность прецедента: 4 ак.часа = 3 нормочаса
+* Продолжительность прецедента: 4 ак.часа = 4 нормочаса
 
 ### Дополнительно:
 
-[Диаграммы BPMN](https://storm.bpmn2.ru/#/diagram?uuid=6f8e41d9-4672-4406-9294-a33687b233bd)
+* [Синтаксис JS](https://www.w3schools.com/js/js_syntax.asp)
+* [Объекты в JS](https://learn.javascript.ru/object)
+* [Прототипы в JS](https://learn.javascript.ru/prototype)
+* [Тестирование в Mocha](https://learn.javascript.ru/testing-mocha#behavior-driven-development-bdd)
