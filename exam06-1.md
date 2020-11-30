@@ -63,3 +63,5 @@ http://citforum.ru/database/articles/ordbms10/
 https://database.guide/what-is-an-ordbms/
 
 ## Преобразование моделей
+
+## Особенности проектирования смешанных информационных систем
