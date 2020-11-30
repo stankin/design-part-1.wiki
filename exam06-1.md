@@ -62,6 +62,4 @@ https://en.wikipedia.org/wiki/Object%E2%80%93relational_database
 http://citforum.ru/database/articles/ordbms10/
 https://database.guide/what-is-an-ordbms/
 
-## Преобразование моделей
-
-## Особенности проектирования смешанных информационных систем
+## Преобразование моделей и особенности проектирования смешанных информационных систем
