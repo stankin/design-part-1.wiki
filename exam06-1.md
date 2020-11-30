@@ -57,3 +57,7 @@ https://wiki.loginom.ru/articles/relational-database.html
 * Сложность и связанные с ней повышенные расходы.
 * Обширные возможности можно так же отнести и к недостаткам так как некоторые возможности в значительной степени противоречит учению Эвгара Кодда, в котором обосновывалась целесообразность независимости базы данных от приложений.
 * Использование в базах данных типов коллекций.
+
+https://en.wikipedia.org/wiki/Object%E2%80%93relational_database
+http://citforum.ru/database/articles/ordbms10/
+https://database.guide/what-is-an-ordbms/
