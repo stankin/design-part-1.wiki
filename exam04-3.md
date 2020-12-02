@@ -94,11 +94,11 @@
 
 ![](https://github.com/zomb009/Jidelev.github.io/blob/master/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20BPMN%20%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D0%B8.png)
 
-### Источники:
+**Источники:**
 [Основные понятия](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_04_20201008.pdf)
 
 [Основные виды нотаций](https://www.comindware.com/ru/blog-%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D0%B2-idef0-epc-bpmn/#_IDEF0)
 
-### Выполнил: [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
+**Выполнил:** [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
 
-### Проверил: [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
+**Проверил:** [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
