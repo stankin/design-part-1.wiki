@@ -60,3 +60,4 @@
 **Источники:**
 
 [Основные понятия](https://sites.google.com/site/upravlenieznaniami/inzeneria-znanij/sredstva-inzenerii-znanij?tmpl=%2Fsystem%2Fapp%2Ftemplates%2Fprint%2F&showPrintDialog=1)
+[Применение онтологий в проектировании информационных систем](https://studfile.net/preview/2114683/page:2/) 
