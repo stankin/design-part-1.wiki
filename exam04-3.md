@@ -109,6 +109,12 @@
 
 [Основные виды нотаций](https://www.comindware.com/ru/blog-%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D0%B2-idef0-epc-bpmn/#_IDEF0)
 
+[IDEF](http://docs.cntd.ru/document/1200028629)
+
+[EPC](https://www.ariscommunity.com/event-driven-process-chain)
+
+[BPMN](https://www.omg.org/bpmn/)
+
 **Выполнил:** [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
 
 **Проверил:** [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
