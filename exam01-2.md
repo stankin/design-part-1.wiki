@@ -129,10 +129,8 @@
 
 - [Информация](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 - [Данные](https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5#cite_note-3)
-- [Классификационные признаки данных](https://studopedia.su/7_9698_ponyatie-dannih.html)
 - [Информационные процесс](http://docs.cntd.ru/document/1200075565)
 - [Федеральный закон об информации, информационных технологиях и о защите информации](http://www.kremlin.ru/acts/bank/24157)
-- [Этапы развития информационных технологий](https://intuit.ru/studies/courses/964/271/lecture/6870)
 - [ISO/IEC 10746-2:1996](https://www.iso.org/standard/18836.html)
 - [ISO/IEC 2382:2015](https://www.iso.org/obp/ui/#iso:std:iso-iec:2382:ed-1:v1:en)
 - [ISO/IEC/IEEE 24765:2010](https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:24765:ed-1:v1:en)
