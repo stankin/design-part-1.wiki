@@ -18,7 +18,7 @@
 
 [Знания](https://intellect.icu/informatsiya-znaniya-i-dannye-otnosheniya-mezhdu-nimi-otlichiya-i-skhodstva-preobrazovanie-priznaki-znanij-6173) – это зафиксированная и проверенная практикой обработанная информация, которая использовалась и может многократно использоваться для принятия решений.
 
-![none](https://github.com/MilenaShermatova/MilenaShermatova.github.io/tree/master/laba3/otlichie-informacii-ot-dannyx.gif)
+![none](https://github.com/MilenaShermatova/MilenaShermatova.github.io/blob/master/laba3/otlichie-informacii-ot-dannyx.gif)
 
 ```diff
 ! Откуда такие определения? В чем разница между информацией и данными?
