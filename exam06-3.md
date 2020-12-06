@@ -8,13 +8,13 @@
 ---
 ## Основные понятия
 
-**[Информационная система (ИС)](https://github.com/stankin/design-part-1/wiki/exam01-1).
+**[Информационная система (ИС)](https://github.com/stankin/design-part-1/wiki/exam01-1)**
 
-**[Данные](https://github.com/stankin/design-part-1/wiki/exam01-2)
+**[Данные](https://github.com/stankin/design-part-1/wiki/exam01-2)**
 
-**[Информация](https://github.com/stankin/design-part-1/wiki/exam01-2)
+**[Информация](https://github.com/stankin/design-part-1/wiki/exam01-2)**
 
-**[Информационно-аналитические системы (ИАС)](https://github.com/stankin/design-part-1/wiki/exam01-1)
+**[Информационно-аналитические системы (ИАС)](https://github.com/stankin/design-part-1/wiki/exam01-1)**
 
 
 Как упоминалось ранее, [информация](https://github.com/stankin/design-part-1/wiki/exam01-2) - это результат преобразования и анализа данных. Отличие информации от данных состоит в том, что данные - это фиксированные сведения о событиях и явлениях, которые хранятся на определенных носителях, а информация появляется в результате обработки данных при решении конкретных задач. Например, в базах данных хранятся различные данные, а по определенному запросу система управления базой данных выдает требуемую информацию. Конечной стадией преобразования информации, прошедшей многократную обработку  в течении некоторого промежутка времени, становятся знания (рис. 1).
@@ -119,9 +119,9 @@ MOLAP системы являются самыми эффективными пр
 
 ### Ссылки
 
-- [Информационная система (ИС)](http://www.kremlin.ru/acts/bank/24157)
-- [Аналитические информационные системы (АИС)](https://github.com/stankin/design-part-1/wiki/exam06-3)
-- [Информация](https://intellect.icu/informatsiya-znaniya-i-dannye-otnosheniya-mezhdu-nimi-otlichiya-i-skhodstva-preobrazovanie-priznaki-znanij-6173)
+- [Информационная система (ИС)](https://github.com/stankin/design-part-1/wiki/exam01-1)
+- [Аналитические информационные системы (АИС)](https://github.com/stankin/design-part-1/wiki/exam01-1)
+- [Информация](https://github.com/stankin/design-part-1/wiki/exam01-2)
 - [Знания](https://intellect.icu/informatsiya-znaniya-i-dannye-otnosheniya-mezhdu-nimi-otlichiya-i-skhodstva-preobrazovanie-priznaki-znanij-6173)
 - [OLAP системы](https://www.kpms.ru/Automatization/OLAP_system.htm)
 
