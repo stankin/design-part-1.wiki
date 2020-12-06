@@ -126,6 +126,15 @@ MOLAP системы являются самыми эффективными пр
 
 - создание единой платформы. За счет применения OLAP системы появляется возможность создать единую платформу для всех процессов прогнозирования и анализа на предприятии. В частности, данные OLAP системы, являются основой для построения прогнозов бюджета, прогноза продаж, прогноза закупок, плана стратегического развития и пр.
 
+### Ссылки
+
+- [Информационная система (ИС)](http://www.kremlin.ru/acts/bank/24157)
+- [Аналитические информационные системы (АИС)](https://github.com/stankin/design-part-1/wiki/exam06-3)
+- [Информация](https://intellect.icu/informatsiya-znaniya-i-dannye-otnosheniya-mezhdu-nimi-otlichiya-i-skhodstva-preobrazovanie-priznaki-znanij-6173)
+- [Знания](https://intellect.icu/informatsiya-znaniya-i-dannye-otnosheniya-mezhdu-nimi-otlichiya-i-skhodstva-preobrazovanie-priznaki-znanij-6173)
+- [OLAP системы](https://www.kpms.ru/Automatization/OLAP_system.htm)
+
+
 ```diff
 ! Нужны источники, это обязательное требование
 ```
