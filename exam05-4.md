@@ -71,7 +71,7 @@ RUP использует [итеративную модель разработк
 
 ## Дисциплины
 
-Существуют следующие дисциплины:
+Существуют следующие [дисциплины](http://dit.isuct.ru/Publish_RUP/#core.base_rup/customcategories/disciplines_327AE3EF.html):
 * Business Modeling
 * Анализ и проектирование
 * Развертывание
@@ -82,9 +82,21 @@ RUP использует [итеративную модель разработк
 * Управление конфигурацией и изменениями
 * Управление проектом
 
-Также существуют роли:
-* 
-* 
+Также существуют [наборы ролей](http://dit.isuct.ru/Publish_RUP/#core.base_rup/rolesetgroupings/rup_role_sets_D1F67D5E.html):
+* Администраторы
+* Аналитики
+* Общие роли
+* Работа и поддержка
+* Разработчики
+* Тестировщики
+
+Внутри каждого набора определены точные роли.
+
+У каждого набора ролей есть дисциплины (т.е. задачи). У каждой роли есть своя задача (кто-то выполняет, а кто-то проверяет выполнение).
+
+Рассмотрим на [примере](http://dit.isuct.ru/Publish_RUP/#core.base_rup/tasks/database_design_8552DD3.html).
+
+Данную задачу выполняет "Проектировщик базы данных" (роль, входит в набор ролей "Разработчики"). На вход он получает "Проектирование класса" (документация). На выходе он должен выдать "модель данных".
 
 ### Ссылки
 
@@ -97,3 +109,6 @@ RUP использует [итеративную модель разработк
 - [Управление рисками](https://ru.wikipedia.org/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D1%80%D0%B8%D1%81%D0%BA%D0%B0%D0%BC%D0%B8)
 - [Rational Unified Process](https://ru.wikipedia.org/wiki/Rational_Unified_Process)
 - [Итеративная модель разработки](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_05_20201015.pdf)
+- [Дисциплины RUP](http://dit.isuct.ru/Publish_RUP/#core.base_rup/customcategories/disciplines_327AE3EF.html)
+- [Наборы ролей RUP](http://dit.isuct.ru/Publish_RUP/#core.base_rup/rolesetgroupings/rup_role_sets_D1F67D5E.html)
+- [Пример задачи RUP](http://dit.isuct.ru/Publish_RUP/#core.base_rup/tasks/database_design_8552DD3.html)
