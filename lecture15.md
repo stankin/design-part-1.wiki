@@ -4,7 +4,7 @@
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture14 "Предыдущая лекция (14)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture16 "Следующая лекция (16)") 
-* [x] [📝 Понятие и виды испытаний автоматизированных систем. Программы и методики испытаний.](github.com/stankin/design-part-1/wiki/exam15-1
+* [x] [📝 Понятие и виды испытаний автоматизированных систем. Программы и методики испытаний.](http://github.com/stankin/design-part-1/wiki/exam15-1
 "Парамонов Андрей")
 * [x] [📝 Понятия пользовательской истории и приемочных испытаний в гибкой разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam15-2
 "Никитин Георгий") 
