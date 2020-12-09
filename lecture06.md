@@ -19,9 +19,9 @@
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-12) 
 [👣](https://github.com/stankin/design-2019/wiki/exam_11)
 * [x] [📝 Понятия интероперабельности, полисемии и контекста. Барьеры интероперабельности в коммуникациях.](https://github.com/stankin/design-part-1/wiki/exam06-5
-"Филиппов Юрий")
-* [x] [📝 Основные синтаксические конструкции языков XML, XSD, JSON. Назначение и варианты использования.](https://github.com/stankin/design-part-1/wiki/exam06-6
 "")
+* [x] [📝 Основные синтаксические конструкции языков XML, XSD, JSON. Назначение и варианты использования.](https://github.com/stankin/design-part-1/wiki/exam06-6
+"Филиппов Юрий")
 [👣](https://github.com/stankin/design-2019/wiki/exam_09) 
 [👣](https://github.com/stankin/design-2019/wiki/exam_11) 
 [👣](https://github.com/stankin/design-2019/wiki/exam_10)
