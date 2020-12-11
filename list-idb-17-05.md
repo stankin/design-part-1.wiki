@@ -9,7 +9,7 @@
 - [x] [Гуров Александр](https://github.com/GurovAA/gurovaa.github.io)
 - [x] [Дындин Никита](https://github.com/Sw3nk/DyndinNickita.github.io)
 - [x] [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io)
-- [ ] [Камышева Марина](https://github.com/NAME/NAME.github.io)
+- [ ] [Камышева Марина](https://github.com/KamyshevaMarina/marina.github.io)
 - [x] [Коршунов Сергей](https://github.com/korshunoffS/korshunoffS.github.io)
 - [x] [Лазарева Карина](https://github.com/Karina1996/Karina1996.github.io)
 - [x] [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
