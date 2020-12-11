@@ -121,3 +121,9 @@ II. Класс [_NP_](https://wiki.loginom.ru/articles/computational-complexity.
 - [Вычислительная сложность алгоритма (Computational complexity)](https://wiki.loginom.ru/articles/computational-complexity.html)
 - [Оценка сложности алгоритмов, или Что такое О(log n)](https://tproger.ru/articles/computational-complexity-explained/)
 
+```diff
+! 1. Добавить ссылку на ГОСТ "Программное изделие АС":
+ГОСТ 34.003-90 Информационная технология (ИТ). Комплекс стандартов на автоматизированные системы. Автоматизированные системы. Термины и определения
+! 2. :
+
+```
