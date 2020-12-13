@@ -82,9 +82,9 @@ Blockchain на сегодняшний день самый популярный 
 Сегодня технология блокчейн применяется в основном для расчетов, но в скором времени данная технология станет повсеместной.
 
 ###  Источники
-1) https://club.dns-shop.ru/blog/t-57-tehnologii/30931-tehnologiya-blockchain-prostyimi-slovami/
-2) https://crypto-fox.ru/faq/distributed-ledger-technology/
-3) https://beincrypto.ru/learn/chto-takoe-tehnologiya-raspredelennogo-reestra/
-4) https://habr.com/ru/company/bitfury/blog/341902/
-5) https://crypto-fox.ru/article/video-blockchain-startup/
-6) https://aiz.com/documentation/articles/blockchain/
+1) [Блокчейн](https://club.dns-shop.ru/blog/t-57-tehnologii/30931-tehnologiya-blockchain-prostyimi-slovami/)
+2) [DTL](https://crypto-fox.ru/faq/distributed-ledger-technology/)
+3) [Распределенный реестр](https://beincrypto.ru/learn/chto-takoe-tehnologiya-raspredelennogo-reestra/)
+4) [DTL и Блокчейн в инфобез](https://habr.com/ru/company/bitfury/blog/341902/)
+5) [DTL в создании контента](https://crypto-fox.ru/article/video-blockchain-startup/)
+6) [Общие сведения по распределенным реестрам](https://aiz.com/documentation/articles/blockchain/)
