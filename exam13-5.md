@@ -97,4 +97,4 @@ _Параллельные вычислительные системы_ — эт�
 
 Выполнила: [Вебер Виктория](https://github.com/viveber/VeberVA)
 
-Проверил: []()
+Проверил: [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
