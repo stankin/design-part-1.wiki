@@ -88,3 +88,6 @@ Blockchain на сегодняшний день самый популярный 
 4) [DTL и Блокчейн в инфобез](https://habr.com/ru/company/bitfury/blog/341902/)
 5) [DTL в создании контента](https://crypto-fox.ru/article/video-blockchain-startup/)
 6) [Общие сведения по распределенным реестрам](https://aiz.com/documentation/articles/blockchain/)
+
+**Выполнил**: Шалаев Д.В.
+**Проверила**: 
