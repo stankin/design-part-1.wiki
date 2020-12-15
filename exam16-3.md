@@ -89,6 +89,6 @@ Blockchain на сегодняшний день самый популярный 
 5) [DTL в создании контента](https://crypto-fox.ru/article/video-blockchain-startup/)
 6) [Общие сведения по распределенным реестрам](https://aiz.com/documentation/articles/blockchain/)
 
-**Выполнил**: Шалаев Д.В.
+**Выполнил**: [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
 
 **Проверила**: [Вебер Виктория](https://github.com/viveber/VeberVA/tree/main)
