@@ -50,7 +50,7 @@ XP и другие гибкие методологии предпочитают 
  
 
 
-[Приемочные испытания](https://studref.com/397234/informatika/ispytanie_programmnyh_sredstv) ❓ **Зачем здесь?**
+
 # Приемочные испытания
 Основными видами испытания ПП являются предварительные, приемочные и эксплуатационные испытания, включая опытную эксплуатацию.
 
@@ -65,6 +65,6 @@ XP и другие гибкие методологии предпочитают 
 
 
 
-- [Информационная система (ИС)](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0#:~:text=%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20(%D0%98%D0%A1)%20%E2%80%94%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0,%2FIEC%202382%3A2015) ❓ **Зачем?**
-- [Приемочные испытания (ИС)](https://studref.com/397234/informatika/ispytanie_programmnyh_sredstv) ❓ **ИС?**
+
+- [Приемочные испытания](https://studref.com/397234/informatika/ispytanie_programmnyh_sredstv) 
 
