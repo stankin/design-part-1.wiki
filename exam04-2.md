@@ -57,5 +57,5 @@
 
 ### Источники
 <br> [Понятие стандартизации](https://ru.wikipedia.org/wiki/Стандартизация)
-<br> [Понятие гармонизации](https://xumuk.ru/ssm/41.html)
+<br> [Понятие гармонизации](https://ru.wiktionary.org/wiki/гармонизация)
 <br> [Виды документов по стандартизации](http://base.garant.ru/71108018/888134b28b1397ffae87a0ab1e117954/)
