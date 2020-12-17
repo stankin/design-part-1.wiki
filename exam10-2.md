@@ -86,7 +86,7 @@
 **Источники:**
 
 [Основные понятия](https://habr.com/ru/post/459620/)
-
+[Методология функционального моделирования](http://docs.cntd.ru/document/1200028629)
 [Примеры и отличия](https://medium.com/@lucyhackwrench/что-такое-tdd-и-bdd-на-пальцах-и-что-должен-знать-о-них-фронтендер-701a10e06bb9) 
 
 **Выполнил:** [Поздеев Виктор](https://github.com/viktorpozdeev/-viktorpozdeev-.github.io) ИДБ-17-07
