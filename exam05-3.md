@@ -38,5 +38,5 @@
 ## XP
 ## Scrum
 ### Ссылки на источники:
-
+https://portal.tpu.ru/SHARED/i/IGSAVENKO/academic/Tab/Tab3/trpo_lections_230100_2014.pdf 
 
