@@ -1,5 +1,5 @@
 ### Выполнил: [Логачева Анна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
-### Проверил: 
+### Проверил: [Кайкова Ирина](https://github.com/IrinaKaykova/kaikovaaIV.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
 
 # Программирование как научная деятельность.
 ## Понятия интеллекта, мышления, знаний.
