@@ -1,4 +1,4 @@
-### Выполнил: [Кайкова Ирина]() группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
+### Выполнил: [Кайкова Ирина](https://github.com/IrinaKaykova/kaikovaaIV.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
 ### Проверил:  [Логачева Анна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
 
 # Понятия стандартизации и гармонизации. Виды документов по стандартизации.
@@ -25,5 +25,3 @@
 <br> [Понятие стандартизации](https://ru.wikipedia.org/wiki/Стандартизация)
 <br> [Понятие гармонизации](https://xumuk.ru/ssm/41.html)
 <br> [Виды документов по стандартизации](http://base.garant.ru/71108018/888134b28b1397ffae87a0ab1e117954/)
-
-### [🏠](https://github.com/stankin/design-part-1#readme "На главную страницу") Проектирование информационных систем. Часть 1 (осенний семестр). Общий план занятий.
