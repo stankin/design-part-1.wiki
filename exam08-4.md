@@ -1,6 +1,6 @@
 # Программные интерфейсы API
 
-### Выполнил: [Борис Силавский] (https://github.com/BorisSilav)
+### Выполнил: [Борис Силавский](https://github.com/BorisSilav)
 ### Проверил: [Сомова Елизавета](https://github.com/liza-somova)
 ### Группа: ИДБ-17-06 
 
