@@ -49,8 +49,10 @@
 
 
 ## Список литературы:
-1.  [Лекция "Прогрhttps://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_14_20201210.pdfhttps://portal.tpu.ru/departments/kafedra/iksu/ucheb_rabota/literatura/special/Tab/KonspPExp.pdf)
+1.  [Лекция "Программирование как научная деятельность."](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_14_20201210.pdf)
 
 2.  [Статья Википедии - Прототипирование](https://ru.wikipedia.org/wiki/Прототипирование)
 
 3.  [Профессор Жоголев Е. А. - Общие принципы разработки программных средств](http://bourabai.ru/alg/pro03.htm)
+
+2.  [Статья Википедии - Моделирование](https://ru.wikipedia.org/wiki/Моделирование)
