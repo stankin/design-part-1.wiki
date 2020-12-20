@@ -8,7 +8,7 @@
 - [x] [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io)
 - [x] [Куличкина Ю.О.](https://github.com/kulichkinayuliya/kulichkinayuliya.github.io)
 - [x] [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
-- [ ] [Мельникова В.В.](https://github.com/NAME/NAME.github.io)
+- [x] [Мельникова В.В.](https://github.com/MelnikovaVV/vladavlada.github.io)
 - [x] [Мигунов Н.А.](https://github.com/creazero/creazero.github.io)
 - [x] [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 - [x] [Сахабетдинов М.Х.](https://github.com/MartyStev/SakhabetdinovMarat.github.io)
