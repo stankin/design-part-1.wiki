@@ -20,7 +20,7 @@
 - [x] [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io)
 - [x] [Молдобаев И.С.](https://github.com/imoldobaew/imoldobaew.github.io)
 - [x] [Мулляминов Р.З.](https://github.com/roman-zm/roman-zm.github.io)
-- [x] [Никитин Г.А.]https://github.com/vivatgeorge/nikitin)
+- [x] [Никитин Г.А.](https://github.com/vivatgeorge/nikitin)
 - [x] [Остапюк В.А.](https://github.com/PQlavka/victor.github.io)
 - [ ] [Петров Н.О.](https://github.com/NAME/NAME.github.io)
 - [x] [Силавский Б.В.](https://github.com/BorisSilav/proektirovanie)
