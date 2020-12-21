@@ -1,4 +1,4 @@
-### Выполнил: [Иванкин Федор](#) группа [ИДБ 17-06](#)
+### Выполнил: [Иванкин Федор](https://github.com/Fedosds/projectivity) группа [ИДБ 17-06](https://github.com/stankin/design-part-1/wiki/list-idb-17-06)
 ### Проверил:
 
 #  Основные категории прототипов.
