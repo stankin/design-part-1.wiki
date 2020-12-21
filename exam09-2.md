@@ -1,7 +1,7 @@
-# Выполнила: [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
-# Проверил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
+### Выполнила: [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
+### Проверил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
 
-## Понятие референтной модели
+# Понятие референтной модели
 
 Референтная модель — эффективный инструмент, который систематизирует все знания и опыт в той или иной области деятельности и предлагает их в удобной для использования форме. В различных отраслях и компаниях разработаны референтные модели.
 Нижеперечисленные термины и определения связаны с понятием референтной модели и зафиксированы в ГОСТ Р ИСО 15704-2008:
