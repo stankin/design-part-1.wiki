@@ -58,4 +58,4 @@
 # Титры
 Выполнил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io)
 
-Проверил: ?
+Проверил: [Иванкин Федор](https://github.com/Fedosds/projectivity)
