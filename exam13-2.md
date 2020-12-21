@@ -58,4 +58,6 @@
 # Титры
 Выполнил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io)
 
-Проверил: [Иванкин Федор](https://github.com/Fedosds/projectivity)
+Проверяющий 1: [Кривопалова Майя](https://github.com/stakin/design-part-1/wiki/exam09-2)
+
+Проверяющий 2: [Иванкин Федор](https://github.com/Fedosds/projectivity)
