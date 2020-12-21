@@ -58,6 +58,9 @@
 Импликация играет очень важную роль в умозаключениях. С её помощью формулируются определения различных понятий, теоремы, научные законы.При учёте смыслового содержания высказываний импликация подразумевает причинную связь между посылкой и заключением.
 
 **Ссылки на источники**:
+
 https://studopedia.ru/10_171511_eksplikatsiya-i-implikatsiya.
-htmlhttps://studme.org/207491/sotsiologiya/ponyatie_nauchnogo_znaniya_struktura_funktsii
+
+https://studme.org/207491/sotsiologiya/ponyatie_nauchnogo_znaniya_struktura_funktsii
+
 https://ru.wikipedia.org/wiki/Экспликация_(философия)
