@@ -1,5 +1,5 @@
-### Выполнила: [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
-### Проверил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
+# Выполнила: [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
+# Проверил: [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io) группа [ИДБ 17-07](https://github.com/stankin/design-part-1/wiki/list-idb-17-07)
 
 ##Понятие референтной модели
 
