@@ -12,22 +12,52 @@
 Желательно сосредоточиться на поиске контрастно "плохих" примеров и давать краткие пояснения к каждому - чем именно он плох. При оформлении ДЗ (домашних заданий) не обязательно давать персональные примеры, можно собираться в микроколлективы и формировать консолидированные ответы.
 
 В помощь:
-* [Лекция 1](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_01_20200917.pdf#page=21), слайды 21-22 презентации
-* Архив домашних заданий 2018 
-[👣](https://github.com/stankin/design-1/wiki/sem1-2018),
-2019
-[👣](https://github.com/stankin/design-1/wiki/sem1),
-2020 годов
-[👣](https://github.com/stankin/design-part-1/wiki/sem1-2020)
-* Реферат [Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/exam01-7)
-* Исходные данные и задание к [лабораторной 2](https://github.com/stankin/design-part-1/wiki/lab2_task)
+* ✋ [Лекция 1](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_01_20200917.pdf#page=21), слайды 21-22 презентации
+* 👣 Архив домашних заданий 
+[2018](https://github.com/stankin/design-1/wiki/sem1-2018),
+[2019](https://github.com/stankin/design-1/wiki/sem1),
+[2020](https://github.com/stankin/design-part-1/wiki/sem1-2020)
+* 📝 Реферат [Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/exam01-7)
+* ✋ Исходные данные и задание к [лабораторной 2](https://github.com/stankin/design-part-1/wiki/lab2_task)
 
 > Свои варианты нужно дописать ниже
 
 <details><summary><b>ИДБ-18-05</b></summary>
 
-#### 05-01
+#### 0501
+...
 
-#### 05-02
+#### 0502
+...
+
+</details>
+
+<details><summary><b>ИДБ-18-06</b></summary>
+
+#### 0601
+...
+
+#### 0602
+...
+
+</details>
+
+<details><summary><b>ИДБ-18-07</b></summary>
+
+#### 0701
+...
+
+#### 0702
+...
+
+</details>
+
+<details><summary><b>ИДБ-18-08</b></summary>
+
+#### 0801
+...
+
+#### 0802
+...
 
 </details>
