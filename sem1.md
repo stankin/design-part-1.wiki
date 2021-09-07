@@ -20,6 +20,7 @@
 [2020](https://github.com/stankin/design-part-1/wiki/sem1-2020)
 * 📝 Реферат [Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/exam01-7)
 * ✋ Исходные данные и задание к [лабораторной 2](https://github.com/stankin/design-part-1/wiki/lab2_task)
+* ✋ Шаблон [стартовых условий](https://github.com/stankin/design-part-1/wiki/bg-context-template) деловой игры
 
 > Свои варианты нужно дописать ниже
 
@@ -71,7 +72,7 @@
 
 ...
 
-#### #### [Безменова Алиса](https://github.com/<whoareyou1>/<whoareyou1>.github.io), [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io), [Сорокина Татьяна](https://github.com/TatyanaSor/TatyanaSor.github.io)
+#### [Безменова Алиса](https://github.com/<whoareyou1>/<whoareyou1>.github.io), [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io), [Сорокина Татьяна](https://github.com/TatyanaSor/TatyanaSor.github.io)
     ❓ 1. Ручка - нет цели, это предмет
     
     ❓ 2. Написание книги - нет автоматизации
