@@ -71,7 +71,7 @@
 
 ...
 
-#### [Безменова Алиса](https://github.com/<whoareyou1>/<whoareyou1>.github.io), [Автор 2](https://github.com/<whoareyou2>/<whoareyou2>.github.io)...
+#### #### [Безменова Алиса](https://github.com/<whoareyou1>/<whoareyou1>.github.io), [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io), [Пудова Татьяна](https://github.com/<whoareyou1>/<whoareyou1>.github.io)
     ❓ 1. Ручка - нет цели, это предмет
     
     ❓ 2. Написание книги - нет автоматизации
