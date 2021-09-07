@@ -74,7 +74,9 @@
 </details>
 
 <details><summary><b>ИДБ-18-06</b></summary>
-#### [Долетов Фёдор](https://github.com/Senderman/senderman.github.io), [Григорий Саркисьянц](https://github.com/julesinspection/julesinspection.github.io)...
+
+#### [Долетов Фёдор](https://github.com/Senderman/senderman.github.io), [Григорий Саркисьянц](https://github.com/julesinspection/julesinspection.github.io)
+
 ❓ 1. Компьютер - это вещь, у нее нет цели
 
 ❓ 2. Учет посещаемости студентов при помощи журнала - нет автоматизации
