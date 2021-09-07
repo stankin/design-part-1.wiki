@@ -123,7 +123,7 @@
 
 <details><summary><b>ИДБ-18-07</b></summary>
 
-#### [Мирошников Р.А.](https://github.com/Scadar/PIS_labs), [Лузанчук Д.Д.](https://github.com/VRCHarbor/Danila.github.io)
+#### [Мирошников Р.А.](https://github.com/Scadar/PIS_labs), [Лузанчук Д.Д.](https://github.com/VRCHarbor/Danila.github.io), [Чернат Н.Н.](https://github.com/DivineLoggika/Nikolai),
   
 ❓ 1. Газета - это вещь, у нее нет цели
 
