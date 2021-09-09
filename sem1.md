@@ -299,7 +299,7 @@
 
 ...
 
-#### [Заливалов А.Ю.](https://github.com/AlekseyGitPub/aleksey.github.io), [Чернат Н.Н.](https://github.com/DivineLoggika/Nikolai)
+#### [Заливалов А.Ю.](https://github.com/AlekseyGitPub/aleksey.github.io), [Чернат Н.Н.](https://github.com/DivineLoggika/Nikolai), [Пацюк В.В] (https://github.com/NAF-FLY/vadim.github.io)
 ❓ 1. Ноутбук – это вещь, у неё нет цели.
 ❓ 2. Процесс ремонта – нет автоматизации
 ❓ 2.1. Процесс ремонта кредитной карты – нет возможности починить без замены
