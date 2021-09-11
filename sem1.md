@@ -258,7 +258,7 @@
 ❓ 1. Клавиатура (является вещью, следовательно, у нее нет цели)
 
 ❓ 2. Написание симфоний - нет автоматизации (Ты всего лишь машина, только имитация жизни. Робот сочинит симфонию?!)
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgovid.ru%2Fserialy%2Fview528289%2F&psig=AOvVaw1Zed0u3eZisCPu5ziiyx7q&ust=1631454368618000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPj926SH9_ICFQAAAAAdAAAAABAP)
+ ![](https://i.ytimg.com/vi/JgaV25qOcVo/maxresdefault.jpg)
 ❓ 2.1. Написание нот для симфоний - единственные контроллеры являются людьми 
    * S: Симфония - не определены используемые инструменты
    * M: Количество симфоний
