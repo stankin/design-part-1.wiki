@@ -163,7 +163,7 @@
    * R: Документация, правила, методички
    * T: Срок на разработку
 
-#### [Аминова Амина](https://github.com/Amina108/Amina108.github.io), [Барабанова Анна](https://github.com/anrabana/anrabana.github.io), [Тиняков Даниил ИДБ-18-05](https://github.com/TinyakovD/Tinyakov.github.io), [Габдуллин Руслан](https://github.com/LLlepek/Ruslan.github.io), [Калачева Яна](https://github.com/KalachiovaYana/KalachiovaYana.github.io), [Олинов Иван]()
+#### [Аминова Амина](https://github.com/Amina108/Amina108.github.io), [Барабанова Анна](https://github.com/anrabana/anrabana.github.io), [Тиняков Даниил ИДБ-18-05](https://github.com/TinyakovD/Tinyakov.github.io), [Габдуллин Руслан](https://github.com/LLlepek/Ruslan.github.io), [Калачева Яна](https://github.com/KalachiovaYana/KalachiovaYana.github.io), [Олинов Иван](https://github.com/lbbttujj/lbbttujj.github.io)
 
 ❓ 1. Автомобиль с механической коробкой передач - все зависит от человека, нет цели
 
