@@ -254,7 +254,7 @@
 * R: Безопасность устройства;
 * T: 90 минут.
 
-#### [Косилов Глеб](https://github.com/allyxan/allyxan.github.io), [Полина Мельникова](https://github.com/Severyanochka/Severyanochka.github.io),  [Егор Светличный](https://github.com/FNine9/FNine9.github.io)
+#### [Косилов Глеб](https://github.com/allyxan/allyxan.github.io), [Мельникова Полина](https://github.com/Severyanochka/Severyanochka.github.io),  [Светличный Егор](https://github.com/FNine9/FNine9.github.io)
 ❓ 1. Клавиатура (является вещью, следовательно, у нее нет цели)
 
 ❓ 2. Написание симфоний - нет автоматизации (Ты всего лишь машина, только имитация жизни. Робот сочинит симфонию?!)
