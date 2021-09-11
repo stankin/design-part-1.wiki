@@ -14,7 +14,9 @@
 Требуется приводить примеры, состоящие из трех и более слов (понятий).
 
 В помощь:
-* ✋ [Лекция 2](https://github.com/stankin/design-part-1/wiki/lecture02), [слайд 18](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_02_20200924.pdf#page=18)
+* ✋ [Лекция 2.](https://github.com/stankin/design-part-1/wiki/lecture02) Методологии проектирования, [слайд 18](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_02_20200924.pdf#page=18)
+* ✋ [Лекция 14.](https://github.com/stankin/design-part-1/wiki/lecture02) Программирование как научная
+деятельность, [слайд 15](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_14_20201210.pdf#page=15)
 * 📝 Реферат [Методы семиотики в проектировании](https://github.com/stankin/design-part-1/wiki/exam04-1)
 * ✋ Архив домашних заданий [2018](https://github.com/stankin/design-2/wiki/sem1), [2019](https://github.com/stankin/design-2/wiki/sem1-2019), [2020](https://github.com/stankin/design-part-1/wiki/sem2-2020)
 
