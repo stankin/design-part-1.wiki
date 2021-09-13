@@ -2,4 +2,4 @@
 
 [Мирошников Р.А.](https://github.com/Scadar/PIS_labs)
 
-[Чернат Н.Н.](https://github.com/DivineLoggika)- [Репозиторий занятий](https://github.com/DivineLoggika/Nikolai.github.io/blob/main/README.md)
+[Чернат Н.Н.](https://github.com/DivineLoggika) - [Репозиторий занятий](https://github.com/DivineLoggika/Nikolai.github.io/blob/main/README.md)
