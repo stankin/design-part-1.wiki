@@ -412,7 +412,7 @@
    * A: Программист с помощью запросов в БД
    * R: Методические материалы по БД
    * T: Срок на разработку
-#### [Бельский Антон]https://github.com/penetratorT3000/penetratorT3000.githab.io, [Майоров Александр](https://github.com/Seriousalex1/Seriousalex1.github.io)
+#### [Бельский Антон](https://github.com/penetratorT3000/penetratorT3000.githab.io), [Майоров Александр](https://github.com/Seriousalex1/Seriousalex1.github.io)
  1. Чайник - вещь, нет цели
 
  2. Оклейка авто пленкой - не возможно автоматизировать
