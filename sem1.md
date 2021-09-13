@@ -244,7 +244,7 @@
    * T: Квартал.
 
 #### [Горынин Иван]( https://github.com/TheWoodWard33/Igorynin.github.io), [Кузнецов Егор]( ), [Кузьмин Антон]( https://github.com/Gorgeouskad/gorgeouskad.github.io), [Михайлов Даниил]( https://github.com/daniyani/DMikhailov.github.io), [Модин Кирилл]( ), [Позднышева Дарья]( )
-</details>
+
 
 ❓ 1. Турка - не имеет конкретной цели, это предмет
 
