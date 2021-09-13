@@ -243,7 +243,7 @@
    * R: Интернет-трафик.
    * T: Квартал.
 
-#### [Горынин Иван]( https://github.com/TheWoodWard33/Igorynin.github.io), [Кузнецов Егор]( ), [Кузьмин Антон]( https://github.com/Gorgeouskad/gorgeouskad.github.io), [Михайлов Даниил]( https://github.com/daniyani/DMikhailov.github.io), [Модин Кирилл]( ), [Позднышева Дарья]( )
+#### [Горынин Иван]( https://github.com/TheWoodWard33/Igorynin.github.io), [Кузнецов Егор]( ), [Кузьмин Антон]( https://github.com/Gorgeouskad/gorgeouskad.github.io), [Михайлов Даниил]( https://github.com/daniyani/DMikhailov.github.io), [Модин Кирилл]( https://github.com/KiriLLModin/KirillStankinRepo), [Позднышева Дарья]( https://github.com/[]/DaryaPozdnysheva.github.io)
 
 
 ❓ 1. Турка - не имеет конкретной цели, это предмет
