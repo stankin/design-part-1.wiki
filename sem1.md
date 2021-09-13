@@ -376,7 +376,7 @@
    * T: Две минуты
 
 
-#### [Глущенко Д.С.](https://github.com/d-glush/d-glush.github.io), [Беркаль В.А.](https://github.com/vberkal1/vberkal1.github.io), [Цацурина А.Р.](https://github.com/Nastya348738)
+#### [Глущенко Д.С.](https://github.com/d-glush/d-glush.github.io), [Беркаль В.А.](https://github.com/vberkal1/vberkal1.github.io), [Цацурина А.Р.](https://github.com/Nastya348738/Nastya348738.github.io)
 1. Компьютерная мышь - (является вещью, следовательно, у нее нет цели)
 
 2. Пропускной пункт в учреждения при помощи охранника - не автоматизации
