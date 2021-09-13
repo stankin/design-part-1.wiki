@@ -680,7 +680,7 @@
 
 ...
 
-#### [Селукова В. А.](https://github.com/V3nji/selukova.github.io),[Жабко А. А.](https://github.com/Nastya-Zhabko/Zhanko_A.A.), [Воронина А. С.](https://github.com/anyssusanoo)
+#### [Селукова В. А.](https://github.com/V3nji/selukova.github.io),[Жабко А. А.](https://github.com/Nastya-Zhabko/Zhanko_A.A.), [Воронина А. С.](https://github.com/anyssusanoo/thefisrtone), [Аминова Л. Ш.](https://github.com/LianaAminova/liana.github.io)
 
 ❓ 1. Носок - это вещь, у нее нет цели
 
