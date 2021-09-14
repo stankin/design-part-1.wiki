@@ -36,7 +36,7 @@
 6. ❌ <абстрактное> ⇽ <конкретное> ⇽ <конкретное конкретного> ⚠️ <в чем ошибка?>
 7. 👀 <правило (тезис)> ✖ <исключение>
 
-#### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём] (https://github.com/ArtyomDavtyan/Artyom.github.io)
+#### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём](https://github.com/ArtyomDavtyan/Artyom.github.io)
 
 1. ✅ Страна ᐊ Россия ᐊ Москва
 2. ❌ Странаᐊ СШАᐊ Стамбул⚠️ частное не является частью США
