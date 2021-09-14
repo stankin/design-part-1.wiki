@@ -43,7 +43,7 @@
 3. ✅ Автомобиль◇ двигатель◆ свеча зажигания
 4. ❌ Автомобиль◇ двигатель◆ тормозные диски⚠️ частное не является частью двигателя 
 5. ✅ телефоны ⇽ iPhone ⇽ 12
-6. ❌ телефон ⇽ iPhone ⇽ iPhone сенсорный ⚠️ нет конкретики 
+6. ❌ телефон ⇽ iPhone ⇽ iPhone с кнопкой ⚠️ нет конкретики 
 7. 👀 все птицы умеют летать✖ кроме страуса и пингвина
 
 #### [Шевляков Кирилл]( https://github.com/Magystr/kirill.github.io), [Денисов Илья]( https://github.com/ilya0667/ilya0667.github.io), [Баркан Александр]( https://github.com/AlexandrBarkan/Barkan.github.io), [Гришин Андрей]( https://github.com/Grihaa/andrew.github.io)
