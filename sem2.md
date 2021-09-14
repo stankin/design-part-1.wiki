@@ -98,7 +98,7 @@
 
 <details><summary><b>ИДБ-18-07</b></summary>
 
-#### [Еремин И.А.](https://github.com/lulu2kan/lulu2kan.github.io), [Автор 2](https://github.com/<whoareyou2>/<whoareyou2>.github.io)...
+#### [Еремин И.А.](https://github.com/lulu2kan/lulu2kan.github.io), [Лузанчук Д.Д.](https://github.com/VRCHarbor), 
 
 1. ✅ Электроника  ᐊ Наушники ᐊ Razor наушники
 2. ❌ Электроника  ᐊ Наушники ᐊ Atlan холодильник ⚠️ Частное не является элементом общего
