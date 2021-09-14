@@ -40,7 +40,7 @@
 
 <details><summary><b>ИДБ-18-06</b></summary>
 
-#### [Габдуллин Руслан](https://github.com/LLlepek/Ruslan.github.io) 
+#### [Габдуллин Руслан](https://github.com/LLlepek/Ruslan.github.io), [Каноник Карина](https://github.com/karinakanonik/karinakanonik.github.io) 
 
 1. ❓ ✅ Транспорт ᐊ легковой автомобиль ᐊ Nissan
 2. ❓ ❌ Транспорт ᐊ легковой автомобиль ᐊ Лиаз ⚠️ Частное не является легковоым автомобилем
