@@ -76,11 +76,17 @@
 
 #### [Горынин Иван]( https://github.com/TheWoodWard33/Igorynin.github.io), [Кузнецов Егор]( https://github.com/midorimaSh/KuznecovEgor.github.io), [Кузьмин Антон]( https://github.com/Gorgeouskad/gorgeouskad.github.io), [Михайлов Даниил]( https://github.com/daniyani/DMikhailov.github.io), [Модин Кирилл]( https://github.com/KiriLLModin/KirillStankinRepo), [Позднышева Дарья]( https://github.com/DaryaPozdnysheva/DaryaPozdnysheva.github.io)    
 ✅<Пища> ᐊ <Суп> ᐊ <Борщ>
+
 ❌<Пища> ᐊ <Суп> ᐊ <Макароны> ⚠️ <Макароны не являются супом>
+
 ✅<Телефон> ◇ <Экран> ◆ <Матрица>
+
 ❌<Телефон> ◇ <Экран> ◆ <Модуль зарядки> ⚠️ <Модуль зарядки не часть экрана>
+
 ✅<Автомобиль> ⇽ <БМВ> ⇽ <530i>
+
 ❌<Автомобиль> ⇽ <Легковой> ⇽ <БМВ> ⚠️ нет конкретики
+
 👀<Все птицы умеют летать> ✖ <исключением являются пингвины>
 
 </details>
