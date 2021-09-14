@@ -36,6 +36,16 @@
 6. ❌ <абстрактное> ⇽ <конкретное> ⇽ <конкретное конкретного> ⚠️ <в чем ошибка?>
 7. 👀 <правило (тезис)> ✖ <исключение>
 
+#### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём] (https://github.com/ArtyomDavtyan/Artyom.github.io)
+
+1. ✅ Страна ᐊ Россия ᐊ Москва
+2. ❌ Странаᐊ СШАᐊ Стамбул⚠️ частное не является частью США
+3. ✅ Автомобиль◇ двигатель◆ свеча зажигания
+4. ❌ Автомобиль◇ двигатель◆ тормозные диски⚠️ частное не является частью двигателя 
+5. ✅ телефоны ⇽ iPhone ⇽ 12
+6. ❌ телефон ⇽ iPhone ⇽ iPhone сенсорный ⚠️ нет конкретики 
+7. 👀 все птицы умеют летать✖ кроме страуса и пингвина
+
 #### [Шевляков Кирилл]( https://github.com/Magystr/kirill.github.io), [Денисов Илья]( https://github.com/ilya0667/ilya0667.github.io), [Баркан Александр]( https://github.com/AlexandrBarkan/Barkan.github.io), [Гришин Андрей]( https://github.com/Grihaa/andrew.github.io)
 
 1. ✅ Компьютеры ᐊ Комплектующие ᐊ Видеокарта
