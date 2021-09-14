@@ -50,7 +50,7 @@
 6. ❓ ❌ Телефоны ⇽ Сенсорные телефоны ⇽ телефоны Nokia ⚠️ нет конкретики
 7. ❓ 👀 Планеты не обитаемые ✖ Обитаемая только Земля
 
-#### [Косилов Глеб](https://github.com/allyxan/allyxan.github.io), [Полина Мельникова](https://github.com/Severyanochka/Severyanochka.github.io),  [Егор Светличный](https://github.com/FNine9/FNine9.github.io)
+#### [Косилов Глеб](https://github.com/allyxan/allyxan.github.io), [Мельникова Полина](https://github.com/Severyanochka/Severyanochka.github.io),  [Светличный Егор](https://github.com/FNine9/FNine9.github.io)
 
 1. ❓ ✅ Оружие ᐊ Автомат ᐊ АК-74М
 2. ❓ ❌ Оружие ᐊ Автомат ᐊ СВД ⚠️ (плохой пример, является снайперской винтовкой, а не автоматом)
