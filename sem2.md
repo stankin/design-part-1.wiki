@@ -108,7 +108,7 @@
 6. ❌ Книга ⇽ Книга ограниченного тиража ⇽ Книга Роулинг ⚠️ Конкретное не является действительным
 7. 👀 Московский зоопарк платный ✖ Льготники
 
-#### [Павлов А.А.](https://github.com/Andrey-Pavlov-A), [Жабко А.А.](https://github.com/Nastya-Zhabko/Zhanko_A.A.), [Воронина А. С.](https://github.com/anyssusanoo/thefisrtone)
+#### [Павлов А.А.](https://github.com/Andrey-Pavlov-A), [Жабко А.А.](https://github.com/Nastya-Zhabko/Zhanko_A.A.), [Воронина А. С.](https://github.com/anyssusanoo/thefisrtone), Селукова Вера (https://github.com/V3nji/selukova.github.io)
 1. ✅ Растения ᐊ Водоросли ᐊ Ламинария
 2. ❌ Растения ᐊ Хищники ᐊ Волк ⚠ Общее не относится к частному
 3. ✅ Машина-дверь-ручка
