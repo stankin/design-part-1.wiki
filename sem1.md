@@ -115,7 +115,7 @@
        * R: Расписание
        * T: 2 летних месяца
 
-#### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём] ()
+#### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём] (https://github.com/ArtyomDavtyan/Artyom.github.io)
 ❓ 1. Машина, нет цели — это предмет
 
 ❓ 2. Езда на машине по городу — нет автоматизации
