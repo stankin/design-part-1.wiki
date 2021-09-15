@@ -1,4 +1,4 @@
-## Семинар 3 Управление в гибкой разработке программного обеспечения, методы [Канбан](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B1%D0%B0%D0%BD_(%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0)) и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)
+## Семинар 3. Управление в гибкой разработке программного обеспечения, методы [Канбан](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B1%D0%B0%D0%BD_(%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0)) и [Скрам](https://okoff.github.io/oop/Лекции/Лекции%205-6%2002.10.2018%20Методологии%20проектирования%20ИС.pdf#page=20)
 
 [◀️](https://github.com/stankin/design-part-1/wiki/sem2 "Семинар 2") Задание на семинар:
 [▶️](https://github.com/stankin/design-part-1/wiki/sem4 "Семинар 4")
