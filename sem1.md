@@ -1122,7 +1122,7 @@
    * R: Невозможно оценить, так как отсутствуют параметры, по которым мы вылавливаем рыбу
    * T: Не указан определённый интервал времени для достижения цели
 
-<details><summary>Серега</summary>![](https://sun9-2.userapi.com/impf/c623230/v623230051/eb94/d47IFMGTSGU.jpg?size=1280x856&quality=96&sign=694b968a144bb0d39b7fbf5e23013dc9&type=album)</details>
+<details><summary>Серега</summary><img src="https://sun9-2.userapi.com/impf/c623230/v623230051/eb94/d47IFMGTSGU.jpg?size=1280x856&quality=96&sign=694b968a144bb0d39b7fbf5e23013dc9&type=album"></details>
 
 ❓ 2.2. Вылов 2-ух тон селедки с помощью специальных рыболовных сетей для сети магазинов "Пятерочка" за месяц.
    * S: Указан конкретный вид рыбы и сроки вылова
