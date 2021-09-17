@@ -1140,7 +1140,7 @@
    * R: Вода и стиральный порошок 
    * T: Количество постиранного белья за период времени
 
-<details><summary>Не открывать</summary>![Стиралка](https://sun1-27.userapi.com/impg/8hpN-g95xeYXASNyJB7ABQODMGRzxIVxISe7TQ/Nw3O_uEVmoE.jpg?size=1300x1300&quality=96&sign=0deb5c1870affa17704a2a68ce3892b5&type=album)</details>
+<details><summary>Не открывать</summary><img src="https://sun1-27.userapi.com/impg/8hpN-g95xeYXASNyJB7ABQODMGRzxIVxISe7TQ/Nw3O_uEVmoE.jpg?size=1300x1300&quality=96&sign=0deb5c1870affa17704a2a68ce3892b5&type=album"></details>
 
 ❓ 3.2. Ручная стирка белья (влияет на R, T)
    * S: Чистое белье
