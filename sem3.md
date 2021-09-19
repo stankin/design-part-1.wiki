@@ -32,6 +32,8 @@
 
 ### В помощь:
 * 📝 [Понятие командной роли сотрудника, основные психологические роли в командной работе](https://github.com/stankin/inet-2019/wiki/pedagogical08 "Реферат")
+* 💻 [Тест Белбина на вашу роль в команде](http://www.psyworld.info/online-testy/test-belbina "Онлайн-тест")
+* 💻 [Тест Томаса-Килманна на поведение в конфликтной ситуации](https://psytests.org/interpersonal/thomas-run.html "Онлайн-тест")
 * 📑 [Проектирование данных и взаимодействия](https://github.com/stankin/design-part-1/wiki/lecture06 "Лекция 6"), слайды [11](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_06_20201022.pdf#page=11), [34](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_06_20201022.pdf#page=34)
 * 📑 [История развития итеративной разработки программных средств](https://github.com/stankin/design-part-1/wiki/lecture10 "Лекция 10")? слайд [8](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_10_20201119.pdf#page=8 "Менеджмент рисков")
 * 📑 [Формирование команды и управление проектом](https://intuit.ru/studies/courses/3467/709/lecture/21825?page=1 "Лекция Интуит")
