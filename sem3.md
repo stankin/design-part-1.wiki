@@ -30,6 +30,13 @@
 1. Записать все сделанные выборы в журнал [распределения по проектам](https://docs.google.com/spreadsheets/d/1eRRHhjdBd3hSfFsSDqPe2wvHsBamxS_gGKK7vwlGy20/edit#gid=0)
 2. Скопировать в личный репозиторий и заполнить [шаблон условий деловой игры](https://github.com/stankin/design-part-1/wiki/bg-context-template)
 
+### В помощь:
+* 📝 [Понятие командной роли сотрудника, основные психологические роли в командной работе](https://github.com/stankin/inet-2019/wiki/pedagogical08 "Реферат")
+* 📑 [Проектирование данных и взаимодействия](https://github.com/stankin/design-part-1/wiki/lecture06 "Лекция 6"), слайды [11](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_06_20201022.pdf#page=11), [34](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_06_20201022.pdf#page=34)
+* 📑 [История развития итеративной разработки программных средств](https://github.com/stankin/design-part-1/wiki/lecture10 "Лекция 10")? слайд [8](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_10_20201119.pdf#page=8 "Менеджмент рисков")
+* 📑 [Формирование команды и управление проектом](https://intuit.ru/studies/courses/3467/709/lecture/21825?page=1 "Лекция Интуит")
+* 👣 [Разработка калькулятора затрат на разработку программных средств](https://github.com/MilenaShermatova/MilenaShermatova.github.io/wiki/%D0%94%D0%B5%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B3%D1%80%D0%B0 "Пример отчета - условий деловой игры")
+
 ### Лайфхаки
 
 > После регистрации участников в журнале можно выполнить сортировку диапазона по полям "Имя команды", "№" или "Фамилия", это даст более наглядное представление о составах команд
