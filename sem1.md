@@ -73,7 +73,7 @@
 
 ...
 
-#### [Безменова Алиса](https://github.com/<whoareyou1>/<whoareyou1>.github.io), [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io), [Сорокина Татьяна](https://github.com/TatyanaSor/TatyanaSor.github.io)
+#### [Безменова Алиса](https://github.com/kefirchikkk/bezmenova.github.io), [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io), [Сорокина Татьяна](https://github.com/TatyanaSor/TatyanaSor.github.io)
     ✅ 1. Ручка - нет цели, это предмет
     
     ✅ 2. Написание книги - нет автоматизации
