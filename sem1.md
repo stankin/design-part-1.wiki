@@ -937,7 +937,7 @@
 
 ...
 
-#### [Прилепский А.Д.](https://github.com/Antonio-Pri/prilepskiy.github.io), [Тараканов В.А.](https://github.com/ProteinPower/vlad.github.io), [Щербаков М.С.](https://github.com/sickwick/mihail.github.io)
+#### [Прилепский А.Д.](https://github.com/Antonio-Pri/prilepskiy.github.io), [Тараканов В.А.](https://github.com/ProteinPower/tarakanov.github.io), [Щербаков М.С.](https://github.com/sickwick/scherbakov.github.io)
    
    ❓1. Тарелка - это вещь, но у нее нет цели
 
