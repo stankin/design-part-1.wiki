@@ -378,5 +378,15 @@
 6. ❓ ❌ Продукция Apple⇽ iPhone ⇽ iPhone 12 ⚠️ нет конкретики
 7. ❓ 👀 В прилагательных пишется одна Н в суффиксах ИН АН ЯН✖ Оловянный, деревянный, стеклянный
 
+#### [Мавлоназаров Хушнуд](https://github.com/Raime-34), [Салип Даниил](https://github.com/Welpodron), [Козарезов Денис](https://github.com/DenisKozarezov), [Крупенко Илья](https://github.com/Kolyamba2007)...
+
+1. ❓ ✅ The Walt Disney Company ᐊ Walt Disney Studios ᐊ Pixar
+2. ❓ ❌ The Walt Disney Company ᐊ Walt Disney Studios ᐊ Illumination  ⚠️ Illumination не является дочерней студией Walt Disney Studios
+3. ❓ ✅ Смарт-часы ◇ Дисплей ◆ Матрица дисплея
+4. ❓ ❌ Смарт-часы ◇ Дисплей ◆ Ремешок ⚠️ Ремешок не является частью дисплея
+5. ❓ ✅ Транспорт ⇽ Автомобиль ⇽ Легковой автомобиль ⇽ Porsche ⇽ 911
+6. ❓ ❌ Транспорт ⇽ Автомобиль ⇽ Байк  ⇽ Super Soco ⇽ TC Max 2021 ⚠️ Байк не является автомобилем
+7. ❓ 👀 Все кошки имеют шерсть ✖ у сфинксов нет шерсти
+
 -------------
 </details>
