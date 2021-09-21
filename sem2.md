@@ -318,7 +318,7 @@
 6. ❓ ❌ Направление в литературе ⇽ Романтизм ⇽ произведения Г.Р.Державина ⚠️ Г.Р.Державин не был представителем романтизма
 7. ❓ 👀 ЧМ по футболу проходят каждые 4 года ✖ Последний ЧМ прошел спустя 5 лет
 
-#### [Прилепский А.Д.](https://github.com/Antonio-Pri/prilepskiy.github.io), [Тараканов В.А.](https://github.com/ProteinPower/vlad.github.io), [Щербаков М.С.](https://github.com/sickwick/mihail.github.io)
+#### [Прилепский А.Д.](https://github.com/Antonio-Pri/prilepskiy.github.io), [Тараканов В.А.](https://github.com/ProteinPower/tarakanov.github.io), [Щербаков М.С.](https://github.com/sickwick/scherbakov.github.io)
 
 1. ❓✅ Верхняя одежда  ᐊ Куртки ᐊ Пуховик Asics
 2. ❓❌ Верхняя одежда  ᐊ Куртки ᐊ Штаны Asics ⚠️ Частное не является элементом общего
