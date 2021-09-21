@@ -378,7 +378,7 @@
 6. ❓ ❌ Продукция Apple⇽ iPhone ⇽ iPhone 12 ⚠️ нет конкретики
 7. ❓ 👀 В прилагательных пишется одна Н в суффиксах ИН АН ЯН✖ Оловянный, деревянный, стеклянный
 
-#### [Мавлоназаров Хушнуд](https://github.com/Raime-34), [Салип Даниил](https://github.com/Welpodron), [Козарезов Денис](https://github.com/DenisKozarezov), [Крупенко Илья](https://github.com/Kolyamba2007)...
+#### [Мавлоназаров Хушнуд](https://github.com/Raime-34), [Салип Даниил](https://github.com/Welpodron), [Козарезов Денис](https://github.com/DenisKozarezov), [Крупенко Илья](https://github.com/Kolyamba2007)
 
 1. ❓ ✅ The Walt Disney Company ᐊ Walt Disney Studios ᐊ Pixar
 2. ❓ ❌ The Walt Disney Company ᐊ Walt Disney Studios ᐊ Illumination  ⚠️ Illumination не является дочерней студией Walt Disney Studios
