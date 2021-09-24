@@ -24,3 +24,4 @@
 * 📑 [Проектирование программного продукта](https://github.com/stankin/design-part-1/wiki/lecture08 "Лекция 8")
 * 📑 [История развития итеративной разработки программных средств](https://github.com/stankin/design-part-1/wiki/lecture10 "Лекция 10"), слайды [13](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_10_20201119.pdf#page=13), [37](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_10_20201119.pdf#page=13)
 * 💬 [Что делает пользовательскую историю хорошей](https://scrumandkanban.co.uk/what-makes-a-good-user-story/ "Пост (англ.)")
+* 📑 [Деловая игра как метод активного обучения](https://docs.google.com/document/d/12CKysh0yeBecLJZzle6L9CCaPqU--X3p8EjXdJ5BRzY/edit#heading=h.uenmhoq8azvn)
