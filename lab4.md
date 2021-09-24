@@ -107,3 +107,4 @@ JSON
 ### Дополнительно:
 
 * [📃 Итеративная разработка программных средств](https://github.com/stankin/design-part-1/wiki/lecture10)
+* 📑 [Деловая игра как метод активного обучения](https://docs.google.com/document/d/12CKysh0yeBecLJZzle6L9CCaPqU--X3p8EjXdJ5BRzY/edit#heading=h.uenmhoq8azvn)
