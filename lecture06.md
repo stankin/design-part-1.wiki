@@ -27,6 +27,7 @@
 [👣](https://github.com/stankin/design-2019/wiki/exam_10)
 
 **Дополнительно**
-* [📃 Паттерны в анализе, проектировании, разработке](https://github.com/stankin/design-1/wiki/sem3)
-* [📃 Антипаттерны: архитектурные, разработки, организационные, среды](https://github.com/stankin/design-1/wiki/sem4)
+* [📃 Паттерны в проектировании и разработке](https://github.com/stankin/design-part-2/wiki/sem2 "Семинар 2, весенний семестр")
+* [📃 Паттерны в анализе и выявлении проблем](https://github.com/stankin/design-part-2/wiki/sem3 "Семинар 3, весенний семестр")
+* [📃 Антипаттерны: архитектурные, разработки, организационные, среды](https://github.com/stankin/design-part-2/wiki/sem4 "Семинар 4, весенний семестр")
 * [💬 Сатира: эффективный менеджмент](https://acomics.ru/~sovaeffective/220)
