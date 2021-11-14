@@ -5,7 +5,9 @@
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture13 "Предыдущая лекция (13)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture15 "Следующая лекция (15)") 
 
-* [x] [📝 Понятия интеллекта, мышления, знаний](https://github.com/stankin/design-part-1/wiki/exam14-1
+* [x] [📝 Понятия интеллекта, мышления, знаний](https://github.com/stankin/design-part-1/wiki/lecture_14_1
+"Заливалов Алексей")
+[👣](https://github.com/stankin/design-part-1/wiki/exam14-1
 "Логачева Анна")
 * [x] [📝 Понятия научного знания, экспликации и импликации.](https://github.com/stankin/design-part-1/wiki/exam14-2
 "Мельникова Влада")
