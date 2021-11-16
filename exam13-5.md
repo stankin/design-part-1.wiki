@@ -144,4 +144,4 @@ _Параллельные вычислительные системы_ — эт�
 
 Выполнила: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io)
 
-Проверил: [Богач Борис](https://github.com/Dsgjrk/shalaev.github.io)
+Проверил: [Богач Борис](https://github.com/Yorick55/Yorick55.github.io)
