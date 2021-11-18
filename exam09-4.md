@@ -111,21 +111,21 @@
 
 ## Список используемой литературы:
 
-https://www.cadmaster.ru/magazin/articles/cm_70_08.html
+[Статья "Автоматизация авторского надзора" из журнала CADmaster №3(70) 2013 (май-июнь)](https://www.cadmaster.ru/magazin/articles/cm_70_08.html)
 
-https://ru.wikipedia.org/wiki/Сопровождение_программного_обеспечения
+[Сопровождение программного обеспечения — Википедия](https://ru.wikipedia.org/wiki/Сопровождение_программного_обеспечения)
 
-https://ru.wikipedia.org/wiki/Авторский_надзор
+[Авторский надзор — Википедия](https://ru.wikipedia.org/wiki/Авторский_надзор)
 
-https://forpm.ru/глоссарий/куратор-проекта/
+[Куратор проекта - Управление проектами](https://forpm.ru/глоссарий/куратор-проекта/)
 
-https://salampi.ru/vybor-specialnosti/sistemnyj-arhitektor-2.html
+[Архитектура информационной системы. Профессия Архитектор информационных систем](https://salampi.ru/vybor-specialnosti/sistemnyj-arhitektor-2.html)
 
-https://www.profguide.io/professions/metodolog-v-obrazovanii.html
+[Профессия методолог (в образовании): где учиться, зарплата, плюсы и минусы, востребованность | Какие предметы нужно сдавать на методолога (в образовании)](https://www.profguide.io/professions/metodolog-v-obrazovanii.html)
 
-https://forpm.ru/глоссарий/администратор-проекта/
+[Администратор проекта - Управление проектами](https://forpm.ru/глоссарий/администратор-проекта/)
 
-https://pravo.ru/story/227185/
+[Авторский контроль и авторский надзор – что это за звери? - новости Право.ру](https://pravo.ru/story/227185/)
 
 [Авторский надзор корпоративных проектов](https://consulting.1c.ru/services/vendor-care/)
 
