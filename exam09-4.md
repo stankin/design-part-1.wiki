@@ -41,12 +41,21 @@
 Сопровождение программного средства может в стоимостном выражении составлять наибольшую часть жизненного цикла.
 
 ##ССЫЛКИ
+
 https://www.cadmaster.ru/magazin/articles/cm_70_08.html
+
 https://ru.wikipedia.org/wiki/Сопровождение_программного_обеспечения
+
 https://ru.wikipedia.org/wiki/Авторский_надзор
+
 https://forpm.ru/глоссарий/куратор-проекта/
+
 https://salampi.ru/vybor-specialnosti/sistemnyj-arhitektor-2.html
+
 https://www.profguide.io/professions/metodolog-v-obrazovanii.html
+
 https://forpm.ru/глоссарий/администратор-проекта/
+
 https://pravo.ru/story/227185/
+
 https://consulting.1c.ru/services/vendor-care/
