@@ -213,7 +213,8 @@ Blockchain на сегодняшний день самый популярный 
 4) [DTL и Блокчейн в инфобез](https://habr.com/ru/company/bitfury/blog/341902/)
 5) [DTL в создании контента](https://crypto-fox.ru/article/video-blockchain-startup/)
 6) [Общие сведения по распределенным реестрам](https://aiz.com/documentation/articles/blockchain/)
+6) [Консенсус-протоколы](https://dou.ua/lenta/articles/12-konsensus-protocols/)
 
-**Выполнил**: [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
+**Выполнил**: [Богач Борис](https://github.com/Yorick55/Yorick55.github.io)
 
-**Проверила**: [Вебер Виктория](https://github.com/viveber/VeberVA/tree/main)
+**Проверила**: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io)
