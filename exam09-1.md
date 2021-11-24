@@ -43,5 +43,5 @@
 ## Ссылки
 * **[ГОСТ Р 57100-2016/ISO/IEC/IEEE 42010:2011](https://docs.cntd.ru/document/1200139542)**
 * **[ГОСТ Р ИСО/МЭК 12207-2010](https://docs.cntd.ru/document/1200082859)**
-* **[  ГОСТ Р ИСО/МЭК 15288-2005](https://docs.cntd.ru/document/1200045267)**
-* **[https://en.wikipedia.org/wiki/IEEE_1471] (https://en.wikipedia.org/wiki/IEEE_1471) **
+* **[ГОСТ Р ИСО/МЭК 15288-2005](https://docs.cntd.ru/document/1200045267)**
+* **[IEEE 1471](https://en.wikipedia.org/wiki/IEEE_1471)**
