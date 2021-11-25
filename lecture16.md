@@ -4,14 +4,11 @@
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture15 "Предыдущая лекция (15)") **СОДЕРЖАНИЕ (рефераты)**
 [⏹️](https://github.com/stankin/design-part-1/wiki "Зачет") 
-* [x] [📝 Локальные, удаленные и распределенные базы данных.](https://github.com/stankin/design-part-1/wiki/exam16-1
-"Сахабетдинов Марат") 
-* [x] [📝 Простые и распределенные транзакции.](https://github.com/stankin/design-part-1/wiki/exam16-2
-"Сичинава Марк") 
-* [x] [📝 Распределенные реестры и технологии блокчейн.](https://github.com/stankin/design-part-1/wiki/exam16-3
-"Шалаев Данил")
-* [x] [📝 Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4
-"Петров Никита")
+* [x] [📝 Локальные, удаленные и распределенные базы данных.](https://github.com/stankin/design-part-1/wiki/exam16-1)
+* [ ] [📝 Гетерогенные и гомогенные распределенные системы.](https://github.com/stankin/design-part-1/wiki/exam16-5)
+* [x] [📝 Простые и распределенные транзакции.](https://github.com/stankin/design-part-1/wiki/exam16-2) 
+* [x] [📝 Распределенные реестры и технологии блокчейн.](https://github.com/stankin/design-part-1/wiki/exam16-3)
+* [x] [📝 Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4)
 
 **ДОПОЛНИТЕЛЬНО**
 * [📑 Локальные базы данных браузера (IndexedDB)](https://learn.javascript.ru/indexeddb "Современный учебник JavaScript")
