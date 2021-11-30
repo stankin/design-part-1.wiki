@@ -23,7 +23,7 @@
 ТЕХЭКСПЕРТ")
 * [📑 ГОСТ ISO/IEC 17788-2016 Информационные технологии (ИТ). Облачные вычисления. Общие положения и терминология](http://docs.cntd.ru/document/1200141425 "	
 ТЕХЭКСПЕРТ")
-* [📃 💻 HTML Basic Examples](https://www.w3schools.com/jquery/https://www.w3schools.com/html/html_basic.asp "	
-w3scools")
+* [📃 💻 HTML Basic Examples](https://www.w3schools.com/html/html_basic.asp "	
+w3schools")
 * [📃 💻 jQuery AJAX Methods](https://www.w3schools.com/jquery/jquery_ref_ajax.asp "	
-w3scools")
+w3schools")
