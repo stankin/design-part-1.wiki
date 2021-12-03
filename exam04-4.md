@@ -23,6 +23,7 @@
 ![picture3](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаРаботыСистемы.png)
 ![picture4](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаВзаимодействияПрограмм.png)
 ![picture5](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаРесурсовСистемы.png)
+
 Схема данных состоит из:
 1) символов данных (символы данных могут также указывать вид носителя данных);
 2) символов процесса, который следует выполнить над данными (символы процесса могут также указывать функции, выполняемые вычислительной машиной);
