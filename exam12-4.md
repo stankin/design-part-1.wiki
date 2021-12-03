@@ -2,7 +2,7 @@
 ### Реферат к лекции 12 [Понятие исполнительного устройства и очереди в системе массового обслуживания](https://github.com/stankin/design-part-1/wiki/lecture12)
 
 ####  Выполнил: [Еремин Илья](https://github.com/lulu2kan/lulu2kan.github.io), ИДБ-18-07
-####  Проверил: [???](https://github.com/???), ИДБ-18-??
+####  Проверил: [Чернат Николай](https://github.com/DivineLoggika/Nikolai.github.io), ИДБ-18-07
 
 # Глоссарий
 | Термин | Перевод | Определение |
