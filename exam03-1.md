@@ -65,7 +65,7 @@
 
 3.3. Обозначение документа имеет следующую структуру (рис. 1) :
 
-![https://github.com/Gorgeouskad/gorgeouskad.github.io/blob/main/%D1%80%D0%B8%D1%81%201.PNG](рис 1.)
+![рис. 1](https://github.com/Gorgeouskad/gorgeouskad.github.io/blob/main/%D1%80%D0%B8%D1%81%201.PNG)
 
 3.3.1. Правила обозначения системы (части системы) приведены в приложении 2.
 
