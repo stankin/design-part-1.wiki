@@ -1,8 +1,8 @@
 # Понятие очереди в теории массового обслуживания. Виды и способы организации очередей в объектно-ориентированном программировании
 
-### Выполнила: Селукова Вера (https://github.com/V3nji/selukova.github.io)
+### Выполнила: Селукова Вера ![none](https://github.com/V3nji/selukova.github.io)
 
-### Проверила: Воронина Анна (https://github.com/anyssusanoo/thefisrtone)
+### Проверила: Воронина Анна ![none](https://github.com/anyssusanoo/thefisrtone)
 
 ### Понятие очереди в теории массового обслуживания
 
