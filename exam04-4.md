@@ -19,9 +19,13 @@
 
 Ниже представлены примеры вышеуказанных схем (рис. 1-5).
 ![picture1](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаДанных.png)
+
 ![picture2](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаПрограммы.png)
+
 ![picture3](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаРаботыСистемы.png)
+
 ![picture4](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаВзаимодействияПрограмм.png)
+
 ![picture5](https://github.com/DenisKozarezov/DenisKozarezov.github.io/blob/master/Images/СхемаРесурсовСистемы.png)
 
 Схема данных состоит из:
