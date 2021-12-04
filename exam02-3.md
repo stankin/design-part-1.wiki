@@ -2,7 +2,7 @@
 
 ## Выполнил [Гришин Андрей](https://github.com/Grihaa)
 
-## Проверил [](https://github.com/ArtyomDavtyan)
+## Проверил [Позднышева Дарья](https://github.com/DaryaPozdnysheva)
 
 ## Группа ИДБ-18-05
 
