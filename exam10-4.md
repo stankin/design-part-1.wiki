@@ -35,4 +35,4 @@ RUP – это конфигурируемый процесс, он подход�
 ## Рабочий процесс – «Когда»
 Рабочий процесс представляет собой последовательность действий, приводящих к видимому результату. В терминах UML можно представить рабочий процесс как диаграмму последовательности, диаграмму кооперации или диаграмму активности:
 
-(https://sun9-68.userapi.com/impg/sbkfhU1ugczkmC0mZrDrWU4SqFSmCn6NHqnP2w/S2rRz60znno.jpg?size=200)
+# (https://sun9-68.userapi.com/impg/sbkfhU1ugczkmC0mZrDrWU4SqFSmCn6NHqnP2w/S2rRz60znno.jpg?size=200)
