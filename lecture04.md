@@ -11,8 +11,8 @@
 "Кайкова Ирина")
 * [x] [📝 Понятия нотации, диаграммы, легенды. Основные виды нотаций и их описания.](https://github.com/stankin/design-part-1/wiki/exam04-3
 "Жиделев Илья") 
-* [ ] [📝 Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-4
-"не занято")
+* [x] [📝 Схемы алгоритмов, программ, данных и систем.](https://github.com/stankin/design-part-1/wiki/exam04-4
+"Козарезов Денис")
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-2)
 * [ ] [📝 Основные элементы нотаций оперограмм, диаграмм UML, BPMN, SADT, ARIS, DFD](https://github.com/stankin/design-part-1/wiki/exam04-5
 "не занято")
