@@ -9,7 +9,7 @@
 "Косилов Глеб")
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-24)
 [👣](https://github.com/stankin/design-part-1/wiki/exam08-1)
-* [x] [📝 Понятия удобства использования (usability) и эргономичности.] [👣](https://github.com/stankin/design-part-1/wiki/exam08-2 
+* [x] [📝 Понятия удобства использования (usability) и эргономичности.](https://github.com/stankin/design-part-1/wiki/exam08-2-%5B2021%5D) [👣](https://github.com/stankin/design-part-1/wiki/exam08-2 
 "Шляпкина Кристина")
 * [x] [📝 Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3 
 "Журавлев Дмитрий")
