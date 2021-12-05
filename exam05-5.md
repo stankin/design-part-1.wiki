@@ -2,7 +2,7 @@
 
 > Выполнил [Дмитренко Сергей Сергеевич, ИДБ-18-07](https://github.com/Lamysa/dmitrenko.github.io)
 
-> Проверил [Маслова Яна](https://github.com/00JaD00/YanaMaslova.github.io)
+> Проверил [Маслова Яна, ИДБ-18-07](https://github.com/00JaD00/YanaMaslova.github.io)
 
 ## Основные приёмы экстремального программирования.
 
