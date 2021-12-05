@@ -45,3 +45,13 @@ RUP – это конфигурируемый процесс, он подход�
 Рабочий процесс представляет собой последовательность действий, приводящих к видимому результату. В терминах UML можно представить рабочий процесс как диаграмму последовательности, диаграмму кооперации или диаграмму активности:
 
 ![1](https://sun9-68.userapi.com/impg/sbkfhU1ugczkmC0mZrDrWU4SqFSmCn6NHqnP2w/S2rRz60znno.jpg?size=2000x1124&quality=96&sign=fa03f44da47e31b55f2f8b209ba06f4c&type=album)
+
+---------------------------------------------------------------------
+
+## Литература:
+
+1. Rational Unified Process // https://ru.wikipedia.org/wiki/Rational_Unified_Process
+
+2. Методологии разработки программного обеспечения. Часть 3. Rational Unified Process // https://compress.ru/article.aspx?id=9633 
+
+3. RUP методология // https://www.internet-technologies.ru/articles/newbie/unificirovannyy-process-rational-rup.html
