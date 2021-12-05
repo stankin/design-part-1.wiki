@@ -11,7 +11,7 @@
 "Ефремов Александр") 
 [👣](https://github.com/stankin/design-2019/wiki/exam_19)
 * [ ] [📝 Основные способы реализации алгоритмов имитационного моделирования для очередей.](https://github.com/stankin/design-part-1/wiki/exam12-3
-"не занято")
+"Маслова Яна")
 [👣](https://github.com/stankin/design-2019/wiki/exam_07)
 * [ ] [📝 Основные практические приемы применения теории массового обслуживания в гибкой разработке программных средств (Scrum).](https://github.com/stankin/design-part-1/wiki/exam12-4
 "не занято") 
