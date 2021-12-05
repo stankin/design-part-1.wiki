@@ -2,7 +2,7 @@
 
 > ### Выполнил: [Маслова Яна](https://github.com/00JaD00/YanaMaslova.github.io)
 
-> ### Проверил: [_](_)
+> ### Проверил: [Дмитренко Сергей Сергеевич, ИДБ-18-07](https://github.com/Lamysa/dmitrenko.github.io)
 
 ## Имитационное моделирование
 
