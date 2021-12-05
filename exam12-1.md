@@ -76,4 +76,5 @@
 3. [Очередь](https://ru.wikipedia.org/Очередь_(программирование))
 4. [Очередь сообщений](https://ru.wikipedia.org/Очередь_сообщений)
 5. [Понятие о задачах теории массового обслуживания](http://bourabai.ru/cm/tmo1.htm)
-6. [Стек](https://ru.wikipedia.org/Стек)                                                                                                                                                                                       
+6. [Стек](https://ru.wikipedia.org/Стек)
+7. [Двухсторонняя очередь](https://ru.wikipedia.org/Двухсторонняя_очередь)                                                                                                                                                                                
