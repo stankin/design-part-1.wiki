@@ -14,8 +14,8 @@
 * [ ] [📝 Способы декомпозиции прецедентов (Use Case) и ее изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-3
 "не занято")
 [👣](https://github.com/stankin/design-2019/wiki/exam_07)
-* [ ] [📝 Методология RUP (Rational Unified Process). Основные части описания прецедентов (Use Case) и их изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-4
-"не занято")
+* [x] [📝 Методология RUP (Rational Unified Process). Основные части описания прецедентов (Use Case) и их изображение на диаграммах прецедентов.](https://github.com/stankin/design-part-1/wiki/exam10-4
+"Крупенко Илья")
 [👣](https://github.com/stankin/design-2019/wiki/exam_05)
 * [ ] [📝 Методология RUP (Rational Unified Process). Понятия исключения и расширения, их графическое выражение в диаграммах UML.](https://github.com/stankin/design-part-1/wiki/exam10-5
 "не занято") 
