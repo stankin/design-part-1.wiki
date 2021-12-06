@@ -1,8 +1,8 @@
 ## Понятие действующего лица (actor) в объектно-ориентированном подходе, его семантическое значение и способы изображения на диаграммах UML.
 
-### Выполнил: Чешков Л.А ИДБ-18-08
+### Выполнил: Чешков Л.А, группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
 
-### Проверила: Петруша А.О ИДБ-18-08
+### Проверила: Петруша А.О, группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
 
 ***
 
