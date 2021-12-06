@@ -9,7 +9,9 @@
 "Заливалов Алексей")
 [👣](https://github.com/stankin/design-part-1/wiki/exam14-1
 "Логачева Анна")
-* [x] [📝 Понятия научного знания, экспликации и импликации.](https://github.com/stankin/design-part-1/wiki/exam14-2
+* [x] [📝 Понятия научного знания, экспликации и импликации.](https://github.com/stankin/design-part-1/wiki/exam14-2-%5B2021%5D
+"Тиняков Даниил")
+[👣](https://github.com/stankin/design-part-1/wiki/exam14-1
 "Мельникова Влада")
 * [x] [📝 Понятие эксперимента в разработке программных средств.](https://github.com/stankin/design-part-1/wiki/exam14-3
 "Меликян Георгий") 
