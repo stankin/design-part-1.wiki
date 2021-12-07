@@ -2,7 +2,7 @@
 ### Реферат к лекции 6 [Проектирование данных и взаимодействия](https://github.com/stankin/design-part-1/wiki/lecture06)
 
 ####  Выполнила: [Кузнецова Кристина](https://github.com/Muchenie-2020/kristina.github.io), ИДБ-18-06
-####  Проверил: [???](https://github.com/???), ИДБ-18-??
+####  Проверил: [Мирошников Роман](https://github.com/Scadar/PIS_labs), ИДБ-18-07
 
 ## Понятие интероперабельности
 
