@@ -98,6 +98,9 @@
 3. [ГОСТ Р ИСО 5725-1-2002](http://docs.cntd.ru/document/1200029975)
 4. [Сайт "Учеба на 5"](http://uchebana5.ru/cont/1786276-p2.html)
 5. [Сайт "Bstudy"](https://bstudy.net/720182/informatika/pogreshnosti_vychisleniy)
+6. [ПОГРЕШНОСТИ ИЗМЕРЕНИЙ](https://metro-logiya.ru/index.php?action=full&id=340)
+7. [Сайт "Метрология"](http://bourabai.ru/metrology/metrology14.htm)
+8. [Сайт "Pandia"](https://pandia.ru/text/78/403/78506.php)
 
 # 3. Взаимосвязь вопросов и применение в ВКР
 
