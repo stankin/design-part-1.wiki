@@ -1,3 +1,4 @@
+### Реферат к лекции 14 [Программирование как научная деятельность.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_14_20201210.pdf)
 ### Выполнил: [Семениченко Дмитрий](https://github.com/Nan-13?tab=repositories) группа [ИДБ 18-08]
 ### Проверил: [Маркин Никита](https://github.com/MarkinNikita?tab=repositories) группа [ИДБ 18-08]
 
