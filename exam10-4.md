@@ -57,3 +57,5 @@
 2. Методологии разработки программного обеспечения. Часть 3. Rational Unified Process // https://compress.ru/article.aspx?id=9633 
 
 3. RUP методология // https://www.internet-technologies.ru/articles/newbie/unificirovannyy-process-rational-rup.html
+
+4. Using RUP to manage small projects and teams // https://immagic.com/eLibrary/ARCHIVES/GENERAL/IBM/I050715K.pdf
