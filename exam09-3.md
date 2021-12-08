@@ -1,5 +1,5 @@
 # Модели качества программных средств и программного обеспечения.
-### **Реферат к лекции 9** [Модели качества программных средств и программного обеспечения](https://github.com/stankin/design-part-1/wiki/lecture09)
+### **Реферат к лекции 9** [роль и обязанности архитектора программных средств.](https://github.com/stankin/design-part-1/wiki/lecture09)
 ### Выполнил:  [Светличный Егор](https://github.com/FNine9/FNine9.github.io), группа ИДБ-18-06
 ### Проверил: [Косилов Глеб](https://github.com/Allyxan/Allyxan.github.io), группа ИДБ-18-06
 ## [Модель CMM](https://ru.wikipedia.org/wiki/Capability_Maturity_Model)
