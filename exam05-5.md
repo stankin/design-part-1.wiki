@@ -1,5 +1,7 @@
 # Основные приёмы экстремального программирования. Парное программирование и ревизия кода (Code Review).
 
+### Реферат к лекции 5. [Проектирование и разработка программных средств](https://github.com/stankin/design-part-1/wiki/lecture05).
+
 > Выполнил [Дмитренко Сергей Сергеевич, ИДБ-18-07](https://github.com/Lamysa/dmitrenko.github.io)
 
 > Проверил [Маслова Яна, ИДБ-18-07](https://github.com/00JaD00/YanaMaslova.github.io)
