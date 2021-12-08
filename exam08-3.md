@@ -1,8 +1,9 @@
-# Понятия операторской деятельности и опыта пользователя (UX)
+## Понятия операторской деятельности и опыта пользователя (UX)
 
+### Реферат к лекции 8. [Проектирование программного продукта](https://github.com/stankin/design-part-1/wiki/lecture08).
 
-### Выполнила: [Петруша Анна](), группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
-### Проверил: [Чешков Леонид](https://github.com/Leo-alt-droid), группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
+**Выполнила:** [Петруша Анна](), группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
+**Проверил:** [Чешков Леонид](https://github.com/Leo-alt-droid), группа [ИДБ-18-08](https://docs.google.com/spreadsheets/d/1bKTqLJ_fwtBglIUNzz2MdDjdNV1_TjivVgGB1mNEjXw/edit#gid=1451005473&range=B75)
 
 ***
 
