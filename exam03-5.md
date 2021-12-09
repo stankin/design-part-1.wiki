@@ -144,8 +144,13 @@
 
 ### Ссылки на источники:
 https://cyberleninka.ru/article/n/ugrozy-bezopasnosti-informatsionnoy-sistemy-predpriyatiya/viewer
+
 https://cyberleninka.ru/article/n/klassifikatsiya-ugroz-i-uyazvimostey-informatsionnoy-bezopasnosti-v-korporativnyh-sistemah/viewer
+
 https://lonbmt.jimdofree.com/app/download/11335377993/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F+4-%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B+%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F+%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D0%B0%D0%BC+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf?t=1545650306
+
 https://studbooks.net/2247034/informatika/metody_parirovaniya_ugroz
+
 https://searchinform.ru/informatsionnaya-bezopasnost/osnovy-ib/ugrozy-informatsionnoj-bezopasnosti/
+
 https://www.bsut.by/images/MainMenuFiles/Obrazovanie/Studentam/eumkd/et/euk_56_20/ch1/ch1_1/ch1_1_2.pdf
