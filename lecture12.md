@@ -4,7 +4,7 @@
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture11 "Предыдущая лекция (11)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture13 "Следующая лекция (13)") 
-* [ ] [📝 Понятие очереди в теории массового обслуживания. Виды и способы организации очередей в объектно-ориентированном программировании.](https://github.com/stankin/design-part-1/wiki/exam12-1
+* [x] [📝 Понятие очереди в теории массового обслуживания. Виды и способы организации очередей в объектно-ориентированном программировании.](https://github.com/stankin/design-part-1/wiki/exam12-1
 "не занято") 
 [👣](https://github.com/stankin/design-2019/wiki/exam_05)
 * [x] [📝 Понятия очереди, стека и кучи в объектно-ориентированном программировании. Назначение и способы реализации.](https://github.com/stankin/design-part-1/wiki/exam12-2
