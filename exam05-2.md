@@ -1,8 +1,8 @@
+### Реферат к лекции 5 [Проектирование и разработка программных средств](https://github.com/stankin/design-part-1/wiki/lecture05) 
+
 > Выполнил [Ситников Владислав, ИДБ-18-05](https://github.com/CblNCoBaKu)
 
 > Проверил [Денисов Илья, ИДБ-18-05](https://github.com/ilya0667)
-
-### Реферат к лекции 5 [Проектирование и разработка программных средств](https://github.com/stankin/design-part-1/wiki/lecture05) 
 
 # Концепция зрелости процессов в методологии CMMI.
 
