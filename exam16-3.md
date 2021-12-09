@@ -1,6 +1,8 @@
 # Распределенные реестры и технологии блокчейн
 Реферат к лекции 16 [Архитектурные ограничения на тестирование и испытания.](https://github.com/stankin/design-part-1/wiki/lecture16)
+
 **Выполнил**: [Богач Борис](https://github.com/Yorick55/Yorick55.github.io)
+
 **Проверила**: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io)
 
 
