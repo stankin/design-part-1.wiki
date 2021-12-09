@@ -178,9 +178,15 @@ JSON использует синтаксис JavaScript
 
 
 ## Источники
+
 https://thecode.media/chto-takoe-xml/
+
 http://kunegin.narod.ru/ref2/xml/go21.htm
+
 https://habr.com/ru/post/90696/
+
 https://bdpx.github.io/xml/lab3/xsd.html
+
 https://developer.mozilla.org/ru/docs/Learn/JavaScript/Objects/JSON
+
 https://msiter.ru/tutorials/javascript/js_json_syntax
