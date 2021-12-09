@@ -1,7 +1,7 @@
 # **Распределенная обработка данных и параллельные алгоритмы**
 
 ***
-Реферат к лекции 13-14: [Научные методы в проектировании.](https://github.com/stankin/design-part-1/wiki/lecture13)
+Реферат к лекции 13: [Топология информационных систем](https://github.com/stankin/design-part-1/wiki/lecture13)
 
 Выполнила: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io)
 
@@ -10,10 +10,10 @@
 ***
 
 ## **Понятие распределенной системы**
-_Распределённая система_ — система, для которой отношения местоположений элементов (или групп элементов) играют существенную роль с точки зрения функционирования системы, а следовательно, и с точки зрения анализа и синтеза системы.
+_[Распределенная система](https://ru.wikipedia.org/wiki/Распределённая_система)_ — система, для которой отношения местоположений элементов (или групп элементов) играют существенную роль с точки зрения функционирования системы, а следовательно, и с точки зрения анализа и синтеза системы.
 Для распределённых систем характерно распределение функций, ресурсов между множеством элементов (узлов) и отсутствие единого управляющего центра, поэтому выход из строя одного из узлов не приводит к полной остановке всей системы.
 
-_Распределенная обработка данных_ – обработка данных, выполняемая на независимых, но связанных между собой компьютерах, представляющих распределенную систему. (Макарова)
+_[Распределенная и параллельная обработка данных](https://docviewer.yandex.ru/view/732527596/?page=1&*=tKl90Tg1lFvnlC1qlmcEwshVd217InVybCI6Imh0dHBzOi8vcmVwLmJudHUuYnkvYml0c3RyZWFtL2hhbmRsZS9kYXRhLzI3MzIwL1Jhc3ByZWRlbGVubmF5YV9pX3BhcmFsbGVsbmF5YV9vYnJhYm90a2FfZGFubnloLnBkZj9zZXF1ZW5jZT0xJmlzQWxsb3dlZD15IiwidGl0bGUiOiJSYXNwcmVkZWxlbm5heWFfaV9wYXJhbGxlbG5heWFfb2JyYWJvdGthX2Rhbm55aC5wZGY%2Fc2VxdWVuY2U9MSZpc0FsbG93ZWQ9eSIsIm5vaWZyYW1lIjp0cnVlLCJ1aWQiOiI3MzI1Mjc1OTYiLCJ0cyI6MTYwNzk0NDA1NzM0NSwieXUiOiIyNTYwMDY2NTMxNTE0Mzk2OTIxIiwic2VycFBhcmFtcyI6Imxhbmc9cnUmdG09MTYwNzk0Mzg3MyZ0bGQ9cnUmbmFtZT1SYXNwcmVkZWxlbm5heWFfaV9wYXJhbGxlbG5heWFfb2JyYWJvdGthX2Rhbm55aC5wZGYlM0ZzZXF1ZW5jZSUzRDElMjZpc0FsbG93ZWQlM0R5JnRleHQ9JUQxJTgwJUQwJUIwJUQxJTgxJUQwJUJGJUQxJTgwJUQwJUI1JUQwJUI0JUQwJUI1JUQwJUJCJUQwJUI1JUQwJUJEJUQwJUJEJUQwJUIwJUQxJThGKyVEMCVCRSVEMCVCMSVEMSU4MCVEMCVCMCVEMCVCMSVEMCVCRSVEMSU4MiVEMCVCQSVEMCVCMCslRDAlQjQlRDAlQjAlRDAlQkQlRDAlQkQlRDElOEIlRDElODUrJUQwJUI4KyVEMCVCRiVEMCVCMCVEMSU4MCVEMCVCMCVEMCVCQiVEMCVCQiVEMCVCNSVEMCVCQiVEMSU4QyVEMCVCRCVEMSU4QiVEMCVCNSslRDAlQjAlRDAlQkIlRDAlQjMlRDAlQkUlRDElODAlRDAlQjglRDElODIlRDAlQkMlRDElOEImdXJsPWh0dHBzJTNBLy9yZXAuYm50dS5ieS9iaXRzdHJlYW0vaGFuZGxlL2RhdGEvMjczMjAvUmFzcHJlZGVsZW5uYXlhX2lfcGFyYWxsZWxuYXlhX29icmFib3RrYV9kYW5ueWgucGRmJTNGc2VxdWVuY2UlM0QxJTI2aXNBbGxvd2VkJTNEeSZscj0xMDcxNiZtaW1lPXBkZiZsMTBuPXJ1JnNpZ249YTgxMjk0M2NkZDBmYWMwMjc4MTVkZWNkYTVlYTIwYzkma2V5bm89MCJ9&lang=ru)_ – обработка данных, выполняемая на независимых, но связанных между собой компьютерах, представляющих распределенную систему. (Макарова)
 
 В основе распределенной обработки лежат две ос­новные идеи:
 
@@ -64,7 +64,7 @@ _Архитектуры_ распределенных систем делятс�
 *  гибридные (клиент-серверные части комбинируются с децентрализованными частями);
 
 ## **Параллельные вычислительные системы**
-_Параллельные вычислительные системы_ — это физические компьютерные, а также программные системы, реализующие тем или иным способом параллельную обработку данных на многих вычислительных узлах.
+_[Параллельные вычислительные системы](https://ru.wikipedia.org/wiki/Параллельные_вычислительные_системы#Параллелизм_данных)_ — это физические компьютерные, а также программные системы, реализующие тем или иным способом параллельную обработку данных на многих вычислительных узлах.
 
 ### **Параллелизм в пространстве**
 Свойственен системам, одновременно обрабатывающим один входной набор данных таким образом, что все операции алгоритма принимают на входе элементы этого набора, либо значения, являющиеся производными от этих элементов, полученные операциями-предшественниками. В конечном счете, это приводит к вычислению результирующих значений выходного набора. Операции, выполняющиеся параллельно в пространстве, взаимно не предшествуют друг другу и являются информационно независимыми. 
