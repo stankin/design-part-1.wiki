@@ -1,10 +1,10 @@
-## Программирование как научная деятельность.
+## Понятия интеллекта, мышления, знаний.
 
-### Реферат к лекции 14 (1). [Понятия интеллекта, мышления, знаний](https://github.com/stankin/design-part-2/wiki/lecture14).
+### Реферат к лекции 14. [Программирование как научная деятельность](https://github.com/stankin/design-part-2/wiki/lecture14).
 
 **Выполнил:** [Заливалов Алексей](https://github.com/AlekseyGitPub/aleksey.github.io)
  
-**Проверил:** [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
+**Проверил:** [Пацюк Вадим](https://github.com/NAF-FLY/vadim.github.io)
 
 ***
 
