@@ -1,7 +1,7 @@
-## Виды документов на автоматизированные системы. Требования к содержанию и оформлению.
-### Выполнил: [Кузьмин Антон ](https://github.com/Gorgeouskad/gorgeouskad.github.io)
-### Проверил: [Модин Кирилл](https://github.com/KiriLLModin)
-### Группа: ИДБ-18-05 
+# Виды документов на автоматизированные системы. Требования к содержанию и оформлению.
+Реферат к лекции 3 [Проектная документация на информационные системы](https://github.com/stankin/design-part-1/wiki/lecture03)
+### Выполнил: [Кузьмин Антон, ИДБ-18-05 ](https://github.com/Gorgeouskad/gorgeouskad.github.io)
+### Проверил: [Модин Кирилл, ИДБ-18-05](https://github.com/KiriLLModin)
 
 ❌ _Заголовок реферата должен быть как в [примере](https://github.com/stankin/design-part-2/wiki/exam02-2)_
 
