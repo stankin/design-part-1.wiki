@@ -154,3 +154,5 @@ https://studbooks.net/2247034/informatika/metody_parirovaniya_ugroz
 https://searchinform.ru/informatsionnaya-bezopasnost/osnovy-ib/ugrozy-informatsionnoj-bezopasnosti/
 
 https://www.bsut.by/images/MainMenuFiles/Obrazovanie/Studentam/eumkd/et/euk_56_20/ch1/ch1_1/ch1_1_2.pdf
+
+❌ _Нужны более солидные источники_
