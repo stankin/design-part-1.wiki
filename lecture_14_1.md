@@ -1,6 +1,6 @@
-## Понятия интеллекта, мышления, знаний.
+# Понятия интеллекта, мышления, знаний.
 
-### Реферат к лекции 14. [Программирование как научная деятельность](https://github.com/stankin/design-part-2/wiki/lecture14).
+## Реферат к лекции 14. [Программирование как научная деятельность](https://github.com/stankin/design-part-2/wiki/lecture14).
 
 **Выполнил:** [Заливалов Алексей](https://github.com/AlekseyGitPub/aleksey.github.io)
  
