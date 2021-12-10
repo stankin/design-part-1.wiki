@@ -1,7 +1,7 @@
 # **Распределенная обработка данных и параллельные алгоритмы**
 
-***
-Реферат к лекции 13: [Топология информационных систем](https://github.com/stankin/design-part-1/wiki/lecture13)
+
+## Реферат к лекции 13: [Топология информационных систем](https://github.com/stankin/design-part-1/wiki/lecture13)
 
 Выполнила: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io)
 
