@@ -78,7 +78,7 @@
 
 ### Список использованных источников:
 1. [CMMI](https://ru.wikipedia.org/wiki/CMMI)
-2. [CMMI и подробно об уровнях зрелости](http://wikiitil.ru/books/CMMI-07.02(rus).pdf)
-3. [CMMI уровни зрелости и области процессов](http://www.interface.ru/fset.asp?Url=/misc/cmmi.htm)
+2. [CMMI и подробно об уровнях зрелости (с. 12-15)](http://wikiitil.ru/books/CMMI-07.02(rus).pdf)
+3. [CMMI, уровни зрелости и области процессов](http://www.interface.ru/fset.asp?Url=/misc/cmmi.htm)
 4. [Цикл Деминга](https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BA%D0%BB_%D0%94%D0%B5%D0%BC%D0%B8%D0%BD%D0%B3%D0%B0)
 5. [Цикл Деминга и его этапы](https://trainingtechnology.ru/cikl-deminga-ili-koleso-shuxarta/)
