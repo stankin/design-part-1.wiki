@@ -28,6 +28,7 @@
 ТЕХЭКСПЕРТ")
 * [📑 ГОСТ Р 53894-2016 Менеджмент знаний. Термины и определения](http://docs.cntd.ru/document/1200140429 "	
 ТЕХЭКСПЕРТ")
+* [📗 А.А.Зиновьев. Логика науки](https://books.google.ru/books?id=r9X_AgAAQBAJ&printsec=frontcover#v=onepage&q&f=false)
 * [💬 Абсурд (выявление чуши)](https://newochem.ru/nauka/o-vospriyatii-i-vyyavlenii-psevdo-intellektualnoj-chushi)
 * [💻 Генератор бреда](https://yandex.ru/referats/)
 * [💬 Осмысленная обработка информации](https://intelpart.by/index_cip.htm)
