@@ -1,5 +1,5 @@
 # Виды документов на автоматизированные системы. Требования к содержанию и оформлению.
-Реферат к лекции 3 [Проектная документация на информационные системы](https://github.com/stankin/design-part-1/wiki/lecture03)
+### Реферат к лекции 3 [Проектная документация на информационные системы](https://github.com/stankin/design-part-1/wiki/lecture03)
 ### Выполнил: [Кузьмин Антон, ИДБ-18-05 ](https://github.com/Gorgeouskad/gorgeouskad.github.io)
 ### Проверил: [Модин Кирилл, ИДБ-18-05](https://github.com/KiriLLModin)
 
