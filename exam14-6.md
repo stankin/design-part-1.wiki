@@ -60,5 +60,7 @@ R2 имеет место в S1, S2, S3
 
 ### Источники
 [Понятие дедукции](https://gtmarket.ru/concepts/7150)
+
 [Понятие индукции](https://myfilology.ru/169/indukcziya-ponyatie-indukczii-pravila-indukczii-vidy-induktivnyx-umozaklyuchenij/)
+
 [Понятие традукции](https://vikent.ru/enc/2237/)
