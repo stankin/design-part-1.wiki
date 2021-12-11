@@ -75,5 +75,7 @@
 
 ## Источники:
 [Постановка целей по SMART](https://worktek.ru/blog/30114-Postanovka-celey-po-SMART-poshagovaya-instrukciya-s-primerami)
+
 [Что такое SMART](https://checkroi-ru.turbopages.org/checkroi.ru/s/blog/chto-takoe-smart-i-kak-ego-primenyat/)
+
 [SMART](https://ru.wikipedia.org/wiki/SMART)
