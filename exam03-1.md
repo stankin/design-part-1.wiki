@@ -187,20 +187,19 @@
 
 ### Литература
 
-❌ _Гиперссылки должны быть настоящими, т.е. не только сами ссылки, но и названия материалов по ссылке._
 
-http://docs.cntd.ru/document/gost-34-003-90
+[ГОСТ 34.003-90](http://docs.cntd.ru/document/gost-34-003-90)
 
-https://www.swrit.ru/dokumentaciya-na-as.html
+[Документация на автоматизированную систему](https://www.swrit.ru/dokumentaciya-na-as.html)
 
-http://www.rugost.com/index.php?option=com_content&view=article&id=91:34201-89&catid=22&Itemid=53
+[РД 50-34.698-90](http://www.rugost.com/index.php?option=com_content&view=article&id=91:34201-89&catid=22&Itemid=53)
 
-http://www.rugost.com/index.php?option=com_content&view=article&id=98:50-34698-90&catid=22&Itemid=53
+[ГОСТ 2.105-95](http://www.rugost.com/index.php?option=com_content&view=article&id=98:50-34698-90&catid=22&Itemid=53)
 
-http://docs.cntd.ru/document/gost-2-105-95-eskd
+[](http://docs.cntd.ru/document/gost-2-105-95-eskd)
 
-https://ngirf.ru/ntd/gost-34-201-89/
+[Информационная технология. Комплекс стандартов на автоматизированные системы. Виды, комплектность и обозначение документов при создании автоматизированных систем](https://ngirf.ru/ntd/gost-34-201-89/)
 
-https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0
+[Автоматизированная система](https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 
-https://docs.cntd.ru/document/1200031406
+[ГОСТ 8.417-2002](https://docs.cntd.ru/document/1200031406)
