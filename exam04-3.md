@@ -1,4 +1,5 @@
-### Реферат к лекции  . [ .](https://github.com/stankin/design-part-1/wiki/)
+### Реферат к лекции 4. [ Проектная документация на
+информационные системы.](https://github.com/stankin/design-part-1/wiki/lecture04)
 ### Выполнила: [Жабко Анастасия, ИДБ 18-07](https://github.com/Nastya-Zhabko?tab=repositories) 
 ### Проверил:  [Михайлов Даниил, ИДБ 18-05]() 
 ## Понятия нотации, диаграммы, легенды. Основные виды нотаций и их описания.
@@ -117,7 +118,3 @@
 [EPC](https://www.ariscommunity.com/event-driven-process-chain)
 
 [BPMN](https://www.omg.org/bpmn/)
-
-**Выполнил:** [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
-
-**Проверил:** [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
