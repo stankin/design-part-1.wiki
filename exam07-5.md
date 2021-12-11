@@ -62,3 +62,8 @@ Micro Focus SilkPerformer - это программа, которая может
 **CA ERwin Data Modeler** — CASE-средство от Computer Associates для моделирования баз данных, использующее методологию IDEF1X. Имеет два уровня представления модели — логический и физический — и позволяет строить одно из представлений на основе другого.
 
 **ARIS** (Architecture of Integrated Information Systems) — CASE-технология фирмы IDS Scheer, ориентированная на описание бизнес-процессов организации. Методология ARIS рассматривает предприятие как совокупность взглядов на организационную структуру, структуру функций, структуру данных и структуру процессов. Использует нотации EPC (event-driven process chain), ERM (Entity-Relationship Model), UML.
+
+### Источники
+[CASE-технологии](https://piter-soft.ru/knowledge/glossary/process/case-tehnology.html)
+[List of Software Maintenance Tools](https://www.techwalla.com/articles/list-of-software-maintenance-tools)
+[СРАВНИТЕЛЬНЫЙ ОБЗОР CASE-СРЕДСТВ](https://scienceforum.ru/2015/article/2015008920)
