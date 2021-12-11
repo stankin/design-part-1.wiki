@@ -65,5 +65,7 @@ Micro Focus SilkPerformer - это программа, которая может
 
 ### Источники
 [CASE-технологии](https://piter-soft.ru/knowledge/glossary/process/case-tehnology.html)
+
 [List of Software Maintenance Tools](https://www.techwalla.com/articles/list-of-software-maintenance-tools)
+
 [СРАВНИТЕЛЬНЫЙ ОБЗОР CASE-СРЕДСТВ](https://scienceforum.ru/2015/article/2015008920)
