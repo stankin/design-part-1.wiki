@@ -14,7 +14,7 @@
 * [x] [📝 Понятия операторской деятельности и опыта пользователя (UX).](https://github.com/stankin/design-part-1/wiki/exam08-3 
 "Журавлев Дмитрий")
 * [x] [📝 Программные интерфейсы приложений (API).](https://github.com/stankin/design-part-1/wiki/exam08-4 
-"Силавский Борис")
+"Крючков Павел")
 * [x] [📝 Технологические интерфейсы оконечного оборудования (DTE).](https://github.com/stankin/design-part-1/wiki/exam08-5 
 "Зурабишвили Николай")
 * [x] [📝 Понятия фреймворка и метамодели. Использование фреймворков в качестве CASE-средств.](https://github.com/stankin/design-part-1/wiki/exam08-6
