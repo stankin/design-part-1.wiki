@@ -73,7 +73,7 @@
 
 **Вывод:** благодаря методикам менеджмента проектов и анализа адекватности выполнимости цели, руководители организаций могут постоянно проверять себя по данным критериям, отвергая плохие идеи на этапе осознания цели. Это серьезно может сэкономить ресурсы, и трудозатраты компании.
 
-## Ссылки на источники:
-1. https://checkroi-ru.turbopages.org/checkroi.ru/s/blog/chto-takoe-smart-i-kak-ego-primenyat/
-2. https://mn--zd-ru.turbopages.org/mn-zd.ru/s/planirovanie/smart-sistema-postanovki-celej/
-3. https://worktek.ru/blog/30114-Postanovka-celey-po-SMART-poshagovaya-instrukciya-s-primerami
+## Источники:
+[Постановка целей по SMART](https://worktek.ru/blog/30114-Postanovka-celey-po-SMART-poshagovaya-instrukciya-s-primerami)
+[Что такое SMART](https://checkroi-ru.turbopages.org/checkroi.ru/s/blog/chto-takoe-smart-i-kak-ego-primenyat/)
+[SMART](https://ru.wikipedia.org/wiki/SMART)
