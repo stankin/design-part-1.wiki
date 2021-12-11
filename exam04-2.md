@@ -1,6 +1,6 @@
 # Понятия стандартизации и гармонизации. Виды документов по стандартизации.
 
-### Реферат к лекции 3. [Проектная документация на информационные системы.](https://github.com/stankin/design-part-1/wiki/lecture04)
+### Реферат к лекции 4. [Проектная документация на информационные системы.](https://github.com/stankin/design-part-1/wiki/lecture04)
 ### Выполнил: [Горынин Иван, ИДБ 18-05](https://github.com/TheWoodWard33/Igorynin.github.io) 
 ### Проверил:  [Кузнецов Егор, ИДБ 18-05](https://github.com/midorimaSh/KuznecovEgor.github.io) 
 ## Понятия стандартизации и гармонизации.
