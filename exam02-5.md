@@ -1,7 +1,9 @@
 # Понятия алгоритма, программы, логического и физического объекта.
-### Выполнил: [Давтян Артем](https://github.com/ArtyomDavtyan/Artyom.github.io)
-### Проверил: [Нуржасаров Корган](https://github.com/KorganNurzhassarov/KorganNurzhassarov.github.io)
-### Группа ИДБ-18-05
+
+**Выполнил:** [Давтян Артем](https://github.com/ArtyomDavtyan/Artyom.github.io)
+
+**Проверил:** [Нуржасаров Корган](https://github.com/KorganNurzhassarov/KorganNurzhassarov.github.io)
+
 
 ❌ _Заголовок должен быть как в примере._
 
