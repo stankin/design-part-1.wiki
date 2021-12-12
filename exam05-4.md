@@ -1,6 +1,9 @@
 # Понятия риска и управления рисками. Риски и дисциплины в методологии RUP.
-## Разработал: [Баркан Александр](https://github.com/AlexandrBarkan/Barkan.github.io) ИДБ-18-05
-## Проверил: [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io) ИДБ-18-05
+
+### Реферат к лекции 5. [Проектирование и разработка программных средств](https://github.com/stankin/design-part-1/wiki/lecture05).
+### Выполнил: [Баркан Александр](https://github.com/AlexandrBarkan/Barkan.github.io) | ИДБ-18-05
+### Проверил: [Белинский Петр](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io) | ИДБ-18-05
+
 # Понятие риска и управления рисками
 
 **[Риск](http://docs.cntd.ru/document/1200127205)** — следствие влияния неопределенности на достижение поставленных целей.
