@@ -2,9 +2,9 @@
 
 ***
 
-## Выполнил: Иванов Артём
-## Проверил: Георгий Никитин???
-## Группа ИДБ-17-06
+**Выполнил:** [Нуржасаров Корган ИДБ-18-05](https://github.com/KorganNurzhassarov/KorganNurzhassarov.github.io)
+
+**Проверил:** [Давтян Артем ИДБ-18-05](https://github.com/ArtyomDavtyan/Artyom.github.io)
 
 ***
 ## Понятие программного средства
