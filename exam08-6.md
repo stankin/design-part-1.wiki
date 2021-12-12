@@ -83,7 +83,7 @@
 
 >Пример использования: Windows Forms.
 
-### Model-View-View Model**
+### Model-View-View Model
 
 ![Рис. 3. MVVM](https://github.com/YTypucT/design_part_1/blob/main/Images/MVVM.png)
 
