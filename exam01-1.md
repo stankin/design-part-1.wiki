@@ -1,5 +1,8 @@
 ***
 ## Понятие информационной системы. Типологии информационных систем.
+
+### Реферат к лекции 1. [Объект и предмет проектирования.](https://github.com/stankin/design-part-1/wiki/lecture01)
+
 **Выполнил:** [Трохина Ирина ИДБ-18-05](https://github.com/IrinaTrokhina)
 
 **Проверил:** [Тиняков Даниил ИДБ-18-05](https://vk.com/away.php?utf=1&to=https%3A%2F%2Fgithub.com%2FTinyakovD%2FTinyakov.github.io)
