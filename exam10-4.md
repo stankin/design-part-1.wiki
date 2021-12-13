@@ -106,7 +106,6 @@ JSON
   * [ ] <a target=”_blank” href="https://www.w3schools.com/angular/angular_controllers.asp">📑 </a>
 <a target=”_blank” href="https://www.w3schools.com/angular/tryit.asp?filename=try_ng_controller_names">💻</a>
 фреймворки MVC
-[👣](https://github.com/stankin/design-2019/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4.-%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-Angular-7,-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-UML-Component)
 * [x] определены предпочтения и личные возможности самостоятельного выполнению в ходе деловой игры типовых задач:
   * [ ] разработка функции
   * [ ] разработка теста
