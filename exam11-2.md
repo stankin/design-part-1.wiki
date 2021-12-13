@@ -55,7 +55,7 @@ Actor может взаимодействовать сразу с несколь
 
 ❌ _Где и как на этой диаграмме отображаются актеры? Вообще не нужно мудрить, актеры и роли это одно и то же. Ну и см.[задачи](https://docs.google.com/spreadsheets/d/1eRRHhjdBd3hSfFsSDqPe2wvHsBamxS_gGKK7vwlGy20/edit#gid=1124501688) из стандартного набора к деловой игре, [№5](https://github.com/stankin/oop-2018/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%E2%84%965-(Activity-Diagram)) хотя бы_
 
-![](https://github.com/Leo-alt-droid/Leonid-Cheshkov/blob/main/lab1/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9.PNG)
+![](https://github.com/Leo-alt-droid/Leonid-Cheshkov/blob/main/lab1/image.png)
 
 ### Диаграмма последовательности
 
@@ -73,5 +73,6 @@ Actor может взаимодействовать сразу с несколь
 
 Использованные ресуры:
 https://evergreens.com.ua/ru/articles/uml-diagrams.html
+https://github.com/stankin/oop-2018/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%E2%84%965-(Activity-Diagram)
 
 ❌ _Нужны доверенные источники: стандарты, материалы лекций... Хотя бы для основных понятий "объект", "сущность"_
