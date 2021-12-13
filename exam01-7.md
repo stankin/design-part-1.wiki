@@ -1,5 +1,5 @@
 ## Целеполагание в анализе, проектировании, проектах.
-### Реферат к лекции 1 [Объект и предмет проектирования](https://github.com/stankin/design-part-1/wiki/lecture01) 
+### Реферат к семинару 1 [Объект и предмет проектирования](https://github.com/stankin/design-part-1/wiki/lecture01) 
 
 ❌ _Этот реферат не столько к лекции, сколько к [семинару](https://github.com/stankin/design-part-1/wiki/sem1)_
 
