@@ -57,7 +57,7 @@
 ***
 ### Список литературы:
 1. [Объектно-ориентированное программирование простым языком](https://tproger.ru/experts/oop-in-simple-words/)
-2. [Очередь]{https://foxford.ru/wiki/informatika/ochered)
+2. [Очередь](https://foxford.ru/wiki/informatika/ochered)
 3. [Стек](https://foxford.ru/wiki/informatika/stek)
 4. [Для чего нужна куча?](https://iron-set.com/dlya-chego-nuzhna-kucha/#i-3)
 5. [Куча (структура данных)](https://dic.academic.ru/dic.nsf/ruwiki/996126)
