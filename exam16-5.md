@@ -5,7 +5,7 @@
 
 **Выполнил:** [Мирошников Роман](https://github.com/Scadar/PIS_labs)
  
-**Проверил:** [?](https://github.com/?)
+**Проверил:** [Щербаков Михаил](https://github.com/sickwick/scherbakov.github.io), ИДБ-18-07
 
 ##
 В разных областях рассматриваются разные системы и их однородность
