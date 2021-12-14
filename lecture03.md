@@ -9,7 +9,7 @@
 "Дындин Никита")
 [👣](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-25)
 * [x] [📝 Понятие автоматизированной системы. Виды обеспечения автоматизированных систем.](https://github.com/stankin/design-part-1/wiki/exam03-2
-"Молдобаев Исламбек") 
+"Парфенова Анастасия") 
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-3)
 * [x] [📝 Понятие комплекса средств автоматизации. Основные виды технического обеспечения.](https://github.com/stankin/design-part-1/wiki/exam03-6
 "Сурков Кирилл") 
