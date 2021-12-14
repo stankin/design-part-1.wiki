@@ -52,4 +52,6 @@
 
 1. [Интуит Национальный открытый университет. Распределенная обработка данных. Технология "клиент-сервер"](https://intuit.ru/studies/courses/3609/851/lecture/31656?page=4)
 
+2. [Студопедия.Основные свойства распределенных баз данных] 
+(https://studopedia.su/8_18702_osnovnie-svoystva-raspredelennih-baz-dannih.html)
 
