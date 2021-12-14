@@ -123,4 +123,5 @@ Blockchain на сегодняшний день самый популярный 
 6) [Общие сведения по распределенным реестрам](https://aiz.com/documentation/articles/blockchain/)
 7) [Консенсус-протоколы](https://dou.ua/lenta/articles/12-konsensus-protocols/)
 8) [Транзакция](https://ru.wikipedia.org/wiki/Транзакция)
+9) [Проблемы и ограничения блокчейн](https://2bitcoins.ru/kakie-problemy-est-u-blokchejna/)
 
