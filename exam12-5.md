@@ -37,6 +37,6 @@
 
 [Имитационное моделирование](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36096-11-primenenie-imitacionnogo-modelirovanija.html)
 
-[4](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36101-21-algoritm-modelirovanija.html)
+[Алгоритм моделирования](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36101-21-algoritm-modelirovanija.html)
 
 [5](https://club.cnews.ru/blogs/entry/primery_imitatsionnogo_modelirovaniya_ot_neolant_modelirovanie_tehnologii_demontazha_konstruktsij)
