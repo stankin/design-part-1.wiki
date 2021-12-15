@@ -35,7 +35,7 @@
 
 [ГОСТ 14691-69](https://docs.cntd.ru/document/1200023199)
 
-[3](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36096-11-primenenie-imitacionnogo-modelirovanija.html)
+[Имитационное моделирование](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36096-11-primenenie-imitacionnogo-modelirovanija.html)
 
 [4](https://studizba.com/lectures/129-inzhenerija/1844-imitacionnoe-modelirovanie/36101-21-algoritm-modelirovanija.html)
 
