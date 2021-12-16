@@ -61,3 +61,4 @@ CASE-средства обладают следующими основными �
 1. [ISO/IEC 14102](https://webstore.iec.ch/preview/info_isoiec14102%7Bed2.0%7Den.pdf)
 2. [CASE-средства](https://www.kpms.ru/Automatization/CASE_tools.htm)
 3. [Использование CASE-средств](https://zakonbase.ru/content/part/506754?print=1)
+4. [Характеристика CASE - средств](https://studopedia.ru/1_83700_ponyatie-CASE---sredstv.html)
