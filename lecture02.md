@@ -5,9 +5,7 @@
 
 [◀️](https://github.com/stankin/design-part-1/wiki/lecture01 "Предыдущая лекция (1)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-1/wiki/lecture03 "Следующая лекция (3)") 
-* [x] [📝 Системный подход и системный анализ. Понятия субъекта и объекта.](https://github.com/stankin/design-part-1/wiki/02-1)
-[👣](https://github.com/stankin/design-part-1/wiki/exam02-1
-"Кадосин Антон")
+* [x] [📝 Системный подход и системный анализ. Понятия субъекта и объекта.](https://github.com/stankin/design-part-1/wiki/exam02-1)
 * [x] [📝 Понятия синергии и эмерждентности. Самоорганизация в организационно-технических системах.](https://github.com/stankin/design-part-1/wiki/exam02-2
 "Бороздин Никита")
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-20)
