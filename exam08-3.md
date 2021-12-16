@@ -2,7 +2,7 @@
 
 ### Реферат к лекции 8. [Проектирование программного продукта](https://github.com/stankin/design-part-1/wiki/lecture08).
 
-**Выполнила:** [Петруша Анна]()
+**Выполнила:** [Петруша Анна](https://github.com/Annushka-13/PetrushAnn.github.io)
 
 **Проверил:** [Чешков Леонид](https://github.com/Leo-alt-droid)
 
