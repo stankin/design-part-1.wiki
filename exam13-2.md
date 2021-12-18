@@ -2,7 +2,7 @@
 
 ### Реферат к лекции 13 [Научные методы в проектировании.](https://github.com/stankin/design-part-1/wiki/lecture13)
 
-#### Выполнила: [Барабанова Анна ИДБ-18-06](https://github.com/ayyansea/ayyansea.github.io)
+#### Выполнила: [Барабанова Анна ИДБ-18-06](https://github.com/anrabana/anrabana.github.io)
 
 ***
 
