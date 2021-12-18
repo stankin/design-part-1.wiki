@@ -1,6 +1,6 @@
 ## Отличия понятия связности в применении классов и объектов
 
-### Реферат к лекции 13 [Научные методы в проектировании.](https://github.com/stankin/design-part-1/wiki/lecture13)
+### Реферат к лекции 13 [Научные методы в проектировании. Топология информационных систем.](https://github.com/stankin/design-part-1/wiki/lecture13)
 
 #### Выполнила: [Барабанова Анна ИДБ-18-06](https://github.com/anrabana/anrabana.github.io)
 
