@@ -4,6 +4,7 @@
 ### Реферат к лекции 1. [Объект и предмет проектирования.](https://github.com/stankin/design-part-1/wiki/lecture01)
 
  **Выполнил** - [Прилепский Антон Денисович ИДБ-18-07](https://github.com/Antonio-Pri)
+
  **Проверил** - [Лузанчук Данила Джангарович ИДБ-18-07](https://github.com/VRCHarbor)
 # Понятие процесса
 
