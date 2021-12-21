@@ -1,5 +1,8 @@
 # Понятие информационной безопасности. Основные измерения и процедуры информационной безопасности.
+### Реферат к лекции 3. [Стадии, документы, виды обеспечения автоматизированных систем](https://github.com/stankin/design-part-1/wiki/lecture03).
 Выполнил: [Лузанчук Данила Джангарович](https://github.com/VRCHarbor) [ИДБ-18-07](https://github.com/stankin/design-part-1/wiki/list-idb-18-07)
+
+Проверил: [Прилепский Антон Денисович ИДБ-18-07](https://github.com/Antonio-Pri)
 
 ![информационная безопасность](https://lh3.googleusercontent.com/proxy/zU5j5sOQmymIcSkn-9UxL9KHQegTz2oVYvw6UP1P5LIzCIUwn6bMv5sV7iRu4imjJW58M_yqBBYumR2X-ij0wQVrJtIfgJg)
 
