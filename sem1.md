@@ -1488,7 +1488,7 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 
-#### [Сарыбаева Анна](https://github.com/SidorovMiha/Michael.github.io) Попова Алина 
+#### [Сарыбаева Анна](https://github.com/anyasarybaeva) Попова Алина
 https://github.com/anyasarybaeva
 ✅ 1. Окно - предмет(нет цели)
 
@@ -1508,7 +1508,7 @@ https://github.com/anyasarybaeva
 * R: возможно записаться на курсы
 * T: 2 года 
 
-✅ 3. Ci/CD кода
+✅ 3. Непрерывное обновление кода
 
 ✅ 3.1. Запуск кода каждый раз в ручную 
 * S: Получения рабочей программы
@@ -1524,7 +1524,7 @@ https://github.com/anyasarybaeva
 * R: Мощность, трата ресурсов
 * T: 1 месяц (внедрение)
 
-✅ 3.3. Использовать Jenkins 
+✅ 3.3. Использовать ci/cd Jenkins 
 * S: Получения рабочей программы 
 * M: Работа программы
 * A: Программист
