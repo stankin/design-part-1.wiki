@@ -1488,10 +1488,7 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 </details>
-#### [Сарыбаева Анна](https://github.com/anyasarybaeva), 
-1.Окно - предмет(нет цели)
-2.Изучение немецкого - нет автоматизации 
-2.1 
+
 #### [Сарыбаева Анна](https://github.com/SidorovMiha/Michael.github.io)
 
 ✅ 1. Окно - предмет(нет цели)
