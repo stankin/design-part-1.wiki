@@ -1488,7 +1488,7 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 
-#### [Сарыбаева Анна](https://github.com/SidorovMiha/Michael.github.io)
+#### [Сарыбаева Анна](https://github.com/SidorovMiha/Michael.github.io) Попова Алина 
 
 ✅ 1. Окно - предмет(нет цели)
 
