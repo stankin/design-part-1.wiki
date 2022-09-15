@@ -1488,5 +1488,6 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 </details>
+#### [Сарыбаева Анна](https://github.com/anyasarybaeva), [Николаева Ангелина](), [Попова Алина](), [Демианова Юлиана Армен]()
 <details><summary><b>ИДБ-19-07</b></summary>
 </details>
