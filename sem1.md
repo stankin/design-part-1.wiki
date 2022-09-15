@@ -1483,7 +1483,10 @@ A: Программа антивирус
 R: Безопасность системы
 
 T: 10 минут
+</details>
+<details><summary><b>ИДБ-19-05</b></summary>
+</details>
 <details><summary><b>ИДБ-19-06</b></summary>
-
-
+</details>
+<details><summary><b>ИДБ-19-07</b></summary>
 </details>
