@@ -1488,6 +1488,9 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 </details>
-####[Сарыбаева Анна](https://github.com/anyasarybaeva), 
+#### [Сарыбаева Анна](https://github.com/anyasarybaeva), 
+1.
+2.Изучение немецкого 
+
 <details><summary><b>ИДБ-19-07</b></summary>
 </details>
