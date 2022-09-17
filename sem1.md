@@ -1483,7 +1483,7 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-05</b></summary>
 
-#### [Белобородов Данила](https://github.com/Shumaroz), [Антипин Данила](https://github.com/Gerlary), Волков Роман, Бастрыкин Сергей, Никитина Ангелина
+#### [Белобородов Данила](https://github.com/Shumaroz), [Антипин Данила](https://github.com/Gerlary), [Волков Роман](https://github.com/RomanVolkovGit), Бастрыкин Сергей, Никитина Ангелина
 
 1. “Плохая” система – снег – нет цели.
 
