@@ -1576,7 +1576,7 @@ T: 10 минут
 </details>
 <details><summary><b>ИДБ-19-06</b></summary>
 
-#### [Сарыбаева Анна](https://github.com/anyasarybaeva) ,[Попова Алина](https://github.com/nodisoap), [Деминова Юлианна](https://github.com/dielellis), [Николаева Ангелина](https://github.com/nodisoap)
+#### [Сарыбаева Анна](https://github.com/anyasarybaeva) ,[Попова Алина](https://github.com/nodisoap), [Деминова Юлианна](https://github.com/dielellis), [Николаева Ангелина](https://github.com/angelnnik)
 ✅ 1. Окно - предмет(нет цели)
 
 ✅ 2. Изучение немецкого для поступления в немецкий вуз - нет автоматизации 
