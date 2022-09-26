@@ -1788,7 +1788,7 @@ T: 10 минут
 * R: лампочка, кухня, переключатель, ПО
 * T: необходимо включить свет в ближайшие минуты
 
-#### [Утенкова Елена](), [Рыкалов Андрей](https://github.com/WirexiaMini), [Науменкова Екатерина](), [Шуткова Алина](https://github.com/shutkxva), [Рогатов Арсений]()
+#### [Утенкова Елена](https://github.com/Youel-jpg), [Рыкалов Андрей](https://github.com/WirexiaMini), [Науменкова Екатерина](https://github.com/LuchshayaKartoshka), [Шуткова Алина](https://github.com/shutkxva), [Рогатов Арсений](https://github.com/arsenyrogatov)
 1. Стол - это вещь без цели
 
 2. Обучение английскому
