@@ -117,6 +117,21 @@
 
 </details>
 
+</details>
+
+<details><summary><b>ИДБ-19-07</b></summary>
+
+#### [Малаховецкий Дмитрий](https://github.com/dimkael)
+1. ✅ Еда ᐊ Торт ᐊ Чизкейк
+2. ❌ Еда ᐊ Торт ᐊ Бургер ⚠️ Не относится к тортам
+3. ✅ ПК ⇽ Видеокарта ⇽ Графический процессор
+4. ❌ ПК ⇽ ОЗУ ⇽ Процессор ⚠️ Не является частью ОЗУ
+5. ✅ Автомобиль ◇ BMW ◆ 325i
+6. ❌ Автомобиль ◇ Mercedes-Benz ◆ Mercedes-Benz с откидной крышей ⚠️ Нет конкретики
+7. 👀 Грибы съедобны ✖ Мухоморы
+
+</details>
+
 <details><summary><b>ИДБ-18-05</b></summary>
 
 #### [Нуржасаров Корган](https://github.com/KoraCrust/Korgan.GitHub.io), [Трохина Ирина](https://github.com/IrinaTrokhina/IrinaTrokhina.github.io-), [Давтян Артём](https://github.com/ArtyomDavtyan/Artyom.github.io)
