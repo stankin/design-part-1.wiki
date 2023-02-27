@@ -24,3 +24,5 @@
 
 **ДОПОЛНИТЕЛЬНО**
 * [🎦 Системный анализ. Лекция З.А.Кучкарова](https://www.youtube.com/watch?v=PC9zGftBH14)
+* [📖 Лекция 8 (24). Методика разработки функциональных моделей в нотации IDEF0](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_08_20210315.pdf)](https://github.com/stankin/design-part-2/wiki/lecture08)
+* [📝 Реферат к лекции 8 (24). Основные виды функций](https://github.com/stankin/design-part-2/wiki/exam08-4)
