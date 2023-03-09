@@ -25,4 +25,5 @@
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-29)
 
 **ДОПОЛНИТЕЛЬНО:**
-* ✋ Изменения в ГОСТ [2022 года](https://habr.com/ru/company/angarasecurity/blog/671882/)
+* ✋ [Изменения в ГОСТ на АС 2022 года](https://habr.com/ru/company/angarasecurity/blog/671882/)
+* ✋ [ГОСТ 7.32-2017](https://protect.gost.ru/document.aspx?control=7&id=218998)
