@@ -25,6 +25,8 @@
 [👣](https://github.com/stankin/design-2019/wiki/exam_10)
 
 **ДОПОЛНИТЕЛЬНО**
+* [📖 Управление сроками](https://github.com/stankin/design-part-2/wiki/lecture04)
+* [📝 Управление личным временем](https://github.com/stankin/design-part-2/wiki/exam04-6)
 * [📃 Паттерны в проектировании и разработке](https://github.com/stankin/design-part-2/wiki/sem2 "Семинар 2, весенний семестр")
 * [📃 Паттерны в анализе и выявлении проблем](https://github.com/stankin/design-part-2/wiki/sem3 "Семинар 3, весенний семестр")
 * [📃 Антипаттерны: архитектурные, разработки, организационные, среды](https://github.com/stankin/design-part-2/wiki/sem4 "Семинар 4, весенний семестр")
