@@ -27,5 +27,7 @@
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-%E2%84%9621)
 
 **ДОПОЛНИТЕЛЬНО**
+* [📑 Понятия издержек и совокупной стоимости владения](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_01_20210208.pdf#page=18)
+* [📖 Управление требованиями, изменениями, инцидентами](https://github.com/stankin/design-part-2/wiki/lecture05)
 * [💬 Парадокс Кобба](https://risk-doctor.com/wp-content/uploads/2020/06/75R-Cobbs-Paradox.pdf) и [функция Кобба — Дугласа](https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D1%8F_%D0%9A%D0%BE%D0%B1%D0%B1%D0%B0_%E2%80%94_%D0%94%D1%83%D0%B3%D0%BB%D0%B0%D1%81%D0%B0)
 * [💬 Закон Мерфи](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%9C%D0%B5%D1%80%D1%84%D0%B8)
