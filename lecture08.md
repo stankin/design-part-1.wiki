@@ -28,6 +28,6 @@
 * [📑 Создание MVP](https://intuit.ru/studies/courses/3467/709/lecture/21820?page=1 "Академия Microsoft: Введение в предпринимательство для ИТ-проектов - лекция на Интуит")
 * [🎦 Прототипирование на "живом" проекте в Яндекс](https://events.yandex.ru/lib/talks/304/)
 * [💻 Правильный горизонтальный прототип на HTML-JS-JSON](https://jhupanen.github.io/)
-* [💬 Паттерны объектно-ориентированного проектирования программ](https://refactoring.guru/ru/design-patterns)
+* [📃 Паттерны объектно-ориентированного проектирования программ](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 * [💬 Фреймворки Model-View-Controller (MVC)](https://www.codeproject.com/Articles/42830/Model-View-Controller-Model-View-Presenter-and-Mod)
 * [📃 Стереотипы в UML](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%80%D0%B5%D0%BE%D1%82%D0%B8%D0%BF_(UML))
