@@ -24,4 +24,6 @@
 [👣](https://github.com/stankin/design-2019/wiki/exam_23)
 
 **ДОПОЛНИТЕЛЬНО**
+* [📖 Лекция 13 (29). Шаблоны проектирования систем.](https://github.com/stankin/design-part-2/wiki/lecture13)
+* [🎦 Эффективность неэффективности](https://www.youtube.com/watch?v=XDF02KmgJFE)
 * [💻 Калькулятор коэффициента Стьюдента онлайн](https://www.kontrolnaya-rabota.ru/s/teoriya-veroyatnosti/tablica-studenta/?n=10&p=0.95)
