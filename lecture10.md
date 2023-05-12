@@ -31,5 +31,5 @@
 - [💬 CASE: улучшение читаемости кода (линтеры)](https://thecode.media/linter/)
 - [💬 CASE: автоматическое документирование кода с JSDoc](https://webformyself.com/dokumentirovanie-proektov-javascript/)
 - [💬 CASE: автоматическое документирование кода с PlantUML](https://github.com/trilobyte-berlin/jsdoc-plantuml)
-- [💬 CASE: обфускация](https://developers.google.com/closure/compiler/docs/gettingstarted_api)
+- [💬 CASE: обфускация](https://habr.com/ru/articles/533954/)
 - [💬 CASE: упаковка и сжатие](https://javascript.ru/optimize/javascript-compression)
